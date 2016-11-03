@@ -2,6 +2,8 @@ Welcome to the wechaty wiki!
 
 [[IDE|IDE]]
 
+[[Xvfb|Xvfb]]
+
 useful links:
 
 https://news.ycombinator.com/item?id=5388444
