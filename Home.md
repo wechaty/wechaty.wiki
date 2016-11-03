@@ -1,5 +1,7 @@
 Welcome to the wechaty wiki!
 
+[[IDE|IDE]]
+
 useful links:
 
 https://news.ycombinator.com/item?id=5388444
