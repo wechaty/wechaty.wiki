@@ -6,7 +6,7 @@
 
 Wechaty is fully dockerized. So it will be very easy to be used as a MicroService. 
 
-### Wechaty Runtime
+### Run
 
 The best practice of using Wechaty Docker is like the following:
 
@@ -44,7 +44,7 @@ see? death easy to use!
 
 * Work Log: [Dockerize Wechaty for easy start #66](https://github.com/wechaty/wechaty/issues/66)
 
-### Wechaty Hostie
+#### Wechaty Hostie
 
 ```bash
 export TOKEN="your token here"
@@ -54,12 +54,6 @@ docker run -e WECHATY_TOKEN="$TOKEN" wechaty/wechaty
 
 `WECHATY_TOKEN` is required here, because you need this key to managing wechaty on the chatbot cloud manager: https://www.wechaty.io
 
-### Build
-
-```bash
-docker build -t wechaty .
-```
-
 ### Ship
 
 Easy use Wechaty via Container as a Service
@@ -67,3 +61,9 @@ Easy use Wechaty via Container as a Service
 * [Arukas Cloud](https://arukas.io/en/) - Hosting Docker Containers(Currently in Beta, provide up to 10 **free containers**)
 * [Docker Cloud](https://cloud.docker.com/) - Docker Cloud is a hosted service that provides a Registry with the build and testing facilities for Dockerized application images, tools to help you set up and manage your host infrastructure, and deployment features to help you automate deploying your images to your infrastructure.
 * [Dao Cloud](https://www.daocloud.io/) - 容器云平台
+
+### Build
+
+```bash
+docker build -t wechaty .
+```
