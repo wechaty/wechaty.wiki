@@ -1,5 +1,3 @@
-# About TypeScript
-
 [Typescript](http://www.typescriptlang.org/) is JavaScript that scales. It comes from Microsoft and is the most popular language in [Google Angular](https://angular.io).
 
 ## Benefits from Typescript
