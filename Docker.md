@@ -11,11 +11,14 @@ Wechaty is fully dockerized. So it will be very easy to be used as a MicroServic
 The best practice of using Wechaty Docker is like the following:
 
 ``` bash
-$ cat > mybot.ts
-import Wechaty from 'wechaty'
+$ cat > mybot.js
+const Wechaty = require('wechaty')
 
-const bot = Wechaty.instance()
-console.log(bot.version())
+Wechaty.instance() // Singleton
+.on('scan', (url, code) => console.log(`Scan QrCode to login: ${code}\n${url}`))
+.on('login',       user => console.log(`User ${user} logined`))
+.on('message',  message => console.log(`Message: ${message}`))
+.init()
 ^D
 
 $ alias wechaty='docker run \
@@ -26,7 +29,7 @@ $ alias wechaty='docker run \
     zixia/wechaty \
 '
 
-$ wechaty mybot.ts
+$ wechaty mybot.js
 ```
 
 see? death easy to use!
