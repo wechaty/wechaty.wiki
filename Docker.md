@@ -47,6 +47,10 @@ see? death easy to use!
 
 * Work Log: [Dockerize Wechaty for easy start #66](https://github.com/wechaty/wechaty/issues/66)
 
+
+-----------------------------
+
+
 #### Wechaty Hostie
 
 ```bash
