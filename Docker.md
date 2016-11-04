@@ -12,7 +12,7 @@ The best practice of using Wechaty Docker is like the following:
 
 ``` bash
 $ cat > mybot.js
-const Wechaty = require('wechaty')
+const { Wechaty } = require('wechaty')
 
 Wechaty.instance() // Singleton
 .on('scan', (url, code) => console.log(`Scan QrCode to login: ${code}\n${url}`))
