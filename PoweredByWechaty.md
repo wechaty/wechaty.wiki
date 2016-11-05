@@ -1,0 +1,21 @@
+[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/wechaty/wechaty)
+
+Embed the following code to show Wechaty Badge on your page.
+
+## Markdown
+
+```markdown
+[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/wechaty/wechaty)
+```
+
+## Html
+
+```html
+<a href="https://github.com/wechaty/wechaty" target="_blank">
+  <img src="https://img.shields.io/badge/Powered%20By-Wechaty-green.svg" alt="Powered by Wechaty" border="0">
+</a>
+```
+
+# Projects Use Wechaty
+
+> Please feel free to add yours here.
