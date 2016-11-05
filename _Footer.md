@@ -1,1 +1,1 @@
-Copyright 2016-2016 <https://wechaty.io>
+Copyright 2016 <https://www.wechaty.io>
