@@ -34,7 +34,7 @@ $ wechaty mybot.js
 
 see? death easy to use!
 
-Tips: Pay attention for the operation of 'alias wechaty', you shouldn't print extra space or breaks, or it may cause unexpected errors.
+`Tips: Pay attention for the operation of 'alias wechaty', you shouldn't print extra space or breaks, or it may cause unexpected errors.`
 
 
 #### Docker options explanation
