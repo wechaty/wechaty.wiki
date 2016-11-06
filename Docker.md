@@ -26,13 +26,16 @@ $ alias wechaty='docker run \
     -e WECHATY_LOG="$WECHATY_LOG" \
     --volume="$(pwd)":/bot \
     --name=wechaty \
-    zixia/wechaty \
+    zixia/wechaty:0.5.1 \
 '
 
 $ wechaty mybot.js
 ```
 
 see? death easy to use!
+
+Tips: Pay attention for the operation of 'alias wechaty', you shouldn't print extra space or breaks, or it may cause unexpected errors.
+
 
 #### Docker options explanation
 
