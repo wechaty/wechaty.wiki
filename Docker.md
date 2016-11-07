@@ -26,7 +26,7 @@ $ alias wechaty='docker run \
     -e WECHATY_LOG="$WECHATY_LOG" \
     --volume="$(pwd)":/bot \
     --name=wechaty \
-    zixia/wechaty:0.5.1 \
+    zixia/wechaty:0.5.9 \
 '
 
 $ wechaty mybot.js
