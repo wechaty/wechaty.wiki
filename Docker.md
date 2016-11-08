@@ -34,7 +34,9 @@ $ wechaty mybot.js
 
 see? death easy to use!
 
-`Tips: Pay attention for the operation of 'alias wechaty', you shouldn't print extra space or breaks, or it may cause unexpected errors.`
+Notice: 
+1. Pay attention for the operation of 'alias wechaty', you shouldn't print extra space or line breaks, or it may cause unexpected errors.
+2. This `alias` command does not work properly under mac os, need to put all args into one line. it seems bash of mac is not support continue commands `\` in `alias`. (to be fixed)
 
 
 #### Docker options explanation
