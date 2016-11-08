@@ -34,11 +34,6 @@ $ wechaty mybot.js
 
 see? death easy to use!
 
-Notice: 
-1. Pay attention for the operation of 'alias wechaty', you shouldn't print extra space or line breaks, or it may cause unexpected errors.
-2. This `alias` command does not work properly under mac os, need to put all args into one line. it seems bash of mac is not support continue commands `\` in `alias`. (to be fixed)
-
-
 #### Docker options explanation
 
 1. `-t` : Allocate a pseudo-TTY
@@ -52,6 +47,10 @@ Notice:
 
 * Work Log: [Dockerize Wechaty for easy start #66](https://github.com/wechaty/wechaty/issues/66)
 
+Notice:
+
+1. Pay attention for the operation of 'alias wechaty', you shouldn't print extra space or line breaks, or it may cause unexpected errors.
+2. This `alias` command does not work properly under mac os, need to put all args into one line. it seems bash of mac is not support continue commands `\` in `alias`. (to be fixed)
 
 -----------------------------
 
