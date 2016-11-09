@@ -1,7 +1,7 @@
-Welcome to the wechaty wiki!
+# Connecting ChatBots!
 
-Current is under construction, if you are a wechaty user, contribute is welcome. :)
+Wechaty is a ChatBot Framework for Business. 
 
-[[IDE|IDE]]
+Our goal is to help you straight forward implement your business logic and keep focus, with no need to care about all the complex dirty underwater works.
 
-[[Xvfb|Xvfb]]
+[![Wechaty](https://raw.githubusercontent.com/wechaty/wechaty/master/image/wechaty-logo-en.png)](https://github.com/wechaty/wechaty)
