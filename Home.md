@@ -1,4 +1,4 @@
-# Connecting ChatBots!
+### Connecting ChatBots!
 
 Wechaty is a ChatBot Framework for Business. 
 
