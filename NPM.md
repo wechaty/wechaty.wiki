@@ -26,6 +26,14 @@ package.json
 }
 ```
 
+#### Git push a Single Tag
+
+```shell
+$ git push origin <tag_name>
+```
+
+* http://stackoverflow.com/a/5195913/1123955
+
 See Also: 
 
 * [One simple trick for JavaScript package maintainers to avoid breaking their user’s software and to ship stable releases](https://blog.greenkeeper.io/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617)  
