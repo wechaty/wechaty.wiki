@@ -160,7 +160,7 @@ wechaty.send(msg)
 
 
 ```typescript
-wechaty.send('hello')
+wechaty.say('hello')
 ```
 
 
