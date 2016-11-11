@@ -99,7 +99,7 @@ wechaty.on('friend', (this: Sayable, contact: Contact, request?: FriendRequest) 
 ```ts
 wechaty.on('room-join', (this: Sayable, room: Room, inviteeList: Contact[], inviter: Contact) => {
   const nameList = inviteeList.map(c => c.name()).join(',')
-  console.log(`Room ${room} got new member ${nameList}, invited by ${inviter}`)
+  console.log(`Room ${room.topic()} got new member ${nameList}, invited by ${inviter}`)
 })
 ```
 
@@ -108,7 +108,7 @@ wechaty.on('room-join', (this: Sayable, room: Room, inviteeList: Contact[], invi
 ```typescript
 wechaty.on('room-leave', (this: Sayable, room: Room, leaverList: Contact[]) => {
   const nameList = leaverList.map(c => c.name()).join(',')
-  console.log(`Room ${room} lost member ${nameList}`)
+  console.log(`Room ${room.topic()} lost member ${nameList}`)
 })
 ```
 
@@ -116,7 +116,7 @@ wechaty.on('room-leave', (this: Sayable, room: Room, leaverList: Contact[]) => {
 
 ```typescript
 wechaty.on('room-topic', (this: Sayable, room: Room, topic: string, oldTopic: string, changer: Contact) => {
-  console.log(`Room ${room} topic changed from ${oldTopic} to ${topic} by {changer}`)
+  console.log(`Room ${room.topic()} topic changed from ${oldTopic} to ${topic} by ${changer.name()}`)
 })
 ```
 
