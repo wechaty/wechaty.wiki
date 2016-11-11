@@ -15,6 +15,7 @@ Wechaty supports the following events:
 9. room-topic
 
 
+
 ### 1. Event: `scan`
 
 A `scan` event will be emitted when the bot needs to show you a QR Code for scanning.
