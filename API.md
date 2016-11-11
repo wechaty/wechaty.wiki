@@ -157,6 +157,12 @@ wechaty.send(msg)
 
 `Wechaty` is `Sayable`, this method will send message to `filehelper`, just for logging/reporting usage for your convenience
 
+
+```typescript
+wechaty.send('hello')
+```
+
+
 ## Message Class
 
 All wechat messages will be encapsulated as a Message.
@@ -354,6 +360,15 @@ Room.findAll(query : Query) : Room[]
 ```
 
 ### static Room.find(query: Query): Promise<Room>
+
+
+```typescript
+Room.find({ topic:"/^ding/i"} ) 
+  .then(dingRoom =>{
+  //Room Operation
+  })
+```
+
 
 ### static Room.findAll(query: Query): Promise<Room[]>
 
