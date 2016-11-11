@@ -29,12 +29,12 @@ package.json
 #### Git push a Single Tag
 
 ```shell
-$ git push origin <tag_name>
+$ NO_HOOK=1 git push origin <tag_name>
 ```
 
-* http://stackoverflow.com/a/5195913/1123955
+`NO_HOOK` is introduced here because if we are using the `pre-push` hook, then we need to disable it in order to push tag. The `pre-push` script file for Wechaty lives [here](https://github.com/wechaty/wechaty/blob/master/bin/pre-push)
 
 See Also: 
 
-* [One simple trick for JavaScript package maintainers to avoid breaking their user’s software and to ship stable releases](https://blog.greenkeeper.io/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617)  
-  How to make use of npm’s package distribution tags to create release channels just like Google Chrome’s 
+* [One simple trick for JavaScript package maintainers to avoid breaking their user’s software and to ship stable releases](https://blog.greenkeeper.io/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617) How to make use of npm’s package distribution tags to create release channels just like Google Chrome’s 
+* http://stackoverflow.com/a/5195913/1123955
