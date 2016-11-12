@@ -204,7 +204,17 @@ set the destination as Room for the message
 
 #### 4. Message.to(contactOrRoomId: string): void
 
-set the destination as Room or Contact by id, for the message
+### Message.content(content?: string): string
+
+get the content a message, or set it.
+
+#### 1. Message.content(): string
+
+get the content of the message
+
+#### 2. Message.content(content: string): string
+
+set the content for the message
 
 ### Message.room(room?: Room|string): Room|void
 
