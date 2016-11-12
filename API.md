@@ -186,27 +186,27 @@ set a sender to the message
 
 set a sender to the message by contact id
 
-### Message.to(contact?: Contact|Room|string): Contact|Room|void
+### Message.to(contact?: Contact|string): Contact|void
 
 get the receiver from a message, or set it.
 
-#### 1. Message.to(): Contact|Room
+#### 1. Message.to(): Contact
 
 get the destination of the message
+
+Message.to() will return null if a message is in a room, use Message.room() to get the room.
 
 #### 2. Message.to(contact: Contact): void
 
 set the destination as Contact for the message
 
-#### 3. Message.to(room: Room): void
+#### 3. Message.to(contact: string): void
 
-set the destination as Room for the message
-
-#### 4. Message.to(contactOrRoomId: string): void
+set the destination as Contact by 'weixinhao', for the message
 
 ### Message.content(content?: string): string
 
-get the content a message, or set it.
+get the content from a message, or set it.
 
 #### 1. Message.content(): string
 
