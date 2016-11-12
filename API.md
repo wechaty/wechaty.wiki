@@ -188,7 +188,9 @@ set a sender to the message by contact id
 
 ### Message.to(contact?: Contact|string): Contact|void
 
-get the receiver from a message, or set it.
+get the receiver from a message, or set it. 
+
+only deal with Contact, if you need Room, try Message.room()
 
 #### 1. Message.to(): Contact
 
@@ -202,7 +204,7 @@ set the destination as Contact for the message
 
 #### 3. Message.to(contact: string): void
 
-set the destination as Contact by 'weixinhao', for the message
+set the destination as Contact by 'weixin', for the message
 
 ### Message.content(content?: string): string
 
