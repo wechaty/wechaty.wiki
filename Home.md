@@ -6,5 +6,5 @@
 
 Wechaty is a ChatBot Framework for Business. 
 
-Our goal is to help you straight forward implement your business logic and keep focus, with no need to care about all the complex dirty underwater works.
+Our goal is to help you straight forward implement your business logic and keep focus, without the care about any unrelated complex dirty underwater works.
 
