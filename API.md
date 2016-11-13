@@ -239,6 +239,18 @@ set the room for a Message
 
 set the room by id for a Message
 
+### Message.type(): number<void>
+
+get the type of a  message.
+
+some known value of the type list here is:
+    1. TEXT:               1,
+    1. IMAGE:              3,
+    1. VOICE:              34,
+    1. SHARECARD:          42,
+    1. APP:                49,
+    1. SYS:                10000,
+
 ### Message.say(content: string): Promise<void>
 
 reply a message to the sender.
@@ -275,6 +287,14 @@ if (message.self()) {
 ### Contact.id: string
 
 Uniq id
+
+### Contact.weixin(): string
+
+get weixin number from a contact
+
+### Contact.star(): boolean
+
+true for star friend, false for no star friend,.
 
 ### Contact.name(): string
 
