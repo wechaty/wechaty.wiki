@@ -123,6 +123,9 @@ wechaty.on('room-topic', (this: Sayable, room: Room, topic: string, oldTopic: st
 ## Wechaty Class
 Main bot class.
 
+### Wechaty.instance(profile:string): Wechaty
+create a bot instance
+
 ```typescript
 const bot = Wechaty.instance({
   profile
