@@ -244,12 +244,12 @@ set the room by id for a Message
 get the type of a  message.
 
 some known value of the type list here is:
-    1. TEXT:               1,
-    1. IMAGE:              3,
-    1. VOICE:              34,
-    1. SHARECARD:          42,
-    1. APP:                49,
-    1. SYS:                10000,
+* TEXT      1     
+* IMAGE     3     
+* VOICE     34    
+* SHARECARD 42    
+* APP       49    
+* SYS       10000 
 
 ### Message.say(content: string): Promise<void>
 
