@@ -241,7 +241,7 @@ set the room by id for a Message
 
 ### Message.type(): number<void>
 
-get the type of a  message.
+get the type of a Message.
 
 some known value of the type list here is:
 * TEXT      1     
@@ -288,14 +288,6 @@ if (message.self()) {
 
 Uniq id
 
-### Contact.weixin(): string
-
-get weixin number from a contact
-
-### Contact.star(): boolean
-
-true for star friend, false for no star friend,.
-
 ### Contact.name(): string
 
 get name from a contact
@@ -310,7 +302,16 @@ set remark name to a contact
 
 return a Promise<boolean>, true for modify successful, false for failure.
 
+### Contact.weixin(): string
+
+get weixin number from a contact
+
+### Contact.star(): boolean
+
+true for star friend, false for no star friend
+
 ### Contact.ready(): Promise<Contact>
+
 A Contact may be not fully initialized yet. Call `ready()` to confirm we get all the data needed.
 
 Return a Promise, will be resolved when all data is ready.
