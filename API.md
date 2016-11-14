@@ -239,7 +239,7 @@ set the room for a Message
 
 set the room by id for a Message
 
-### Message.type(): number<void>
+### Message.type(): MsgType<void>
 
 get the type of a Message.
 
