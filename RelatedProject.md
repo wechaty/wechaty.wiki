@@ -30,6 +30,7 @@
 
 ### Android
 1. [反向weixinxxx.apk](https://github.com/xiangzhai/qwx/tree/android)
+1. [微信抢红包插件](https://github.com/geeeeeeeeek/WeChatLuckyMoney)
 
 ### dotNET
 1. [WeChat.NET](https://github.com/sherlockchou86/WeChat.NET) WeChat.NET client based on web wechat
