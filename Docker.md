@@ -30,7 +30,6 @@ $ function wechaty() {
     zixia/wechaty:0.5.9 \
     "$@"
 }
-'
 
 $ wechaty mybot.js
 ```
