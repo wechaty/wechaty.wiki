@@ -21,12 +21,15 @@ Wechaty.instance() // Singleton
 .init()
 ^D
 
-$ alias wechaty='docker run \
+$ function wechaty() {
+  docker run \
     -t -i --rm \
     -e WECHATY_LOG="$WECHATY_LOG" \
     --volume="$(pwd)":/bot \
     --name=wechaty \
     zixia/wechaty:0.5.9 \
+    "$@"
+}
 '
 
 $ wechaty mybot.js
