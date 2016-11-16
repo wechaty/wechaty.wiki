@@ -27,7 +27,7 @@ $ function wechaty() {
     -e WECHATY_LOG="$WECHATY_LOG" \
     --volume="$(pwd)":/bot \
     --name=wechaty \
-    zixia/wechaty:0.5.9 \
+    zixia/wechaty:0.6.22 \
     "$@"
 }
 
