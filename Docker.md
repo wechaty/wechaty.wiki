@@ -61,7 +61,7 @@ Notice:
 -----------------------------
 
 
-#### Wechaty Hostie
+#### Run Wechaty as a Chatie
 
 ```bash
 export TOKEN="your token here"
