@@ -27,7 +27,7 @@ $ function wechaty() {
     -e WECHATY_LOG="$WECHATY_LOG" \
     --volume="$(pwd)":/bot \
     --name=wechaty \
-    zixia/wechaty:0.6.22 \
+    zixia/wechaty:latest \
     "$@"
 }
 
@@ -44,7 +44,7 @@ see? death easy to use!
 1. `-e WECHATY_LOG="$WECHATY_LOG"` : Pass the environment variable `WECHATY_LOG` into the container
 1. `--volume="$(pwd)":/bot` : Bind current directory(`"$(pwd)"`) to '`/bot`' inside the container, by mounting the volume
 1. `--name=wechaty` : Assign `wechaty` as the container name
-1. `zixia/wechaty` : Image name on docker hub, here's our [zixia/wechaty](https://hub.docker.com/r/zixia/wechaty)
+1. `zixia/wechaty:latest` : Image name on docker hub, here's our [zixia/wechaty](https://hub.docker.com/r/zixia/wechaty) with `latest` version
 1. `mybot.js` : File contains code wrote by you, should be placed in current directory `./`
 
 * Work Log: [Dockerize Wechaty for easy start #66](https://github.com/wechaty/wechaty/issues/66)
