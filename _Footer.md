@@ -1,1 +1,1 @@
-Copyright 2016 www.wechaty.io
+Copyright 2016 www.wechaty.io - License: `CC BY-SA 4.0`
