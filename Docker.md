@@ -54,6 +54,20 @@ Notice:
 1. Pay attention for the operation of 'alias wechaty', you shouldn't print extra space or line breaks, or it may cause unexpected errors.
 2. This `alias` command does not work properly under mac os, need to put all args into one line. it seems bash of mac is not support continue commands `\` in `alias`. (to be fixed)
 
+### Run Examples
+
+There's many Wechaty ChatBot Examples in the `example` directory, and all of them are writen in TypeScript.
+
+Run example ChatBot is as easy as run hello world example above, as long as you are using Docker:
+
+```shell
+$ cd example
+
+$ wechaty media-file-bot.ts
+```
+
+Bravo!
+
 ### How to Install Docker
 
 * [Install Docker and run hello-world in 3 minutes](https://docs.docker.com/engine/getstarted/step_one/)
