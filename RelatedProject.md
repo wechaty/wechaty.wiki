@@ -60,6 +60,10 @@
 
 1. [ChatBot Magazine](https://chatbotsmagazine.com/)
 
+## Event
+
+1. [Bots, conversational software and community](https://talkabot.ai/)
+
 * Useful links:
 
 https://news.ycombinator.com/item?id=5388444
