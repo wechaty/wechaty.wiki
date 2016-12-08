@@ -55,6 +55,9 @@
 ## Framework
 1. [Bot Framework](https://dev.botframework.com/) Build and connect intelligent bots to interact with your users naturally wherever they are, from text/SMS to Skype, Slack, Office 365 mail and other popular services. from Microsoft
 
+## Media
+
+1. [ChatBot Magazine](https://chatbotsmagazine.com/)
 
 * Useful links:
 
