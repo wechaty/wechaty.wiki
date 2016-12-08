@@ -43,6 +43,7 @@
 ## Application
 1. [助手管家](http://72c.me/a/m/yhmhrh) It's an Official Account of wechat, which can manage your personal wechat account as a robot assistant.
 1. [微群管家](http://www.wqchat.com/) 微信聊天机器人管理服务 with [Wechat Official Account like Web API](http://www.shanliulian.com/w/app/index.php?i=3&c=entry&do=de_help&m=weiq)
+1. [GupShup](https://www.gupshup.io/developer/home) Tools for coders and non-coders alike to simplify bot building.
 
 ## Service
 1. [Luis.ai](https://www.luis.ai) Language Understanding Intelligent Service (LUIS) offers a fast and effective way of adding language understanding to applications from Microsoft
