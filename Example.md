@@ -19,4 +19,14 @@ $ cd wechaty
 $ npm run ts-node example/ding-dong-bot.ts
 ```
 
+If you prefer JavaScript version:
+
+```shell
+$ cd wechaty
+
+$ npm run dist
+
+$ node dist/example/ding-dong-bot.js
+```
+
 That's it.
