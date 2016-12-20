@@ -1,11 +1,22 @@
-Notice that you need to wait a moment while bot tries to get the login QRCode from Wechat. As soon as the bot gets login QRCode URL, he will print URL out. You need to scan the QR code on wechat and confirm login.
+Here's some example bots powered by Wechaty:
 
-After that, the bot will be on duty. 
+1. [ding-dong-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/ding-dong-bot.ts) - Auto Reply Message
+1. [contact-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/contact-bot.ts) -	List All Contacts by Wechat ID & Name
+1. [friend-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/friend-bot.ts) - Auto Accept Friend Request
+1. [media-file-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/media-file-bot.ts) - Save Media Attachment in Message to Local File
+1. [speech-to-text-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/speech-to-text-bot.ts) - Convert Voice Message to Text
+1. [room-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/room-bot.ts) - Manage Chat Room
+1. [tuling123-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/tuling123-bot.ts) - Answer Any Question
+1. [api-ai-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/api-ai-bot.ts) - Integrate with api.ai for Intents & Entities
 
-## 2. Advanced: dozens of lines
-Here's a chatbot [ding-dong-bot](https://github.com/wechaty/wechaty/blob/master/example/ding-dong-bot.ts) who can reply _dong_ when receives a message _ding_.
+# How to Run
 
-## 3. Hardcore: hundreds of lines
-Here's a chatbot [api-ai-bot](https://github.com/wechaty/wechaty/blob/master/example/api-ai-bot.ts), who can slightly understand NLP.
+For example, you want to run `ding-dong-bot`:
 
-Natural Language Understanding enabled by [api.AI](https://api.ai), you can get your module on api.AI by its free plan.
+```shell
+$ cd wechaty
+
+$ npm run ts-node example/ding-dong-bot.ts
+```
+
+That's it.
