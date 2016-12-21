@@ -128,7 +128,7 @@ create a bot instance
 
 ```typescript
 const bot = Wechaty.instance({
-  profile
+  profile: 'my-bot'
 })
 ```
 
