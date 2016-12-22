@@ -20,3 +20,7 @@ See more about:
 * Know more about TAP: [Why I use Tape Instead of Mocha & So Should You](https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4)
 * [Log](https://github.com/wechaty/wechaty/wiki/Log)
 * [Debug](https://github.com/wechaty/wechaty/wiki/Debug)
+
+### Links
+
+1. [Using proxyquire to mock dependencies for unit tests with ES6 Modules](http://stackoverflow.com/a/39258017/1123955)
