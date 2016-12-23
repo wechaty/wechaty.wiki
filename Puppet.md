@@ -7,3 +7,5 @@ Powered by WebDriver
 * [在Genymotion中使用微信](https://blog.slinuxer.com/2015/09/在genymotion中使用微信)
 * [使用Android模拟器实现多个微信的运行](http://www.cfan.com.cn/2016/0419/125806.shtml)
 * [XPrivacy破解微信禁止模拟器登录](https://gqqnbig.me/2015/01/18/破解微信禁止模拟器登录/)
+* [Yet another Docker container with Android SDK and Android emulator](https://github.com/tracer0tong/android-emulator)
+* [Android and emulator with gradle cache.](https://hub.docker.com/r/ksoichiro/android-emulator/)
