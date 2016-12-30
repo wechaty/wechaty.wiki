@@ -730,6 +730,7 @@ Room.findAll(query : Query) : Room[]
 
 ### static Room.find(query: Query): Promise<Room>
 
+find room by topic, if find room more than one, return the first one.
 
 ```typescript
 Room.find({ topic:"/^ding/i"} ) 
@@ -738,12 +739,17 @@ Room.find({ topic:"/^ding/i"} )
   })
 ```
 
-
 ### static Room.findAll(query: Query): Promise<Room[]>
+
+find room by topic, return all the match room
 
 ### static Room.create(contactList: Contact[], topic?: string): Promise<void>
 
+create a new room.
+
 ### Room.add(contact: Contact): Promise<void>
+
+add contact in a room
 
 ```typescript
 const friend = message.get('from')
@@ -755,21 +761,105 @@ if (room) {
 
 ### Room.del(contact: Contact): void
 
+delete a contact from room
+
 ### Room.topic(): string
+
+get topic from room
 
 ### Room.topic(newTopic: string): void
 
+set topic for room 
+
 ### Room.nick(contact: Contact): string
+
+get contact's alias in room.
 
 ### Room.has(contact Contact): boolean
 
-### Room.refresh(): Promise<Room>
+Check if the room has member `contact`. 
+
+Return `true` if has contact, else return false.
 
 ### Room.owner(): Contact|null
 
+get room's owner from room.
+
+not recommand, because cannot always get the owner
+
 ### Room.member(name: string): Contact|null
 
+find contact by name in room
+
 ### Room.memberList(): Contact[]
+
+get all room member from room
+
+### Room.toString(): string
+
+get room id from room
+
+### Room.toStringEx(): string
+
+get format info from room, info looks like: Room({topic}[id])
+
+### Room.dump()
+
+print room dump info, info list as follows:
+```
+======= dump Room =======
+id: 
+encryId: 
+topic:
+ownerUin: 
+memberList: 
+nickMap: 
+```
+
+### Room.dumpRaw()
+
+print room dump raw info, info list as follows:
+```
+======= dump raw Room =======
+Alias:
+AppAccountFlag: 
+AttrStatus: 
+ChatRoomId:
+ChatRoomOwner: 
+City:
+ContactFlag: 
+DisplayName:
+EncryChatRoomId: 
+HeadImgUpdateFlag: 
+HeadImgUrl: 
+seq=0&username=@@fbe96823ec4c12f6dce7786dd6156aa78bb9270b98ddedc8bfbcf0df7c832db4&skey=
+HideInputBarFlag: 
+KeyWord:
+MMFromBatchGet:
+MMFromBatchget:
+MMInChatroom:
+MMOrderSymbol:
+MemberCount: 
+MemberList:
+NickName:
+OwnerUin: 
+PYInitial:
+PYQuanPin:
+Province:
+RemarkName:
+RemarkPYInitial:
+RemarkPYQuanPin:
+Sex: 
+Signature:
+SnsFlag: 
+StarFriend: 
+Statues: 
+Uin: 
+UniFriend: 
+UserName: 
+VerifyFlag: 
+stranger:
+```
 
 ## Class FriendRequest
 
