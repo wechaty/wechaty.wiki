@@ -466,6 +466,8 @@ verify message
 
 accept a friend request
 
+return a Promise, true for accept successful, false for failure.
+
 ### FriendRequest.send(contact: Contact, hello: string): void
 
 send a new friend request
