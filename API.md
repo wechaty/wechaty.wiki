@@ -342,7 +342,7 @@ same `as _counter`
 
 get type and content from message, get string like this: {m.type()} + content
 
-### Message.getSenderString: string
+### Message.getSenderString(): string
 
 get sender info from message
 
