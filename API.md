@@ -78,8 +78,8 @@ The `message` here is a [Message](#class-message).
 
 `friend` event will be fired when we got a new friend request, or friendship is confirmed.
 
-1. if `request?: FriendRequest` is set, then it's a friend request
-1. if `request?: FriendRequest` is not set, then it's a friendship confirmation
+1. If `request?: FriendRequest` is set, then it's a friend request
+1. If `request?: FriendRequest` is not set, then it's a friendship confirmation
 
 ```ts
 wechaty.on('friend', (this: Sayable, contact: Contact, request?: FriendRequest) => {
@@ -122,7 +122,7 @@ wechaty.on('room-topic', (this: Sayable, room: Room, topic: string, oldTopic: st
 Main bot class.
 
 ### Wechaty.instance(profile:string): Wechaty
-create a bot instance
+Create a bot instance
 
 ```typescript
 const bot = Wechaty.instance({
@@ -145,7 +145,7 @@ wechaty.init()
 ```
 
 ### Wechaty.send(message: Message): Wechaty
-send a `message`
+Send a `message`
 
 ```typescript
 const msg = new Message()
@@ -173,75 +173,75 @@ All wechat messages will be encapsulated as a Message.
 
 ### Message.from(contact?: Contact|string): Contact
 
-get the sender from a message, or set it.
+Get the sender from a message, or set it.
 
 #### 1. Message.from(): Contact
 
-get the sender from a message.
+Get the sender from a message.
 
 #### 2. Message.from(contact: Contact): void
 
-set a sender to the message
+Set a sender to the message
 
 #### 3. Message.from(contactId: string): void
 
-set a sender to the message by contact id
+Set a sender to the message by contact id
 
 ### Message.to(contact?: Contact|string): Contact|void
 
-get the receiver from a message, or set it. 
+Get the receiver from a message, or set it. 
 
-only deal with Contact, if you need Room, try Message.room()
+Only deal with Contact, if you need Room, try Message.room()
 
 #### 1. Message.to(): Contact
 
-get the destination of the message
+Get the destination of the message
 
 Message.to() will return null if a message is in a room, use Message.room() to get the room.
 
 #### 2. Message.to(contact: Contact): void
 
-set the destination as Contact for the message
+Set the destination as Contact for the message
 
 #### 3. Message.to(contact: string): void
 
-set the destination as Contact by 'weixin', for the message
+Set the destination as Contact by 'weixin', for the message
 
 ### Message.content(content?: string): string
 
-get the content from a message, or set it.
+Get the content from a message, or set it.
 
 #### 1. Message.content(): string
 
-get the content of the message
+Get the content of the message
 
 #### 2. Message.content(content: string): string
 
-set the content for the message
+Set the content for the message
 
 ### Message.room(room?: Room|string): Room|void
 
-get the room from a message, or set it.
+Get the room from a message, or set it.
 
 #### 1. Message.room(): Room | null
 
-get the room from Message. 
+Get the room from the message. 
 
-if the message is not in a room, then will return `null`
+If the message is not in a room, then will return `null`
 
 #### 2. Message.room(room: Room): void
 
-set the room for a Message
+Set the room for a message
 
 #### 3. Message.room(roomId: string): void
 
-set the room by id for a Message
+Set the room by id for a message
 
 ### Message.type(): MsgType
 
-get the type from Message.
+Get the type from the message.
 
-some known value of the type list here is:
+Some known value of the type list here is:
 * TEXT               1  
 * IMAGE              3     
 * VOICE              34    
@@ -264,9 +264,9 @@ some known value of the type list here is:
 
 ### Message.typeApp(): AppMsgType
 
-get app type from message, if not apptype, return 0
+Get the app type from message, if not apptype, return 0
 
-some known value of the type list here is:
+Some known value of the type list here is:
 * TEXT                      1
 * IMG                       2
 * AUDIO                     3
@@ -287,23 +287,23 @@ some known value of the type list here is:
 
 ### Message.typeEx(): string | number
 
-get type name from message, list as `Message.type()` shows
+Get the type name from a message, list as `Message.type()` shows
 
 ### Message.toString(): string
 
-get format content from message, content strip html, Emoji, escape.
+Get the format content from a message, content strip html, Emoji, escape.
 
 ### Message.toStringDigest(): string
 
-get format content from message, content example: {typeEx()}[text]
+Get the format content from a message, content example: {typeEx()}[text]
 
 ### Message.toStringEx(): string
 
-get format content from message, content example: MediaMessage#counter(getSenderString():getContentString())
+Get the format content from a message, content example: MediaMessage#counter(getSenderString():getContentString())
 
 ### Message.say(content: string): Promise<void>
 
-reply a message to the sender.
+Reply a message to the sender.
 
 ### Message.ready(): Promise<Message>
 
@@ -332,26 +332,26 @@ if (message.self()) {
 
 ### Message._counter: number
 
-get the serial number from message
+Fet the serial number from a message
 
 ### Message.count(): number
 
-same `as _counter`
+Same `as _counter`
 
 ### Message.getContentString(): string
 
-get type and content from message, get string like this: {m.type()} + content
+Get the format content from a message, format content example: {m.type()} + content
 
 ### Message.getSenderString(): string
 
-get sender info from message
+Get the sender from a message
 
-* if message not in room, get string like this: <name>
-* if message in the room, get string like this: <name:topic>
+* If the message not in a room, sender example : <name>
+* If the message in a room, sender example: <name:topic>
 
 ### Message.id: string
 
-get id from message
+Get the id from a message
 
 ### Message.readyStream():Promise<NodeJS.ReadableStream>
 
@@ -359,11 +359,11 @@ Call readyStream() to confirm we get all the ReadableStream media data needed. e
 
 ### Message.filename():string
 
-get filename from media message, if not media message, throw Error
+Get the filename from a media message, if not media message, throw Error
  
 ### Message.rawObj: string
 
-get rawObj from message, rawObj as follows:
+Get the rawObj from a message, rawObj as follows:
 
 ```
 { MsgId: 
@@ -422,7 +422,7 @@ get rawObj from message, rawObj as follows:
 
 ### Message.dump()
 
-print dump info from message, info as follows:
+Print dump info from a message, info as follows:
 
 ```
 ======= dump message =======
@@ -439,7 +439,7 @@ url:
 
 ### Message.dumpRaw()
 
-print raw dump info from message, info as follows:
+Print raw dump info from a message, info as follows:
 
 ```
 MsgId:
@@ -492,33 +492,33 @@ Uniq id
 
 ### Contact.name(): string | '' 
 
-get name from a contact
+Get the name from a contact
 
 ### Contact.city(): string | undefined
 
-get region 'city' from a contact
+Get the region 'city' from a contact
 
-contact should be ready first, or it may get undefine
+Contact should be ready first, or it may get undefine
 
 ### Contact.province(): string | undefined
 
-get region 'province' from a contact
+Get the region 'province' from a contact
 
-contact should be ready first, or it may get undefine
+Contact should be ready first, or it may get undefine
 
 ### Contact.gender(): Gender | undefine
 
-get gender from a contact: 
+Get the gender from a contact: 
 
 * Unknown = 0,
 * Male    = 1,
 * Female  = 2,
 
-contact should be ready first, or it may get undefine
+Contact should be ready first, or it may get undefine
 
 ### Contact.avatar():
 
-save avatar to file, simple code as follows: (save contact avator to file `${contact.name()}.jpg`)
+Save avatar to file, simple code as follows: (save contact avator to file `${contact.name()}.jpg`)
 
 ```
 // contact: Contact
@@ -530,23 +530,27 @@ avatarReadStream.pipe(avatarWriteStream)
 
 ### Contact.remark(): string | null
 
-get remark name from a contact
+Get the remark name from a contact
 
 ### Contact.remark(remark: string): Promise<boolean>
 
-set remark name to a contact
+Set remark name to a contact
 
-return a Promise<boolean>, true for modify successful, false for failure.
+Return a Promise<boolean>, true for modify successful, false for failure.
 
 ### Contact.weixin(): string | ''
 
-get weixin number from a contact, sometimes cannot get weixin number due to weixin security mechanism, not recommend.
+Get the weixin number from a contact, 
+
+Sometimes cannot get weixin number due to weixin security mechanism, not recommend.
 
 ### Contact.star(): boolean
 
-true for star friend, false for no star friend
+Check it the contact is star contact.
 
-contact should be ready first, or it may get null
+True for star friend, False for no star friend
+
+Contact should be ready first, or it may get null
 
 ### Contact.ready(): Promise<Contact>
 
@@ -563,39 +567,41 @@ contact.ready()
 
 ### Contact.isReady(): boolean
 
-true for contact load ready, false for not ready
+Check if contact is fully initialized.
+
+True for contact initialized successfuly, False for not initialized yet
 
 ### Contact.refresh(): Promise<this>
 
-refresh contact data make it ready
+Force reload data for Contact
 
 ### Contact.self(): boolean
 
-true for contact is bot, false for contact not bot
+Check if contact is self
 
-contact should be ready first, or it may get null
+True for contact is self, False for contact is others
 
-### Contact.star(): boolean
-
-true for star contact, false for not star contact
+Contact should be ready first, or it may get null
 
 ### Contact.stranger(): boolean
 
-true for not friend of bot, false for friend of bot
+Check if contact is strange
 
-contact should be ready first, or it may get null
+True for not friend of the bot, False for friend of the bot
+
+Contact should be ready first, or it may get null
 
 ### Contact.say(content: string): Promise<void>
 
-say `content` to Contact
+Say `content` to Contact
 
 ### Contact.toString(): string
 
-return contact.remark || contact.name || contact.id
+Return contact.remark || contact.name || contact.id
 
 ### Contact.dump()
 
-print contact info on the screen. info as follows:
+Print contact info on the screen. info as follows:
 
 ```
 ======= dump contact =======
@@ -616,7 +622,7 @@ avatar:
 
 ### Contact.dumpRaw()
 
-print raw contact info on the screen. info as follows:
+Print raw contact info on the screen. info as follows:
 
 ```
 ======= dump raw contact =======
@@ -667,9 +673,9 @@ Doc is cheap, show you code: [Example/Room-Bot](https://github.com/wechaty/wecha
 
 ### Room.say(content: string, replyTo: Contact|Contact[]): Promise<void>
 
-say `content` inside Room.
+Say `content` inside Room.
 
-if you set `replyTo`, then `say()` will mention them as well.
+If you set `replyTo`, then `say()` will mention them as well.
 > "@replyTo content"
 
 ### Room.ready(): Promise<Room>
@@ -686,13 +692,13 @@ room.ready()
 
 ### Room.refresh(): Promise<Room>
 
-force reload data for Room
+Force reload data for Room
 
 ### Room Events
 
 `this` is `Sayable` for all listeners.
 
-which means there will be a `this.say()` the method inside listener call, you can use it sending a message to `filehelper`, just for logging/reporting usage for your convenience.
+Which means there will be a `this.say()` the method inside listener call, you can use it sending a message to `filehelper`, just for logging/reporting usage for your convenience.
 
 #### Event: `join`
 
@@ -730,7 +736,7 @@ Room.findAll(query : Query) : Room[]
 
 ### static Room.find(query: Query): Promise<Room>
 
-find room by topic, if find room more than one, return the first one.
+Find room by topic, if the result more than one, return the first one.
 
 ```typescript
 Room.find({ topic:"/^ding/i"} ) 
@@ -741,15 +747,15 @@ Room.find({ topic:"/^ding/i"} )
 
 ### static Room.findAll(query: Query): Promise<Room[]>
 
-find room by topic, return all the match room
+Find room by topic, return all the match room
 
 ### static Room.create(contactList: Contact[], topic?: string): Promise<void>
 
-create a new room.
+Create a new room.
 
 ### Room.add(contact: Contact): Promise<void>
 
-add contact in a room
+Add contact in a room
 
 ```typescript
 const friend = message.get('from')
@@ -761,51 +767,51 @@ if (room) {
 
 ### Room.del(contact: Contact): void
 
-delete a contact from room
+Delete a contact from the room
 
 ### Room.topic(): string
 
-get topic from room
+Get topic from the room
 
 ### Room.topic(newTopic: string): void
 
-set topic for room 
+Set topic for the room 
 
 ### Room.nick(contact: Contact): string
 
-get contact's alias in room.
+Get the contact's alias in room.
 
 ### Room.has(contact Contact): boolean
 
 Check if the room has member `contact`. 
 
-Return `true` if has contact, else return false.
+Return `true` if has contact, else return `false`.
 
 ### Room.owner(): Contact|null
 
-get room's owner from room.
+Get room's owner from the room.
 
-not recommand, because cannot always get the owner
+Not recommand, because cannot always get the owner
 
 ### Room.member(name: string): Contact|null
 
-find contact by name in room
+Find the contact by name in room
 
 ### Room.memberList(): Contact[]
 
-get all room member from room
+Get all room member from the room
 
 ### Room.toString(): string
 
-get room id from room
+Get room id from the room
 
 ### Room.toStringEx(): string
 
-get format info from room, info looks like: Room({topic}[id])
+Get format info from the room, info example: Room({topic}[id])
 
 ### Room.dump()
 
-print room dump info, info list as follows:
+Print room dump info, info list as follows:
 ```
 ======= dump Room =======
 id: 
@@ -818,7 +824,7 @@ nickMap:
 
 ### Room.dumpRaw()
 
-print room dump raw info, info list as follows:
+Print room dump raw info, info list as follows:
 ```
 ======= dump raw Room =======
 Alias:
@@ -882,17 +888,17 @@ Doc is cheap, read code: [Example/Friend-Bot](https://github.com/wechaty/wechaty
 
 ### FriendRequest.hello: string
 
-verify message
+Verify message
 
 ### FriendRequest.accept(): void
 
-accept a friend request
+Accept a friend request
 
-return a Promise, true for accept successful, false for failure.
+Return a Promise, true for accept successful, false for failure.
 
 ### FriendRequest.send(contact: Contact, hello: string): void
 
-send a new friend request
+Send a new friend request
 
 ```typescript
 const from = message.from()
