@@ -313,6 +313,7 @@ get gender from a contact:
 save avatar to file, simple code as follows: (save contact avator to file `${contact.name()}.jpg`)
 
 ```
+// contact: Contact
 const avatarFileName = `${contact.name()}.jpg`
 const avatarReadStream = await contact.avatar()
 const avatarWriteStream = createWriteStream(avatarFileName)
