@@ -288,11 +288,38 @@ if (message.self()) {
 
 Uniq id
 
-### Contact.name(): string
+### Contact.name(): string || '' 
 
 get name from a contact
 
-### Contact.remark(): string
+### Contact.city(): string || undefined
+
+get Region 'city' from a contact
+
+### Contact.province(): string || undefined
+
+get Region 'province' from a contact
+
+### Contact.gender(): Gender || undefine
+
+get gender from a contact: 
+
+* Unknown = 0,
+* Male    = 1,
+* Female  = 2,
+
+### Contact.avatar():
+
+save avatar to file, simple code as follows: (save contact avator to file `${contact.name()}.jpg`)
+
+```
+const avatarFileName = `${contact.name()}.jpg`
+const avatarReadStream = await contact.avatar()
+const avatarWriteStream = createWriteStream(avatarFileName)
+avatarReadStream.pipe(avatarWriteStream)
+```
+
+### Contact.remark(): string || null
 
 get remark name from a contact
 
@@ -302,9 +329,9 @@ set remark name to a contact
 
 return a Promise<boolean>, true for modify successful, false for failure.
 
-### Contact.weixin(): string
+### Contact.weixin(): string || ''
 
-get weixin number from a contact
+get weixin number from a contact, sometimes cannot get weixin number due to weixin security mechanism, not recommend.
 
 ### Contact.star(): boolean
 
@@ -323,9 +350,99 @@ contact.ready()
         })
 ```
 
+### Contact.isReady(): boolean
+
+true for contact load ready, false for not ready
+
+### Contact.refresh(): Promise<this>
+
+refresh contact data make it ready
+
+### Contact.self(): boolean
+
+true for contact is bot, false for contact not bot
+
+### Contact.star(): boolean
+
+true for star contact, false for not star contact
+
+### Contact.stranger(): boolean
+
+true for not friend of bot, false for friend of bot
+
 ### Contact.say(content: string): Promise<void>
 
 say `content` to Contact
+
+### Contact.toString(): string
+
+return contact.remark || contact.name || contact.id
+
+### Contact.dump()
+
+print contact info on the screen. info as follows:
+
+```
+======= dump contact =======
+id: 
+uin: 
+weixin:
+name:
+remark:
+sex: 
+province:
+city:
+signature:
+address:
+star:
+stranger:
+avatar: 
+```
+
+### Contact.dumpRaw()
+
+print raw contact info on the screen. info as follows:
+
+```
+======= dump raw contact =======
+Alias:
+AppAccountFlag: 
+AttrStatus:
+ChatRoomId: 
+City:
+ContactFlag:
+DisplayName:
+EncryChatRoomId: 
+HeadImgUrl: 
+HideInputBarFlag: 
+KeyWord:
+MMFromBatchGet:
+MMFromBatchget:
+MMOrderSymbol:
+MemberCount: 
+MemberList:
+NickName:
+OwnerUin: 
+PYInitial:
+PYQuanPin:
+Province:
+RemarkName:
+RemarkPYInitial:
+RemarkPYQuanPin:
+Sex: 
+Signature:
+SnsFlag: 
+StarFriend: 
+Statues: 
+Uin: 
+UniFriend: 
+UserName: 
+VerifyFlag: 
+_h: 50
+_index:
+_offsetTop:
+stranger:
+```
 
 ## Class Room
 
