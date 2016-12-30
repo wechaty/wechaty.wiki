@@ -314,10 +314,6 @@ if (message.self()) {
 }
 ```
 
-### Message.count(): number
-
-Get the serial number from a message
-
 ### Message.id: string
 
 Get the id from a message
