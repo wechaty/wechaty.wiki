@@ -294,11 +294,11 @@ get name from a contact
 
 ### Contact.city(): string || undefined
 
-get Region 'city' from a contact
+get region 'city' from a contact
 
 ### Contact.province(): string || undefined
 
-get Region 'province' from a contact
+get region 'province' from a contact
 
 ### Contact.gender(): Gender || undefine
 
