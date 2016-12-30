@@ -14,8 +14,6 @@ Wechaty supports the following events:
 8. room-leave
 9. room-topic
 
-
-
 ### 1. Event: `scan`
 
 A `scan` event will be emitted when the bot needs to show you a QR Code for scanning.
@@ -239,17 +237,69 @@ set the room for a Message
 
 set the room by id for a Message
 
-### Message.type(): MsgType<void>
+### Message.type(): MsgType
 
-get the type of a Message.
+get the type from Message.
 
 some known value of the type list here is:
-* TEXT      1     
-* IMAGE     3     
-* VOICE     34    
-* SHARECARD 42    
-* APP       49    
-* SYS       10000 
+* TEXT               1  
+* IMAGE              3     
+* VOICE              34    
+* VERIFYMSG          37
+* POSSIBLEFRIEND_MSG 40
+* SHARECARD          42
+* VIDEO              43
+* EMOTICON           47
+* LOCATION           48
+* APP                49
+* VOIPMSG            50
+* STATUSNOTIFY       51
+* VOIPNOTIFY         52
+* VOIPINVITE         53
+* MICROVIDEO         62    
+* APP                49   
+* SYSNOTICE          9999 
+* SYS                10000 
+* RECALLED           10002
+
+### Message.typeApp(): AppMsgType
+
+get app type from message, if not apptype, return 0
+
+some known value of the type list here is:
+* TEXT                      1
+* IMG                       2
+* AUDIO                     3
+* VIDEO                     4
+* URL                       5
+* ATTACH                    6
+* OPEN                      7
+* EMOJI                     8
+* VOICE_REMIND              9
+* SCAN_GOOD                 10
+* GOOD                      13
+* EMOTION                   15
+* CARD_TICKET               16
+* REALTIME_SHARE_LOCATION   17
+* TRANSFERS                 2e3
+* RED_ENVELOPES             2001
+* READER_TYPE               100001
+
+### Message.typeEx(): string | number
+
+get type name from message, list as `Message.type()` shows
+
+### Message.toString(): string
+
+get format content from message, content strip html, Emoji, escape.
+
+### Message.toStringDigest(): string
+
+get format content from message, content example: {typeEx()}[text]
+
+### Message.toStringEx(): string
+
+get format content from message, content example: MediaMessage#counter(getSenderString():getContentString())
 
 ### Message.say(content: string): Promise<void>
 
@@ -278,6 +328,158 @@ Return `true` for send from self, `false` for send from others.
 if (message.self()) {
   console.log('this message is sent by myself!')
 }
+```
+
+### Message._counter: number
+
+get the serial number from message
+
+### Message.count(): number
+
+same `as _counter`
+
+### Message.getContentString(): string
+
+get type and content from message, get string like this: {m.type()} + content
+
+### Message.getSenderString: string
+
+get sender info from message
+
+* if message not in room, get string like this: <name>
+* if message in the room, get string like this: <name:topic>
+
+### Message.id: string
+
+get id from message
+
+### Message.readyStream():Promise<NodeJS.ReadableStream>
+
+Call readyStream() to confirm we get all the ReadableStream media data needed. eg: voice, photo, video ...
+
+### Message.filename():string
+
+get filename from media message, if not media message, throw Error
+ 
+### Message.rawObj: string
+
+get rawObj from message, rawObj as follows:
+
+```
+{ MsgId: 
+  FromUserName: 
+  ToUserName: 
+  MsgType: 
+  Content: 
+  Status: 
+  ImgStatus: 
+  CreateTime:
+  VoiceLength: 
+  PlayLength: 
+  FileName: 
+  FileSize: 
+  MediaId: 
+  Url: 
+  AppMsgType: 
+  StatusNotifyCode: 
+  StatusNotifyUserName: 
+  RecommendInfo:
+   { UserName: 
+     NickName: 
+     QQNum: 
+     Province: 
+     City: 
+     Content: 
+     Signature: 
+     Alias: 
+     Scene: 
+     VerifyFlag: 
+     AttrStatus: 
+     Sex: 
+     Ticket: 
+     OpCode:  },
+  ForwardFlag: 
+  AppInfo: { AppID: , Type:  },
+  HasProductId: 
+  Ticket: 
+  ImgHeight: 
+  ImgWidth: 
+  SubMsgType: 
+  NewMsgId: 
+  OriContent: 
+  MMPeerUserName: 
+  MMDigest: 
+  MMIsSend: 
+  MMIsChatRoom:
+  LocalID: 
+  ClientMsgId: 
+  MMActualContent: 
+  MMActualSender: 
+  MMDigestTime: 
+  MMDisplayTime:
+  MMTime:  }
+```
+
+### Message.dump()
+
+print dump info from message, info as follows:
+
+```
+======= dump message =======
+id:
+type: 
+from: 
+to: 
+content:
+status: 
+digest:
+date:
+url:
+```
+
+### Message.dumpRaw()
+
+print raw dump info from message, info as follows:
+
+```
+MsgId:
+FromUserName: 
+ToUserName: 
+MsgType: 
+Content: 
+Status: 
+ImgStatus: 
+CreateTime:
+VoiceLength: 
+PlayLength: 
+FileName:
+FileSize:
+MediaId:
+Url:
+AppMsgType: 
+StatusNotifyCode: 
+StatusNotifyUserName:
+RecommendInfo: 
+ForwardFlag: 
+AppInfo: 
+HasProductId: 
+Ticket:
+ImgHeight: 
+ImgWidth: 
+SubMsgType: 
+NewMsgId:
+OriContent:
+MMPeerUserName: 
+MMDigest: 
+MMIsSend:
+MMIsChatRoom:
+LocalID:
+ClientMsgId:
+MMActualContent:
+MMActualSender: 
+MMDigestTime: 
+MMDisplayTime:
+MMTime: 
 ```
 
 ## Contact Class
