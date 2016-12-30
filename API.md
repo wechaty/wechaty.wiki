@@ -296,9 +296,13 @@ get name from a contact
 
 get region 'city' from a contact
 
+contact should be ready first, or it may get undefine
+
 ### Contact.province(): string || undefined
 
 get region 'province' from a contact
+
+contact should be ready first, or it may get undefine
 
 ### Contact.gender(): Gender || undefine
 
@@ -307,6 +311,8 @@ get gender from a contact:
 * Unknown = 0,
 * Male    = 1,
 * Female  = 2,
+
+contact should be ready first, or it may get undefine
 
 ### Contact.avatar():
 
@@ -338,6 +344,8 @@ get weixin number from a contact, sometimes cannot get weixin number due to weix
 
 true for star friend, false for no star friend
 
+contact should be ready first, or it may get null
+
 ### Contact.ready(): Promise<Contact>
 
 A Contact may be not fully initialized yet. Call `ready()` to confirm we get all the data needed.
@@ -363,6 +371,8 @@ refresh contact data make it ready
 
 true for contact is bot, false for contact not bot
 
+contact should be ready first, or it may get null
+
 ### Contact.star(): boolean
 
 true for star contact, false for not star contact
@@ -370,6 +380,8 @@ true for star contact, false for not star contact
 ### Contact.stranger(): boolean
 
 true for not friend of bot, false for friend of bot
+
+contact should be ready first, or it may get null
 
 ### Contact.say(content: string): Promise<void>
 
