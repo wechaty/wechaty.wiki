@@ -490,23 +490,23 @@ MMTime:
 
 Uniq id
 
-### Contact.name(): string || '' 
+### Contact.name(): string | '' 
 
 get name from a contact
 
-### Contact.city(): string || undefined
+### Contact.city(): string | undefined
 
 get region 'city' from a contact
 
 contact should be ready first, or it may get undefine
 
-### Contact.province(): string || undefined
+### Contact.province(): string | undefined
 
 get region 'province' from a contact
 
 contact should be ready first, or it may get undefine
 
-### Contact.gender(): Gender || undefine
+### Contact.gender(): Gender | undefine
 
 get gender from a contact: 
 
@@ -528,7 +528,7 @@ const avatarWriteStream = createWriteStream(avatarFileName)
 avatarReadStream.pipe(avatarWriteStream)
 ```
 
-### Contact.remark(): string || null
+### Contact.remark(): string | null
 
 get remark name from a contact
 
@@ -538,7 +538,7 @@ set remark name to a contact
 
 return a Promise<boolean>, true for modify successful, false for failure.
 
-### Contact.weixin(): string || ''
+### Contact.weixin(): string | ''
 
 get weixin number from a contact, sometimes cannot get weixin number due to weixin security mechanism, not recommend.
 
