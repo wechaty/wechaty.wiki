@@ -285,22 +285,6 @@ Some known value of the type list here is:
 * RED_ENVELOPES             2001
 * READER_TYPE               100001
 
-### Message.typeEx(): string | number
-
-Get the type name from a message, list as `Message.type()` shows
-
-### Message.toString(): string
-
-Get the format content from a message, content strip html, Emoji, escape.
-
-### Message.toStringDigest(): string
-
-Get the format content from a message, content example: {typeEx()}[text]
-
-### Message.toStringEx(): string
-
-Get the format content from a message, content example: MediaMessage#counter(getSenderString():getContentString())
-
 ### Message.say(content: string): Promise<void>
 
 Reply a message to the sender.
@@ -330,24 +314,9 @@ if (message.self()) {
 }
 ```
 
-### Message._counter: number
-
-Fet the serial number from a message
-
 ### Message.count(): number
 
-Same `as _counter`
-
-### Message.getContentString(): string
-
-Get the format content from a message, format content example: {m.type()} + content
-
-### Message.getSenderString(): string
-
-Get the sender from a message
-
-* If the message not in a room, sender example : <name>
-* If the message in a room, sender example: <name:topic>
+Get the serial number from a message
 
 ### Message.id: string
 
@@ -361,127 +330,6 @@ Call readyStream() to confirm we get all the ReadableStream media data needed. e
 
 Get the filename from a media message, if not media message, throw Error
  
-### Message.rawObj: string
-
-Get the rawObj from a message, rawObj as follows:
-
-```
-{ MsgId: 
-  FromUserName: 
-  ToUserName: 
-  MsgType: 
-  Content: 
-  Status: 
-  ImgStatus: 
-  CreateTime:
-  VoiceLength: 
-  PlayLength: 
-  FileName: 
-  FileSize: 
-  MediaId: 
-  Url: 
-  AppMsgType: 
-  StatusNotifyCode: 
-  StatusNotifyUserName: 
-  RecommendInfo:
-   { UserName: 
-     NickName: 
-     QQNum: 
-     Province: 
-     City: 
-     Content: 
-     Signature: 
-     Alias: 
-     Scene: 
-     VerifyFlag: 
-     AttrStatus: 
-     Sex: 
-     Ticket: 
-     OpCode:  },
-  ForwardFlag: 
-  AppInfo: { AppID: , Type:  },
-  HasProductId: 
-  Ticket: 
-  ImgHeight: 
-  ImgWidth: 
-  SubMsgType: 
-  NewMsgId: 
-  OriContent: 
-  MMPeerUserName: 
-  MMDigest: 
-  MMIsSend: 
-  MMIsChatRoom:
-  LocalID: 
-  ClientMsgId: 
-  MMActualContent: 
-  MMActualSender: 
-  MMDigestTime: 
-  MMDisplayTime:
-  MMTime:  }
-```
-
-### Message.dump()
-
-Print dump info from a message, info as follows:
-
-```
-======= dump message =======
-id:
-type: 
-from: 
-to: 
-content:
-status: 
-digest:
-date:
-url:
-```
-
-### Message.dumpRaw()
-
-Print raw dump info from a message, info as follows:
-
-```
-MsgId:
-FromUserName: 
-ToUserName: 
-MsgType: 
-Content: 
-Status: 
-ImgStatus: 
-CreateTime:
-VoiceLength: 
-PlayLength: 
-FileName:
-FileSize:
-MediaId:
-Url:
-AppMsgType: 
-StatusNotifyCode: 
-StatusNotifyUserName:
-RecommendInfo: 
-ForwardFlag: 
-AppInfo: 
-HasProductId: 
-Ticket:
-ImgHeight: 
-ImgWidth: 
-SubMsgType: 
-NewMsgId:
-OriContent:
-MMPeerUserName: 
-MMDigest: 
-MMIsSend:
-MMIsChatRoom:
-LocalID:
-ClientMsgId:
-MMActualContent:
-MMActualSender: 
-MMDigestTime: 
-MMDisplayTime:
-MMTime: 
-```
-
 ## Contact Class
 
 `Contact` is `Sayable`
@@ -536,7 +384,7 @@ Get the remark name from a contact
 
 Set remark name to a contact
 
-Return a Promise<boolean>, true for modify successful, false for failure.
+Return a Promise<boolean>, true for modified successful, false for failure.
 
 ### Contact.weixin(): string | ''
 
@@ -594,76 +442,6 @@ Contact should be ready first, or it may get null
 ### Contact.say(content: string): Promise<void>
 
 Say `content` to Contact
-
-### Contact.toString(): string
-
-Return contact.remark || contact.name || contact.id
-
-### Contact.dump()
-
-Print contact info on the screen. info as follows:
-
-```
-======= dump contact =======
-id: 
-uin: 
-weixin:
-name:
-remark:
-sex: 
-province:
-city:
-signature:
-address:
-star:
-stranger:
-avatar: 
-```
-
-### Contact.dumpRaw()
-
-Print raw contact info on the screen. info as follows:
-
-```
-======= dump raw contact =======
-Alias:
-AppAccountFlag: 
-AttrStatus:
-ChatRoomId: 
-City:
-ContactFlag:
-DisplayName:
-EncryChatRoomId: 
-HeadImgUrl: 
-HideInputBarFlag: 
-KeyWord:
-MMFromBatchGet:
-MMFromBatchget:
-MMOrderSymbol:
-MemberCount: 
-MemberList:
-NickName:
-OwnerUin: 
-PYInitial:
-PYQuanPin:
-Province:
-RemarkName:
-RemarkPYInitial:
-RemarkPYQuanPin:
-Sex: 
-Signature:
-SnsFlag: 
-StarFriend: 
-Statues: 
-Uin: 
-UniFriend: 
-UserName: 
-VerifyFlag: 
-_h: 50
-_index:
-_offsetTop:
-stranger:
-```
 
 ## Class Room
 
@@ -779,7 +557,7 @@ Set topic for the room
 
 ### Room.nick(contact: Contact): string
 
-Get the contact's alias in room.
+Get the contact's alias in the room.
 
 ### Room.has(contact Contact): boolean
 
@@ -791,7 +569,7 @@ Return `true` if has contact, else return `false`.
 
 Get room's owner from the room.
 
-Not recommand, because cannot always get the owner
+Not recommend, because cannot always get the owner
 
 ### Room.member(name: string): Contact|null
 
@@ -800,72 +578,6 @@ Find the contact by name in room
 ### Room.memberList(): Contact[]
 
 Get all room member from the room
-
-### Room.toString(): string
-
-Get room id from the room
-
-### Room.toStringEx(): string
-
-Get format info from the room, info example: Room({topic}[id])
-
-### Room.dump()
-
-Print room dump info, info list as follows:
-```
-======= dump Room =======
-id: 
-encryId: 
-topic:
-ownerUin: 
-memberList: 
-nickMap: 
-```
-
-### Room.dumpRaw()
-
-Print room dump raw info, info list as follows:
-```
-======= dump raw Room =======
-Alias:
-AppAccountFlag: 
-AttrStatus: 
-ChatRoomId:
-ChatRoomOwner: 
-City:
-ContactFlag: 
-DisplayName:
-EncryChatRoomId: 
-HeadImgUpdateFlag: 
-HeadImgUrl: 
-seq=0&username=@@fbe96823ec4c12f6dce7786dd6156aa78bb9270b98ddedc8bfbcf0df7c832db4&skey=
-HideInputBarFlag: 
-KeyWord:
-MMFromBatchGet:
-MMFromBatchget:
-MMInChatroom:
-MMOrderSymbol:
-MemberCount: 
-MemberList:
-NickName:
-OwnerUin: 
-PYInitial:
-PYQuanPin:
-Province:
-RemarkName:
-RemarkPYInitial:
-RemarkPYQuanPin:
-Sex: 
-Signature:
-SnsFlag: 
-StarFriend: 
-Statues: 
-Uin: 
-UniFriend: 
-UserName: 
-VerifyFlag: 
-stranger:
-```
 
 ## Class FriendRequest
 
