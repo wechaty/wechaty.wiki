@@ -368,7 +368,7 @@ Contact should be ready first, or it may get undefine
 
 Save avatar to file, simple code as follows: (save contact avator to file `${contact.name()}.jpg`)
 
-```
+```typescript
 // contact: Contact
 const avatarFileName = `${contact.name()}.jpg`
 const avatarReadStream = await contact.avatar()
