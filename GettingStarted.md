@@ -7,8 +7,8 @@
 
 The above 10 mins video tutorial was presented by @lijiarui, which is a good start if you are new to Wechaty.
 
-[[Docker|Docker]]
+### Related Wiki Pages
 
-[[Example|Example]]
-
-[[API|API]]
+* [[Docker|Docker]]
+* [[Example|Example]]
+* [[API|API]]
