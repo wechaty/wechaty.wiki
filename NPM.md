@@ -8,17 +8,39 @@ $ node mybot.js
 
 You might be asked for install the `chromedriver`, depends on which platform you are.
 
-#### mirror for npm:
+## Use NPM in China
+
+There could be some issue when using `npm install` in China due to Internet Censorship by GFW(Great Fire Wall).
+
+If you have this kind of issue, you need to switch to use Npm Mirror from Taobao instead of using NPM directly.
+
+You can use Taobao mirror by the follow 3 methods:
+
+### 1. Temporary
+
+```shell
+npm --registry https://registry.npm.taobao.org install wechaty
 ```
-npm install -g cnpm
+
+### 2. Permanently
+
+```shell
+npm config set registry https://registry.npm.taobao.org
 ```
-to switch back and forth:
+
+### 3. Alias
+
+```shell
+alias cnpm="npm --registry=https://registry.npm.taobao.org \
+--cache=$HOME/.npm/.cache/cnpm \
+--disturl=https://npm.taobao.org/dist \
+--userconfig=$HOME/.cnpmrc"
+
+cnpm install wechaty
 ```
-cat > .npmrc
-# registry=http://r.cnpmjs.org/
-registry=http://registry.npmjs.org/
-^D
-```
+
+Learn more about Taobao Mirror for NPM from here: <https://npm.taobao.org/>
+
 --------
 
 Release a `next` to `latest`
