@@ -41,7 +41,9 @@ alias cnpm="npm --registry=https://registry.npm.taobao.org \
 cnpm install wechaty
 ```
 
-Learn more about Taobao Mirror for NPM from here: <https://npm.taobao.org/> and here: <http://www.reverseflower.com/nodejs/mirror/>
+Learn more about Taobao Mirror for NPM from:
+* [Taobao NPM Mirror Official Home](https://npm.taobao.org/)
+* [How to use Taobao NPM Mirror](http://www.reverseflower.com/nodejs/mirror/)
 
 --------
 
