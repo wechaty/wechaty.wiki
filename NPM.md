@@ -12,7 +12,7 @@ You might be asked for install the `chromedriver`, depends on which platform you
 
 There could be some issue when using `npm install` in China due to Internet Censorship by GFW(Great Fire Wall).
 
-If you have this kind of issue, you need to switch to use NPM Registry Mirror from Taobao instead of using the default NPM registry.
+If you have this kind of issue, you need to switch to use NPM Registry Mirror from Taobao instead of using the default NPM Registry.
 
 You can start to use NPM Registry Mirror from Taobao by any of the following 3 methods:
 
