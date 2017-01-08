@@ -12,9 +12,9 @@ You might be asked for install the `chromedriver`, depends on which platform you
 
 There could be some issue when using `npm install` in China due to Internet Censorship by GFW(Great Fire Wall).
 
-If you have this kind of issue, you need to switch to use Npm Mirror from Taobao instead of using NPM directly.
+If you have this kind of issue, you need to switch to use NPM Registry Mirror from Taobao instead of using the default NPM registry.
 
-You can use Taobao mirror by the follow 3 methods:
+You can start to use NPM Registry Mirror from Taobao by any of the following 3 methods:
 
 ### 1. Temporary
 
@@ -26,6 +26,8 @@ npm --registry https://registry.npm.taobao.org install wechaty
 
 ```shell
 npm config set registry https://registry.npm.taobao.org
+
+npm install wechaty
 ```
 
 ### 3. Alias
