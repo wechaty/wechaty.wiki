@@ -8,6 +8,17 @@ $ node mybot.js
 
 You might be asked for install the `chromedriver`, depends on which platform you are.
 
+#### mirror for npm:
+```
+npm install -g cnpm
+```
+to switch back and forth:
+```
+cat > .npmrc
+# registry=http://r.cnpmjs.org/
+registry=http://registry.npmjs.org/
+^D
+```
 --------
 
 Release a `next` to `latest`
