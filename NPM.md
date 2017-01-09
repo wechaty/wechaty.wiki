@@ -2,12 +2,12 @@
 
 ```shell
 $ npm install --save wechaty
-$ npm install -g chromedriver # in case you are using the default WECHATY_HEAD
+$ npm install --save chromedriver
 
 $ node mybot.js
 ```
 
-You might be asked for install the `chromedriver`, depends on which platform you are.
+The above shell commands assume that you are using the default WECHATY_HEAD(which is chrome). If you have met any issue like #164, please go to issue page and leave a comment over there.
 
 ## Use NPM in China
 
@@ -15,7 +15,7 @@ There could be some issue when using `npm install` in China due to Internet Cens
 
 If you have this kind of issue, you need to switch to use NPM Registry Mirror from Taobao instead of using the default NPM Registry.
 
-You can start to use NPM Registry Mirror from Taobao by any of the following 3 methods:
+You can start to use NPM Registry Mirror from Taobao by any of the following three methods:
 
 ### 1. Temporary
 
@@ -70,7 +70,7 @@ package.json
 $ NO_HOOK=1 git push origin <tag_name>
 ```
 
-`NO_HOOK` is introduced here because if we are using the `pre-push` hook, then we need to disable it in order to push tag. The `pre-push` script file for Wechaty lives [here](https://github.com/wechaty/wechaty/blob/master/bin/pre-push)
+`NO_HOOK` is introduced here because if we are using the `pre-push` hook, then we need to disable it to push tag. The `pre-push` script file for Wechaty lives [here](https://github.com/wechaty/wechaty/blob/master/bin/pre-push)
 
 ## See Also: 
 
