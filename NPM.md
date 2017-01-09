@@ -2,12 +2,8 @@
 
 ```shell
 $ npm install --save wechaty
-$ npm install --save chromedriver
-
 $ node mybot.js
 ```
-
-The above shell commands assume that you are using the default WECHATY_HEAD(which is chrome). If you have met any issue like [ChromeDriver could not be found #164](https://github.com/wechaty/wechaty/issues/164), please go to issue page and leave a comment over there.
 
 ## Use NPM in China
 
