@@ -2,6 +2,7 @@
 
 ```shell
 $ npm install --save wechaty
+$ npm install -g chromedriver # in case you are using the default WECHATY_HEAD
 
 $ node mybot.js
 ```
