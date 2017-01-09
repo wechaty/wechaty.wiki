@@ -4,22 +4,21 @@
 
 Wechaty use ~~[TAP protocol](http://testanything.org/)~~ [AVA](https://github.com/avajs/ava) to test itself ~~by [tap](http://www.node-tap.org/)~~.
 
-To test Wechaty, undre Mac & Windows, you can run:
+To test Wechaty, under Mac & Windows, you can run:
 
 ```shell
 git clone git@github.com:wechaty/wechaty.git
 cd wechaty
 npm install
-npm install chromedriver
 
 npm test
 ```
 
-If you want to run `npm test` in a linux server, you will have to setup a Xvfb to run chrome as headless. How to setup Xvfb will not be covered here, because it's complicated. Using [[Docker|Docker]] will be recomended.
+If you want to run `npm test` on a Linux server, you will have to setup a Xvfb to run Chrome as headless. How to setup Xvfb will not be covered here, because it's complicated. Using [[Docker|Docker]] will be recommended.
 
 ### Diagnostic
 
-To run test with full log messages output:
+To run the test with full log messages output:
 
 ```shell
 $ WECHATY_LOG=silly npm test
