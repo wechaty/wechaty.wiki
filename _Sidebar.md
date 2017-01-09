@@ -1,6 +1,7 @@
 [[API|API]]  
 [[Docker|Docker]]  
 [[Example|Example]]  
+[[NPM|NPM]]  
 [[PoweredByWechaty|PoweredByWechaty]]  
 [[RelatedProject|RelatedProject]]  
 [[Test|Test]]  
