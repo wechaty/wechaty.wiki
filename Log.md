@@ -9,13 +9,13 @@ the environment variable `WECHATY_LOG` values:
 1. `error`
 1. `silent` for disable logging
 
-Linux/Darwin(OSX/Mac):
+#### Linux/Darwin(OSX/Mac):
 
 ```bash
 $ export WECHATY_LOG=verbose
 ```
 
-Win32:
+#### Win32:
 
 ```bat
 set WECHATY_LOG=verbose
