@@ -1,14 +1,16 @@
 [![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/wechaty/wechaty)
 
+### Show Wechaty Badge
+
 Embed the following code to show Wechaty Badge on your page.
 
-## Markdown
+#### Markdown
 
 ```markdown
 [![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/wechaty/wechaty)
 ```
 
-## Html
+#### Html
 
 ```html
 <a href="https://github.com/wechaty/wechaty" target="_blank">
@@ -16,7 +18,7 @@ Embed the following code to show Wechaty Badge on your page.
 </a>
 ```
 
-# Projects Use Wechaty
+### Projects Use Wechaty
 
 * [Philly Wechat](https://github.com/Samurais/philly-wechat/) Wechat <=> philly-wechat <=> philly
 
