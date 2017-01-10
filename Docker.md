@@ -94,21 +94,21 @@ If you have this kind of issue, you can use either DaoCloud accelerator or AliYu
 
 You can login [daocloud website](https://www.daocloud.io/mirror "daocloud website") to get your own `accelerator address`  for free , mine is `http://9cb0fcd8.m.daocloud.io`
 
-* Linux
+##### Linux
 Try following scripts to add --registry-mirror in your docker config files(/etc/default/docker). It works on `Ubuntu14.04`、`Debian`、`CentOS6` 、`CentOS7`、`Fedora`、`Arch Linux`、`openSUSE Leap 42.1`
 ```shell
 curl -sSL https://get.daocloud.io/daotools/set_mirror.sh | sh -s http://9cb0fcd8.m.daocloud.io
 ```
-You should user your own accelerator address instead of  `http://9cb0fcd8.m.daocloud.io`
+You should user your own accelerator address instead of  `http://9cb0fcd8.m.daocloud.io`     
 Learn more about it or config manually, visit [DaoCloud Doc](http://guide.daocloud.io/dcs/daocloud-9153151.html "DaoCloud Doc")
 
-* Mac
+##### Mac   
 Click docker icon, choose `Preferences`, then choose `Advanced`, under `Registry mirrors`,
-add your `accelerator address`.
+add your `accelerator address`.    
 Click `Apply & Restart`
 
-* Windows
-Click docker icon , modify `Docker Daemon` json data, add your `accelerator address` into `registry-mirrors` array.
+##### Windows   
+Click docker icon , modify `Docker Daemon` json data, add your `accelerator address` into `registry-mirrors` array.    
 Click `Apply`
 
 #### 2.AliYun accelerator
@@ -116,7 +116,7 @@ It is said AliYun accelerator is faster then DaoCloud, you can choose what you l
 
 You can login [Aliyun](https://cr.console.aliyun.com/?spm=5176.100239.blogcont29941.12.yr77O6#/accelerator "Aliyun") to get your own `accelerator address`  for free , mine is `https://a99rc2b4.mirror.aliyuncs.com`
 
-* Ubuntu
+##### Ubuntu   
 Ubuntu 12.04 14.04, Docker version over 1.9
 ``` shell
 echo "DOCKER_OPTS=\"\$DOCKER_OPTS --registry-mirror=https://a99rc2b4.mirror.aliyuncs.com\"" | sudo tee -a /etc/default/docker
@@ -135,7 +135,7 @@ sudo systemctl restart docker
 ```
 You should user your own accelerator address instead of `https://a99rc2b4.mirror.aliyuncs.com`
 
-* CentOs
+##### CentOs   
 CenOS version over 7, Docker version over 1.9
 ```bash
 sudo cp -n /lib/systemd/system/docker.service /etc/systemd/system/docker.service
@@ -145,7 +145,7 @@ sudo service docker restar
 ```
 You should user your own accelerator address instead of `https://a99rc2b4.mirror.aliyuncs.com`
 
-* Windows && Mac
+##### Windows && Mac   
 create a linux virtual machine with Docker, and set machine name default, then config Docker accelerator address:
 ```bash
 docker-machine create --engine-registry-mirror=https://a99rc2b4.mirror.aliyuncs.com -d virtualbox default
