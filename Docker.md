@@ -36,7 +36,7 @@ $ function wechaty() {
 }
 
 $ wechaty mybot.js
-```bash
+```
 
 see? death easy to use!
 
