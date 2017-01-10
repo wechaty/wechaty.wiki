@@ -1,8 +1,9 @@
-[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/wechaty/wechaty)
 
 ### Show Wechaty Badge
 
 Embed the following code to show Wechaty Badge on your page.
+
+[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/wechaty/wechaty)
 
 #### Markdown
 
