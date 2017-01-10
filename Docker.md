@@ -14,7 +14,7 @@ Wechaty is fully dockerized. So it will be very easy to be used as a MicroServic
 
 The best practice of using Wechaty Docker is like the following:
 
-``` bash
+```bash
 $ cat > mybot.js
 const { Wechaty } = require('wechaty')
 
@@ -36,7 +36,7 @@ $ function wechaty() {
 }
 
 $ wechaty mybot.js
-```
+```bash
 
 see? death easy to use!
 
@@ -104,7 +104,7 @@ You can login [daocloud website](https://www.daocloud.io/mirror "daocloud websit
 
 #### Linux
 Try following scripts to add --registry-mirror in your docker config files(/etc/default/docker). It works on `Ubuntu14.04`、`Debian`、`CentOS6` 、`CentOS7`、`Fedora`、`Arch Linux`、`openSUSE Leap 42.1`
-```
+```bash
 curl -sSL https://get.daocloud.io/daotools/set_mirror.sh | sh -s http://9cb0fcd8.m.daocloud.io
 ```
 You should user your own accelerator address instead of  `http://9cb0fcd8.m.daocloud.io`
@@ -130,12 +130,12 @@ You can login [Aliyun](https://cr.console.aliyun.com/?spm=5176.100239.blogcont29
 
 #### Ubuntu
 Ubuntu 12.04 14.04, Docker version over 1.9
-```
+``` bash
 echo "DOCKER_OPTS=\"\$DOCKER_OPTS --registry-mirror=https://a99rc2b4.mirror.aliyuncs.com\"" | sudo tee -a /etc/default/docker
 sudo service docker restart
 ```
 Ubuntu 15.04 16.04，Docker version over 1.9
-```
+```bash
 sudo mkdir -p /etc/systemd/system/docker.service.d
 sudo tee /etc/systemd/system/docker.service.d/mirror.conf <<-'EOF'
 [Service]
@@ -150,7 +150,7 @@ You should user your own accelerator address instead of `https://a99rc2b4.mirror
 
 #### CentOs
 CenOS version over 7, Docker version over 1.9
-```
+```bash
 sudo cp -n /lib/systemd/system/docker.service /etc/systemd/system/docker.service
 sudo sed -i "s|ExecStart=/usr/bin/docker daemon|ExecStart=/usr/bin/docker daemon --registry-mirror=https://a99rc2b4.mirror.aliyuncs.com|g" /etc/systemd/system/docker.service
 sudo systemctl daemon-reload
@@ -161,11 +161,11 @@ You should user your own accelerator address instead of `https://a99rc2b4.mirror
 
 #### Windows && Mac
 create a linux virtual machine with Docker, and set machine name default, then config Docker accelerator address:
-```
+```bash
 docker-machine create --engine-registry-mirror=https://a99rc2b4.mirror.aliyuncs.com -d virtualbox default
 ```
 Check the env and config to local, then use Docker client to visit Docker service
-```
+``` bash
 docker-machine env default
 eval "$(docker-machine env default)"
 docker info
