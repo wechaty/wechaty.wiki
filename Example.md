@@ -9,7 +9,7 @@ Here's some example bots powered by Wechaty:
 1. [tuling123-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/tuling123-bot.ts) - Answer Any Question
 1. [api-ai-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/api-ai-bot.ts) - Integrate with api.ai for Intents & Entities
 
-# How to Run
+### How to Run
 
 For example, you want to run `ding-dong-bot`:
 
