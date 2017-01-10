@@ -382,7 +382,7 @@ Set remark name to a contact
 
 Return a Promise<boolean>, true for modified successful, false for failure.
 
-```typscript
+```typescript
 const ret = await contact.remark("newRemark")
   if (ret) { 
     console.log('set remark successfulyy!')
