@@ -20,7 +20,8 @@ Embed the following code to show Wechaty Badge on your page.
 
 ### Projects Use Wechaty
 
-> Please feel free to add yours here.
-
 * [Philly Wechat](https://github.com/Samurais/philly-wechat/) Wechat <=> philly-wechat <=> philly
+
+ >  Please feel free to add yours here.
+
 
