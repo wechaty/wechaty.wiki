@@ -364,7 +364,7 @@ Contact should be ready first, or it may get undefine
 
 Save avatar to file, simple code as follows: (save contact avator to file `${contact.name()}.jpg`)
 
-```typescript
+``` typescript
 // contact: Contact
 const avatarFileName = `${contact.name()}.jpg`
 const avatarReadStream = await contact.avatar()
@@ -381,6 +381,16 @@ Get the remark name from a contact
 Set remark name to a contact
 
 Return a Promise<boolean>, true for modified successful, false for failure.
+
+```typscript
+const ret = await contact.remark("newRemark")
+  if (ret) { 
+    console.log('set remark successfulyy!')
+  } else {
+    console.error('failed to set remark') 
+  }
+```
+use `Contact.remark(null)` to clear remark
 
 ### Contact.weixin(): string | ''
 
@@ -583,13 +593,17 @@ When someone sends you a friend request, there will be a Wechaty `friend` event 
 
 ```typescript
 wechaty.on('friend', (contact: Contact, request: FriendRequest) => {
-  if (request) {  // 1. request to be friend from new contact
-    request.accept()
-    console.log('auto accepted for ' + contact + ' with message: ' + request.hello)
-  } else {        // 2. confirm friend ship
-    console.log('new friend ship confirmed with ' + contact))
-  }
-})
+        if(request){// 1. request to be friend from new contact
+            let result = await request.accept()
+            if(result){
+                console.log(`Request from ${contact.name()} is accept succesfully!`)
+            } else{
+                console.log(`Request from ${contact.name()} failed to accept!`)
+            }
+  		} else {        // 2. confirm friend ship
+            console.log(`new friendship confirmed with ${contact.name()}`)
+        }
+    })
 ```
 
 Doc is cheap, read code: [Example/Friend-Bot](https://github.com/wechaty/wechaty/blob/master/example/friend-bot.ts)
@@ -598,15 +612,17 @@ Doc is cheap, read code: [Example/Friend-Bot](https://github.com/wechaty/wechaty
 
 Verify message
 
-### FriendRequest.accept(): void
+### FriendRequest.accept(): Promise<boolean>
 
 Accept a friend request
 
 Return a Promise, true for accept successful, false for failure.
 
-### FriendRequest.send(contact: Contact, hello: string): void
+### FriendRequest.send(contact: Contact, hello: string): Promise<boolean>
 
 Send a new friend request
+
+Return a Promise, true for accept successful, false for failure.
 
 ```typescript
 const from = message.from()
