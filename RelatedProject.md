@@ -1,3 +1,4 @@
+## Related Repo
 ### Javascript
 1. [Wechat4U](https://github.com/nodeWechat/wechat4u) 微信 wechat web 网页版接口的 JavaScript 实现，兼容Node和浏览器
 1. [Weixinbot](https://github.com/feit/Weixinbot) Nodejs 封装网页版微信的接口，可编程控制微信消息
@@ -51,7 +52,7 @@
 1. [Wit.ai](https://wit.ai) Turn user input into action from Facebook
 1. [Watson](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/dialog/) a comprehensive, robust, platform for managing conversations between virtual agents and users through an application programming interface (API) from IBM
 
-* [Advanced Natural Language Processing Tools for Bot Makers](https://stanfy.com/blog/advanced-natural-language-processing-tools-for-bot-makers/) a good article of comparing the above services.
+1. [Advanced Natural Language Processing Tools for Bot Makers](https://stanfy.com/blog/advanced-natural-language-processing-tools-for-bot-makers/) a good article of comparing the above services.
 
 ## Framework
 1. [Bot Framework](https://dev.botframework.com/) Build and connect intelligent bots to interact with your users naturally wherever they are, from text/SMS to Skype, Slack, Office 365 mail and other popular services. from Microsoft
@@ -65,24 +66,28 @@
 
 1. [Bots, conversational software and community](https://talkabot.ai/)
 
-* Useful links:
+## Useful links:
 
-https://news.ycombinator.com/item?id=5388444
-https://github.com/KostyaKow/shell_matrix
-http://hackertyper.com/
+* https://news.ycombinator.com/item?id=5388444
+* https://github.com/KostyaKow/shell_matrix
+* http://hackertyper.com/
 
-https://github.com/yargs/yargs
-http://sgmonda.com/stdio/
 
-https://news.ycombinator.com/item?id=7885084
-http://irc.lc/freenode/node.js/
-http://nodeirc.info/
-http://webdevrefinery.com/forums/topic/13449-make-a-irc-bot-in-nodejs-better-edition/
-https://davidwalsh.name/nodejs-irc
-https://github.com/martynsmith/node-irc/tree/master/example
+* https://github.com/yargs/yargs
+* http://sgmonda.com/stdio/
 
-https://github.com/ialpert/vorpal-as-default
-http://vorpal.js.org/
 
-https://github.com/RodrigoEspinosa/gitter-cli
-https://github.com/gitterHQ/node-gitter/blob/master/lib/rooms.js
+* https://news.ycombinator.com/item?id=7885084
+* http://irc.lc/freenode/node.js/
+* http://nodeirc.info/
+* http://webdevrefinery.com/forums/topic/13449-make-a-irc-bot-in-nodejs-better-edition/
+* https://davidwalsh.name/nodejs-irc
+* https://github.com/martynsmith/node-irc/tree/master/example
+
+
+* https://github.com/ialpert/vorpal-as-default
+* http://vorpal.js.org/
+
+
+* https://github.com/RodrigoEspinosa/gitter-cli
+* https://github.com/gitterHQ/node-gitter/blob/master/lib/rooms.js
