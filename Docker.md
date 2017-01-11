@@ -103,13 +103,14 @@ You should user your own accelerator address instead of  `http://9cb0fcd8.m.daoc
 Learn more about it or config manually, visit [DaoCloud Doc](http://guide.daocloud.io/dcs/daocloud-9153151.html "DaoCloud Doc")
 
 ##### Mac   
-Click docker icon, choose `Preferences`, then choose `Advanced`, under `Registry mirrors`,
-add your `accelerator address`.    
-Click `Apply & Restart`
+* Open Docker->Preferences.->Advanced
+* Registry mirrors: `your accelerator address`
+* Click `Apply & Restart` Restart docker
 
 ##### Windows   
-Click docker icon , modify `Docker Daemon` json data, add your `accelerator address` into `registry-mirrors` array.    
-Click `Apply`
+* Open Docker
+* Modify `Docker Daemon` json data, add your `accelerator address` into `registry-mirrors` array
+* Click `Apply ` to restart docker
 
 #### 2.AliYun accelerator
 It is said AliYun accelerator is faster then DaoCloud, you can choose what you like.
@@ -146,17 +147,11 @@ sudo service docker restart
 You should user your own accelerator address instead of `https://a99rc2b4.mirror.aliyuncs.com`
 
 ##### Windows && Mac   
-create a linux virtual machine with Docker, and set machine name default, then config Docker accelerator address:
-```bash
-docker-machine create --engine-registry-mirror=https://a99rc2b4.mirror.aliyuncs.com -d virtualbox default
-```
-Check the env and config to local, then use Docker client to visit Docker service
-``` bash
-docker-machine env default
-eval "$(docker-machine env default)"
-docker info
-```
-You should user your own accelerator address instead of `https://a99rc2b4.mirror.aliyuncs.com`
+
+* Open Docker->Preferences
+* Insecure registries :registry.mirrors.aliyuncs.com
+* Registry mirrors: `your accelerator address`
+* Restart docker
 
 ## Ship
 
