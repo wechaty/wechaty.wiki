@@ -47,12 +47,7 @@ see? death easy to use!
 1. `zixia/wechaty:latest` : Image name on docker hub, here's our [zixia/wechaty](https://hub.docker.com/r/zixia/wechaty) with `latest` version
 1. `mybot.js` : File contains code wrote by you, should be placed in current directory `./`
 
-* Work Log: [Dockerize Wechaty for easy start #66](https://github.com/wechaty/wechaty/issues/66)
-
-* Notice:
-
-1. Pay attention for the operation of 'alias wechaty', you shouldn't print extra space or line breaks, or it may cause unexpected errors.
-2. This `alias` command does not work properly under mac os, need to put all args into one line. it seems bash of mac is not support continue commands `\` in `alias`. (to be fixed)
+* See Also: [Dockerize Wechaty for easy start #66](https://github.com/wechaty/wechaty/issues/66)
 
 ### Run Examples
 
