@@ -95,12 +95,11 @@ If you have this kind of issue, you can use either DaoCloud accelerator or AliYu
 Visit [daocloud website](https://www.daocloud.io/mirror "daocloud website") to get your own `accelerator address`  for free , mine is `http://9cb0fcd8.m.daocloud.io`
 
 ##### Linux
-Try following scripts to add --registry-mirror in your docker config files(/etc/default/docker). It works on `Ubuntu14.04`、`Debian`、`CentOS6` 、`CentOS7`、`Fedora`、`Arch Linux`、`openSUSE Leap 42.1`
+Add --registry-mirror in your docker config files(/etc/default/docker). It works on `Ubuntu14.04`、`Debian`、`CentOS6` 、`CentOS7`、`Fedora`、`Arch Linux`、`openSUSE Leap 42.1`
 ```shell
 curl -sSL https://get.daocloud.io/daotools/set_mirror.sh | sh -s <your accelerator address>
 ```
-You should user your own accelerator address instead of  `http://9cb0fcd8.m.daocloud.io`     
-Learn more about it or config manually, visit [DaoCloud Doc](http://guide.daocloud.io/dcs/daocloud-9153151.html "DaoCloud Doc")
+Learn more about it， visit [DaoCloud Doc](http://guide.daocloud.io/dcs/daocloud-9153151.html "DaoCloud Doc")
 
 ##### Mac   
 * Open Docker->Preferences.->Advanced
