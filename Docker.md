@@ -141,7 +141,7 @@ CenOS version over 7, Docker version over 1.9
 sudo cp -n /lib/systemd/system/docker.service /etc/systemd/system/docker.service
 sudo sed -i "s|ExecStart=/usr/bin/docker daemon|ExecStart=/usr/bin/docker daemon --registry-mirror=https://a99rc2b4.mirror.aliyuncs.com|g" /etc/systemd/system/docker.service
 sudo systemctl daemon-reload
-sudo service docker restar
+sudo service docker restart
 ```
 You should user your own accelerator address instead of `https://a99rc2b4.mirror.aliyuncs.com`
 
