@@ -92,35 +92,35 @@ If you have this kind of issue, you can use either DaoCloud accelerator or AliYu
 
 #### 1.DaoCloud
 
-You can login [daocloud website](https://www.daocloud.io/mirror "daocloud website") to get your own `accelerator address`  for free , mine is `http://9cb0fcd8.m.daocloud.io`
+Visit [daocloud website](https://www.daocloud.io/mirror "daocloud website") to get your own `accelerator address`  for free , mine is `http://9cb0fcd8.m.daocloud.io`
 
 ##### Linux
 Try following scripts to add --registry-mirror in your docker config files(/etc/default/docker). It works on `Ubuntu14.04`、`Debian`、`CentOS6` 、`CentOS7`、`Fedora`、`Arch Linux`、`openSUSE Leap 42.1`
 ```shell
-curl -sSL https://get.daocloud.io/daotools/set_mirror.sh | sh -s http://9cb0fcd8.m.daocloud.io
+curl -sSL https://get.daocloud.io/daotools/set_mirror.sh | sh -s <your accelerator address>
 ```
 You should user your own accelerator address instead of  `http://9cb0fcd8.m.daocloud.io`     
 Learn more about it or config manually, visit [DaoCloud Doc](http://guide.daocloud.io/dcs/daocloud-9153151.html "DaoCloud Doc")
 
 ##### Mac   
 * Open Docker->Preferences.->Advanced
-* Registry mirrors: `your accelerator address`
+* Registry mirrors: `accelerator address`
 * Click `Apply & Restart` Restart docker
 
 ##### Windows   
 * Open Docker
-* Modify `Docker Daemon` json data, add your `accelerator address` into `registry-mirrors` array
+* Modify `Docker Daemon` json data, add  `accelerator address` into `registry-mirrors` array
 * Click `Apply ` to restart docker
 
 #### 2.AliYun accelerator
-It is said AliYun accelerator is faster then DaoCloud, you can choose what you like.
+It is said AliYun accelerator is faster than DaoCloud, you can choose what you like.
 
-You can login [Aliyun](https://cr.console.aliyun.com/?spm=5176.100239.blogcont29941.12.yr77O6#/accelerator "Aliyun") to get your own `accelerator address`  for free , mine is `https://a99rc2b4.mirror.aliyuncs.com`
+Visit [Aliyun](https://cr.console.aliyun.com/?spm=5176.100239.blogcont29941.12.yr77O6#/accelerator "Aliyun") to get your  `accelerator address`  for free , mine is `https://a99rc2b4.mirror.aliyuncs.com`
 
 ##### Ubuntu   
 Ubuntu 12.04 14.04, Docker version over 1.9
 ``` shell
-echo "DOCKER_OPTS=\"\$DOCKER_OPTS --registry-mirror=https://a99rc2b4.mirror.aliyuncs.com\"" | sudo tee -a /etc/default/docker
+echo "DOCKER_OPTS=\"\$DOCKER_OPTS --registry-mirror=<accelerator address>\"" | sudo tee -a /etc/default/docker
 sudo service docker restart
 ```
 Ubuntu 15.04 16.04，Docker version over 1.9
@@ -129,28 +129,26 @@ sudo mkdir -p /etc/systemd/system/docker.service.d
 sudo tee /etc/systemd/system/docker.service.d/mirror.conf <<-'EOF'
 [Service]
 ExecStart=
-ExecStart=/usr/bin/docker daemon -H fd:// --registry-mirror=https://a99rc2b4.mirror.aliyuncs.com
+ExecStart=/usr/bin/docker daemon -H fd:// --registry-mirror=<accelerator address>
 EOF
 sudo systemctl daemon-reload
 sudo systemctl restart docker
 ```
-You should user your own accelerator address instead of `https://a99rc2b4.mirror.aliyuncs.com`
 
 ##### CentOs   
 CenOS version over 7, Docker version over 1.9
 ```bash
 sudo cp -n /lib/systemd/system/docker.service /etc/systemd/system/docker.service
-sudo sed -i "s|ExecStart=/usr/bin/docker daemon|ExecStart=/usr/bin/docker daemon --registry-mirror=https://a99rc2b4.mirror.aliyuncs.com|g" /etc/systemd/system/docker.service
+sudo sed -i "s|ExecStart=/usr/bin/docker daemon|ExecStart=/usr/bin/docker daemon --registry-mirror=<accelerator address>|g" /etc/systemd/system/docker.service
 sudo systemctl daemon-reload
 sudo service docker restart
 ```
-You should user your own accelerator address instead of `https://a99rc2b4.mirror.aliyuncs.com`
 
 ##### Windows && Mac   
 
 * Open Docker->Preferences
 * Insecure registries :registry.mirrors.aliyuncs.com
-* Registry mirrors: `your accelerator address`
+* Registry mirrors: `accelerator address`
 * Restart docker
 
 ## Ship
