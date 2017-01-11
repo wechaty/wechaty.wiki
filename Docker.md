@@ -92,19 +92,20 @@ If you have this kind of issue, you can use either DaoCloud accelerator or AliYu
 
 #### 1.DaoCloud
 
-Visit [daocloud website](https://www.daocloud.io/mirror "daocloud website") to get your own `accelerator address`  for free , mine is `http://9cb0fcd8.m.daocloud.io`
+Visit [daocloud website](https://www.daocloud.io/mirror "daocloud website") to get your own `accelerator address`  for free, mine is `http://9cb0fcd8.m.daocloud.io`
 
 ##### Linux
-Add --registry-mirror in your docker config files(/etc/default/docker). It works on `Ubuntu14.04`、`Debian`、`CentOS6` 、`CentOS7`、`Fedora`、`Arch Linux`、`openSUSE Leap 42.1`
+Add --registry-mirror in your docker config files(/etc/default/docker).     
+It works on `Ubuntu14.04`、`Debian`、`CentOS6` 、`CentOS7`、`Fedora`、`Arch Linux`、`openSUSE Leap 42.1`
 ```shell
 curl -sSL https://get.daocloud.io/daotools/set_mirror.sh | sh -s <your accelerator address>
 ```
-Learn more about it， visit [DaoCloud Doc](http://guide.daocloud.io/dcs/daocloud-9153151.html "DaoCloud Doc")
+Visit [DaoCloud Doc](http://guide.daocloud.io/dcs/daocloud-9153151.html "DaoCloud Doc") to learn more about it.
 
 ##### Mac   
-* Open Docker->Preferences.->Advanced
-* Registry mirrors: `accelerator address`
-* Click `Apply & Restart` Restart docker
+* Open Docker: Preferences->Advanced
+* Add `accelerator address` in Registry mirrors
+* Click `Apply & Restart` to restart docker
 
 ##### Windows   
 * Open Docker
@@ -145,9 +146,9 @@ sudo service docker restart
 
 ##### Windows && Mac   
 
-* Open Docker->Preferences
-* Insecure registries :registry.mirrors.aliyuncs.com
-* Registry mirrors: `accelerator address`
+* Open Docker：Preferences->Advanced
+* Add `registry.mirrors.aliyuncs.com` in Insecure registries
+* Add `accelerator address` in Registry mirrors
 * Restart docker
 
 ## Ship
