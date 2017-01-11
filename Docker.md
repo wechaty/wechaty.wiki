@@ -11,7 +11,7 @@ Wechaty is fully dockerized. So it will be very easy to be used as a MicroServic
 The best practice of using Wechaty Docker is like the following:
 
 ```bash
-$ tee mybot.js <<'EOF'
+$ cat > mybot.js <<'EOF'
 const { Wechaty } = require('wechaty')
 
 Wechaty.instance() // Singleton
