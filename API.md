@@ -449,6 +449,32 @@ Contact should be ready first, or it may get null
 
 Say `content` to Contact
 
+### Query Type
+
+```typescript
+type Query = {
+  name?: string | RegExp
+  remark?: string | RegExp
+}
+Contact.find(query : Query) : Contact | null
+Contact.findAll(query : Query) : Contact[]
+```
+
+### static Contact.find(query: Query): Promise
+
+Find contact by name or remark, if the result more than one, return the first one.
+
+```typescript
+const contact1 = await Contact.find({ name:"/^ruirui/i"} ) 
+const contact 2= await Contact.find({ remark:"/^ruirui/i"} ) 
+```
+
+### static Contact.findAll(query: Query): Promise
+
+Find contact by remark or name, return all the match contact   
+
+If use `Contact.findAll()` get the contact list of the bot.
+
 ## Class Room
 
 `Room` is `Sayable`
