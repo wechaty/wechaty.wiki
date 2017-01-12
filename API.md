@@ -449,7 +449,7 @@ Contact should be ready first, or it may get null
 
 Say `content` to Contact
 
-### Query Type
+### Contact Query Type
 
 ```typescript
 type Query = {
@@ -536,7 +536,7 @@ Room.on('leave', (this: Room, leaverList: Contact[]) => void)
 Room.on('topic', (this: Room, topic: string, oldTopic: string, changer: Contact) => void)
 ```
 
-### Query Type
+### Room Query Type
 
 ```typescript
 type Query = { topic: string|Regex }
