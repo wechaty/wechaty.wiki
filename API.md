@@ -549,7 +549,7 @@ Room.findAll(query : Query) : Room[]
 Find room by topic, if the result more than one, return the first one.
 
 ```typescript
-Room.find({ topic:"/^ding/i"} ) 
+Room.find({ topic:"Room Topic"} ) 
   .then(dingRoom =>{
   //Room Operation
   })
