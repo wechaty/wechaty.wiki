@@ -466,7 +466,7 @@ Find contact by name or remark, if the result more than one, return the first on
 
 ```typescript
 const contact1 = await Contact.find({ name:"/^ruirui/i"} ) 
-const contact 2= await Contact.find({ remark:"/^ruirui/i"} ) 
+const contact2= await Contact.find({ remark:"/^ruirui/i"} ) 
 ```
 
 ### static Contact.findAll(query: Query): Promise
