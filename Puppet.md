@@ -9,3 +9,4 @@ Powered by WebDriver
 * [XPrivacy破解微信禁止模拟器登录](https://gqqnbig.me/2015/01/18/破解微信禁止模拟器登录/)
 * [Yet another Docker container with Android SDK and Android emulator](https://github.com/tracer0tong/android-emulator)
 * [Android and emulator with gradle cache.](https://hub.docker.com/r/ksoichiro/android-emulator/)
+* [Appium Server setup to automate android testing on real devices](https://github.com/appium/appium-docker-android)
