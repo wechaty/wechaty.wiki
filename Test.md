@@ -4,27 +4,60 @@
 
 Wechaty use ~~[TAP protocol](http://testanything.org/)~~ [AVA](https://github.com/avajs/ava) to test itself ~~by [tap](http://www.node-tap.org/)~~.
 
+## Install
+
+If you want to run `npm test` on a Linux server, you will have to setup a Xvfb to run Chrome as headless. How to setup Xvfb will not be covered here, because it's complicated. Using [[Docker|Docker]] will be recommended.
+
+### Mac
+``` shell
+npm config set progress=false
+brew update
+brew cleanup
+brew cask cleanup
+brew uninstall --force brew-cask; brew update
+brew cask install --force google-chrome
+brew install shellcheck
+npm --progress false --loglevel warn install
+```
+
+### Linux
+```shell
+npm config set progress=false
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+sudo dpkg -i google-chrome*.deb
+npm --progress false --loglevel warn install
+```
 To test Wechaty, under Mac & Windows, you can run:
+
+## Run
 
 ```shell
 git clone git@github.com:wechaty/wechaty.git
 cd wechaty
 npm install
 
-npm test
+npm run lint
+npm run dist
 ```
-
-If you want to run `npm test` on a Linux server, you will have to setup a Xvfb to run Chrome as headless. How to setup Xvfb will not be covered here, because it's complicated. Using [[Docker|Docker]] will be recommended.
-
-### Diagnostic
-
-To run the test with full log messages output:
-
+### Mac
 ```shell
-$ WECHATY_LOG=silly npm test
+WECHATY_LOG="$WECHATY_LOG"
+npm run nycava
 ```
 
-See more about:
+### Linux
+```shell
+WECHATY_LOG="$WECHATY_LOG"
+npm run test:phantomjs
+npm run test:chrome
+```
+
+* Notice: 
+1. Each time you rerun the unit test, remeber to run `npm dist` to recomplie typescript, or you cannot test the latest version.
+2. You can pass variable  to $WECHATY_LOG with `silly`, `verbose`, `info`, `warn`, `error`. We recommend  `silly` and `verbose`. Click [WECHATY_LOG](https://github.com/wechaty/wechaty/wiki/Log "`WECHATY_LOG`") to learn more about it
+
+
+### See more about:
 * [Details about unit testing](https://github.com/wechaty/wechaty/tree/master/test)
 * Know more about TAP: [Why I use Tape Instead of Mocha & So Should You](https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4)
 * [Log](https://github.com/wechaty/wechaty/wiki/Log)
