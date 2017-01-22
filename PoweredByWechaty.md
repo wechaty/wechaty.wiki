@@ -22,6 +22,7 @@ Embed the following code to show Wechaty Badge on your page.
 ### Projects Use Wechaty
 
 * [Philly Wechat](https://github.com/Samurais/philly-wechat/) Wechat <=> philly-wechat <=> philly
+* [Haoshiyou-Bot](https://github.com/xinbenlv/haoshiyou-bot) A chat bot supported on WeChaty, managing the HaoShiYou wechat groups run by volunteers of haoshiyou.org
 
  >  Please feel free to add yours here.
 
