@@ -5,7 +5,7 @@
 
 _Please feel free to add yours to the above list._
 
-### Show Wechaty Badge
+### Add Wechaty Badge to Your Project
 
 Embed the following code to show Wechaty Badge on your page.
 
