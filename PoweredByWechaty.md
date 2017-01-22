@@ -3,7 +3,7 @@
 1. [Philly Wechat](https://github.com/Samurais/philly-wechat/) Wechat <=> philly-wechat <=> philly
 1. [Haoshiyou-Bot](https://github.com/xinbenlv/haoshiyou-bot) A chat bot supported on WeChaty, managing the HaoShiYou wechat groups run by volunteers of haoshiyou.org
 
- >  Please feel free to add yours here.
+_Please feel free to add yours to the above list._
 
 ### Show Wechaty Badge
 
