@@ -54,8 +54,16 @@ npm run test:chrome
 
 * Notice: 
 1. Each time you rerun the unit test, remeber to run `npm dist` to recomplie typescript, or you cannot test the latest version.
-2. You can pass variable  to $WECHATY_LOG with `silly`, `verbose`, `info`, `warn`, `error`. We recommend  `silly` and `verbose`. Click [WECHATY_LOG](https://github.com/wechaty/wechaty/wiki/Log "`WECHATY_LOG`") to learn more about it
+2. You can pass variable  to $WECHATY_LOG with `silly`, `verbose`, `info`, `warn`, `error`. We recommend  `silly` and `verbose`. Click [WECHATY_LOG](https://github.com/wechaty/wechaty/wiki/Log "`WECHATY_LOG`") to learn more about it.
+3. You can change the specific  file to test via change the `scripts` in `package.json`, change `dist/{src,test}/**/*.spec.js` as you want. Test command as follows:
 
+```shell
+WECHATY_HEAD=chrome nyc ava --serial --fail-fast --verbose --timeout=3m \"dist/{src,test}/**/*.spec.js\"
+
+cross-env LC_ALL=C WECHATY_HEAD=phantomjs ava --verbose --fail-fast --serial --timeout=3m \"dist/{src,test}/**/*.spec.js\"
+
+cross-env LC_ALL=C WECHATY_HEAD=chrome ava --serial --fail-fast --verbose --timeout=3m \"dist/{src,test}/**/*.spec.js\" 
+```
 
 ### See more about:
 * [Details about unit testing](https://github.com/wechaty/wechaty/tree/master/test)
