@@ -589,7 +589,7 @@ Set topic for the room
 
 ### Room.nick(contact: Contact): string
 
-Get the contact's alias in the room.
+Get the contact's displayName in the room, if not set displayName, return nickName.
 
 ### Room.has(contact Contact): boolean
 
@@ -605,7 +605,42 @@ Not recommend, because cannot always get the owner
 
 ### Room.member(name: string): Contact|null
 
-Find the contact by name in room
+Find the contact by name in the room, including nickName, remarkName and displayName, search order: 
+```ts
+return Room.member({remark: string}) || this.member({display: string}) || this.member({nick: string})
+```
+
+#### notice: 
+there are three kinds of names in wechat:
+* Definition:
+ `nickName`  : Contact's wechat nickName
+ `remark`:  When the bot set alias or remark for a contact in contact list, we call it remark.
+ `displayName`:  When a contact set its's alias in the group,  we call it displayName, so displayName is bind to one room.
+
+* Display order:
+	* @ Event
+When someone @ a contact in  a room, wechat recognise the name order as follows:   
+`displayName > nickName`
+
+	* system message
+When room event happens(join, leave, changetopic), system message recognise the name order as follows:   
+`remark > nickName`
+
+	* on-screen Names
+The contact name showed to the wechat user in the group   
+`remark > displayName > nickName`
+
+### Room.member({remark: string}): Contact|null
+
+Find the contact by remark in the room
+
+### Room.member({display: string}): Contact|null
+
+Find the contact by displayName in the room
+
+### Room.member({nick: string}): Contact|null
+
+Find the contact by nickname in room.
 
 ### Room.memberList(): Contact[]
 
