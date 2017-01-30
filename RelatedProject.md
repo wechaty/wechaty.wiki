@@ -16,6 +16,12 @@
 
 1. [Advanced Natural Language Processing Tools for Bot Makers](https://stanfy.com/blog/advanced-natural-language-processing-tools-for-bot-makers/) a good article of comparing the above services.
 
+1. [PullString](https://www.pullstring.com) a new platform that provides an end-to-end solution for authoring, testing, hosting, analyzing, and iterating on chat bots
+1. [Converse](http://www.converse.ai) Converse AI is a SaaS platform to enable customer success using chat bots
+1. [DashBot](https://www.dashbot.io) Google Analytics for ChatBot
+1. [GupShup](https://www.gupshup.io) Gupshup enables developers to quickly and easily build, test, deploy and manage chat bots across all messaging channels.
+
+
 ## Framework
 1. [Bot Framework](https://dev.botframework.com/) Build and connect intelligent bots to interact with your users naturally wherever they are, from text/SMS to Skype, Slack, Office 365 mail and other popular services. from Microsoft
 1. [BotKit](https://github.com/howdyai/botkit) Botkit is a toolkit for making bot applications
