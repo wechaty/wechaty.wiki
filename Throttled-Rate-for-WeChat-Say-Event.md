@@ -22,7 +22,8 @@ bot
         let now = new Date();
         counter ++;
         try {
-          let msg = `${(now.getUTCSeconds() - start.getUTCSeconds())} seconds since start, msg #${counter}`;
+          let msg = `${(now.getUTCSeconds() - start.getUTCSeconds())} ` + 
+              `seconds since start, msg #${counter}`;
           await user.say(msg);
           console.log(msg);
         } catch (e){
