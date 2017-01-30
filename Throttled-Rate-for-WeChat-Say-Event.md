@@ -1,0 +1,1 @@
+As of 2017-01-29, according to @xinbenlv's measurement, when doing `await Sayable.say()`, there is an approximately 120-message limit per 90 seconds.
