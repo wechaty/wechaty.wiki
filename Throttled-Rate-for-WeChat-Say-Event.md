@@ -1,4 +1,4 @@
-As of 2017-01-29, according to @xinbenlv's measurement, when doing `await Sayable.say()`, there is an approximately 120-message limit per <b>`52`</b> seconds. Other events, such as `Contact.add()` or `Contact.del()` might also have similar throttled rate too.
+As of 2017-01-29, according to @xinbenlv's measurement, when doing `await Sayable.say()`, there is an approximately <b>`120`</b> messages limit per <b>`52`</b> seconds. Other events, such as `Contact.add()` or `Contact.del()` might also have similar throttled rate too.
 
 Here is the code to verify the limit
 
