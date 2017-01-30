@@ -20,7 +20,9 @@
 1. [Converse](http://www.converse.ai) Converse AI is a SaaS platform to enable customer success using chat bots
 1. [DashBot](https://www.dashbot.io) Google Analytics for ChatBot
 1. [GupShup](https://www.gupshup.io) Gupshup enables developers to quickly and easily build, test, deploy and manage chat bots across all messaging channels.
-
+1. [TeamChat](http://www.teamchat.com/) Smart-messaging APIs for mobile + web developers
+1. [PandoraBots](http://pandorabots.com/) Pandorabots is a web service for building and deploying chatbots.
+1. [ChatBot4U](https://www.chatbots.org/conversational/agent/chatbot4u_brings_chatbot_development_to_the_masses/) 
 
 ## Framework
 1. [Bot Framework](https://dev.botframework.com/) Build and connect intelligent bots to interact with your users naturally wherever they are, from text/SMS to Skype, Slack, Office 365 mail and other popular services. from Microsoft
@@ -29,12 +31,15 @@
 ## Media
 
 1. [ChatBot Magazine](https://chatbotsmagazine.com/)
+1. [TopBots](http://www.topbots.com/)
 
 ## Event
 
 1. [Bots, conversational software and community](https://talkabot.ai/)
+1. [BotBuilder Meetup by Cecily](https://www.meetup.com/botbuilder/) Messaging is the next wave. This meetup brings together thought leaders, connectors, coders, and marketers from around the industry to examine and celebrate the rise of the next paradigm: Messaging. 
 
-## Related Repo
+## Related Github Repository
+
 ### Javascript
 1. [Wechat4U](https://github.com/nodeWechat/wechat4u) 微信 wechat web 网页版接口的 JavaScript 实现，兼容Node和浏览器
 1. [Weixinbot](https://github.com/feit/Weixinbot) Nodejs 封装网页版微信的接口，可编程控制微信消息
