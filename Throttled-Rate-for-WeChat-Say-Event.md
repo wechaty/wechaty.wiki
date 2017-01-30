@@ -1,1 +1,48 @@
-As of 2017-01-29, according to @xinbenlv's measurement, when doing `await Sayable.say()`, there is an approximately 120-message limit per 90 seconds.
+As of 2017-01-29, according to @xinbenlv's measurement, when doing `await Sayable.say()`, there is an approximately 120-message limit per 52 seconds.
+
+Here is the code to verify the limit
+
+
+```typescript
+import {Wechaty, Contact} from "wechaty";
+
+console.log(`--- WeChat Bulk Msg Starts! ---`);
+
+const bot = Wechaty.instance();
+bot
+    .on('scan', async (url, code) => {
+      let loginUrl = url.replace('qrcode', 'l');
+      require('qrcode-terminal').generate(loginUrl);
+    })
+    .on('login', async (user:Contact) => {
+      console.log(`Logined: User = ${JSON.stringify(user)}`);
+      let start:Date = new Date();
+      let counter = 0;
+      while(true) {
+        let now = new Date();
+        counter ++;
+        try {
+          let msg = `${(now.getUTCSeconds() - start.getUTCSeconds())} seconds since start, msg #${counter}`;
+          await user.say(msg);
+          console.log(msg);
+        } catch (e){
+          console.log('XXX say failure');
+          console.warn(e);
+        }
+        if (counter % 120 == 0) {
+          for (let i = 0; i < 49; i++) {
+            console.log(`Wait for count down ${60 - i}`);
+            await sleep(1000);
+          }
+        }
+      }
+    })
+
+    .on('logout', async user => {
+    })
+    .init();
+
+function sleep(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+```
