@@ -47,3 +47,6 @@ function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
 ```
+
+Consider using RxJS to implement a throttled module:
+* [TAKING ADVANTAGE OF OBSERVABLES](https://blog.thoughtram.io/angular/2016/01/06/taking-advantage-of-observables-in-angular2.html)
