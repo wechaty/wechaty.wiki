@@ -606,31 +606,28 @@ Not recommend, because cannot always get the owner
 ### Room.member(name: string): Contact|null
 
 Find the contact by name in the room, equals to `Room.member({name:name}) `
-```ts
-return Room.member({alias: string}) || this.member({display: string}) || this.member({nick: string})
-```
 
 #### notice: 
 there are three kinds of names in wechat:
-* Definition:
-`name` the name-string set by user-self, should be called **name**
-`room alias` the name-string set by user-self in a room, should be called **room alias**.  **room alias** only belongs to the room.
-`contact alias`the name-string set by bot for others, should be called **contact alias**
+* **Definition**:  
+	* **name:** the name-string set by user-self, should be called **name**
+	* **room alias:** the name-string set by user-self in a room, should be called **room alias**.  **room alias** only belongs to the room.
+	* **contact alias:** the name-string set by bot for others, should be called **contact alias**
 
-* Display order:
-	* @ Event
+* **Display order in wechat room**:
+	* **@ Event**   
 When someone @ a contact in  a room, wechat recognise the name order as follows:   
 `room alias > name`
 
-	* system message
+	* **system message**   
 When room event happens(join, leave, changetopic), system message recognise the name order as follows:   
 `contact alias > name`
 
-	* on-screen Names
+	* **on-screen Names**   
 The contact name showed to the wechat user in the group   
 `contact alias > room alias > nickName`
 
-* Room.member() query key:
+* **`Room.member()` query key**:
 	* self-set: {name: string}
 	* other-set: {alias: string}
 
