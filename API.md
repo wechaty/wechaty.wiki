@@ -372,25 +372,25 @@ const avatarWriteStream = createWriteStream(avatarFileName)
 avatarReadStream.pipe(avatarWriteStream)
 ```
 
-### Contact.remark(): string | null
+### Contact.alias(): string | null
 
-Get the remark name from a contact
+Get the alias name from a contact
 
-### Contact.remark(remark: string): Promise<boolean>
+### Contact.alias(alias: string): Promise<boolean>
 
-Set remark name to a contact
+Set alias name to a contact
 
 Return a Promise<boolean>, true for modified successful, false for failure.
 
 ```typescript
-const ret = await contact.remark("newRemark")
+const ret = await contact.alias("newAlias")
   if (ret) { 
-    console.log('set remark successfulyy!')
+    console.log('set alias successfulyy!')
   } else {
-    console.error('failed to set remark') 
+    console.error('failed to set alias') 
   }
 ```
-use `Contact.remark(null)` to clear remark
+use `Contact.alias(null)` to clear alias
 
 ### Contact.weixin(): string | ''
 
@@ -454,7 +454,7 @@ Say `content` to Contact
 ```typescript
 type Query = {
   name?: string | RegExp
-  remark?: string | RegExp
+  alias?: string | RegExp
 }
 Contact.find(query : Query) : Contact | null
 Contact.findAll(query : Query) : Contact[]
@@ -462,16 +462,16 @@ Contact.findAll(query : Query) : Contact[]
 
 ### static Contact.find(query: Query): Promise
 
-Find contact by name or remark, if the result more than one, return the first one.
+Find contact by name or alias, if the result more than one, return the first one.
 
 ```typescript
 const contactFindByName = await Contact.find({ name:"ContactName"} ) 
-const contactFindByRemark = await Contact.find({ remark:"ContactRemark"} ) 
+const contactFindByAlias = await Contact.find({ alias:"ContactAlias"} ) 
 ```
 
 ### static Contact.findAll(query: Query): Promise
 
-Find contact by remark or name, return all the match contact   
+Find contact by alias or name, return all the match contact   
 
 If use `Contact.findAll()` get the contact list of the bot.
 
@@ -587,9 +587,9 @@ Get topic from the room
 
 Set topic for the room 
 
-### Room.nick(contact: Contact): string
+### Room.alias (contact: Contact): string
 
-Get the contact's displayName in the room, if not set displayName, return nickName.
+Get the contact's alias in the room, if the contact doesn't set its roomAlias in the room, it return name.
 
 ### Room.has(contact Contact): boolean
 
@@ -605,42 +605,42 @@ Not recommend, because cannot always get the owner
 
 ### Room.member(name: string): Contact|null
 
-Find the contact by name in the room, including nickName, remarkName and displayName, search order: 
+Find the contact by name in the room, equals to `Room.member({name:name}) `
 ```ts
-return Room.member({remark: string}) || this.member({display: string}) || this.member({nick: string})
+return Room.member({alias: string}) || this.member({display: string}) || this.member({nick: string})
 ```
 
 #### notice: 
 there are three kinds of names in wechat:
 * Definition:
- `nickName`  : Contact's wechat nickName
- `remark`:  When the bot set alias or remark for a contact in contact list, we call it remark.
- `displayName`:  When a contact set its's alias in the group,  we call it displayName, so displayName is bind to one room.
+`name` the name-string set by user-self, should be called **name**
+`room alias` the name-string set by user-self in a room, should be called **room alias**.  **room alias** only belongs to the room.
+`contact alias`the name-string set by bot for others, should be called **contact alias**
 
 * Display order:
 	* @ Event
 When someone @ a contact in  a room, wechat recognise the name order as follows:   
-`displayName > nickName`
+`room alias > name`
 
 	* system message
 When room event happens(join, leave, changetopic), system message recognise the name order as follows:   
-`remark > nickName`
+`contact alias > name`
 
 	* on-screen Names
 The contact name showed to the wechat user in the group   
-`remark > displayName > nickName`
+`contact alias > room alias > nickName`
 
-### Room.member({remark: string}): Contact|null
+* Room.member() query key:
+	* self-set: {name: string}
+	* other-set: {alias: string}
 
-Find the contact by remark in the room
+### Room.member({alias: string}): Contact|null
 
-### Room.member({display: string}): Contact|null
+Find the contact by alias in the room
 
-Find the contact by displayName in the room
+### Room.member({name: string}): Contact|null
 
-### Room.member({nick: string}): Contact|null
-
-Find the contact by nickname in room.
+Find the contact by name in room.
 
 ### Room.memberList(): Contact[]
 
