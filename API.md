@@ -289,18 +289,6 @@ Some known value of the type list here is:
 
 Reply a message to the sender.
 
-### Message.ready(): Promise<Message>
-
-A message may be not fully initialized yet. Call `ready()` to confirm we get all the data needed.
-
-Return a Promise, will be resolved when all message data is ready.
-
-```typescript
-message.ready()
-.then(() => {
-  // Here we can be sure all the data is ready for use.
-})
-```
 
 ### Message.self(message: Message): boolean
 
@@ -317,10 +305,6 @@ if (message.self()) {
 ### Message.id: string
 
 Get the id from a message
-
-### Message.readyStream():Promise<NodeJS.ReadableStream>
-
-Call readyStream() to confirm we get all the ReadableStream media data needed. eg: voice, photo, video ...
 
 ### Message.filename():string
 
@@ -342,13 +326,10 @@ Get the name from a contact
 
 Get the region 'city' from a contact
 
-Contact should be ready first, or it may get undefine
 
 ### Contact.province(): string | undefined
 
 Get the region 'province' from a contact
-
-Contact should be ready first, or it may get undefine
 
 ### Contact.gender(): Gender | undefine
 
@@ -357,8 +338,6 @@ Get the gender from a contact:
 * Unknown = 0,
 * Male    = 1,
 * Female  = 2,
-
-Contact should be ready first, or it may get undefine
 
 ### Contact.avatar():
 
@@ -404,27 +383,6 @@ Check it the contact is star contact.
 
 True for star friend, False for no star friend
 
-Contact should be ready first, or it may get null
-
-### Contact.ready(): Promise<Contact>
-
-A Contact may be not fully initialized yet. Call `ready()` to confirm we get all the data needed.
-
-Return a Promise, will be resolved when all data is ready.
-
-```typescript
-contact.ready()
-        .then(() => {
-          // Here we can be sure all the data is ready for use.
-        })
-```
-
-### Contact.isReady(): boolean
-
-Check if contact is fully initialized.
-
-True for contact initialized successfuly, False for not initialized yet
-
 ### Contact.refresh(): Promise<this>
 
 Force reload data for Contact
@@ -435,15 +393,11 @@ Check if contact is self
 
 True for contact is self, False for contact is others
 
-Contact should be ready first, or it may get null
-
 ### Contact.stranger(): boolean
 
 Check if contact is strange
 
 True for not friend of the bot, False for friend of the bot
-
-Contact should be ready first, or it may get null
 
 ### Contact.say(content: string): Promise<void>
 
@@ -487,18 +441,6 @@ Say `content` inside Room.
 
 If you set `replyTo`, then `say()` will mention them as well.
 > "@replyTo content"
-
-### Room.ready(): Promise<Room>
-A room may be not fully initialized yet. Call `ready()` to confirm we get all the data needed.
-
-Return a Promise, will be resolved when all data is ready.
-
-```typescript
-room.ready()
-    .then(() => {
-      // Here we can be sure all the data is ready for use.
-    })
-```
 
 ### Room.refresh(): Promise<Room>
 
