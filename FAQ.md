@@ -1,4 +1,4 @@
-### How to get the permanent id for a contact
+### 1.How to get the permanent id for a contact
 You can get the unique ID for a contact/room by contact.id and room.id. However, this id will not keep consistent across Web Sessions.
 You can use `contact.alias('uniqueId')` to  set an alias for the contact, and find contact by alias using `Contact.find({alias:uniqueId})`.
 
@@ -8,7 +8,7 @@ Related issues:
 
 ---
 
-### How to get the permanent id for a room
+### 2.How to get the permanent id for a room
 You cannot do this fully automated.But you can set the bot's roomAlias in a room, when you want to identify the room, check both topic and bots' roomAlias in the room using `room.alias('bot')`
 
 Related issues: 
