@@ -26,7 +26,6 @@ $ function wechaty() {
     -t -i --rm \
     -e WECHATY_LOG="$WECHATY_LOG" \
     --volume="$(pwd)":/bot \
-    --name=wechaty \
     zixia/wechaty:latest \
     "$@"
 }
