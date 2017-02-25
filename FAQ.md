@@ -12,6 +12,6 @@ Related issues:
 You cannot do this fully automated.But you can set the bot's roomAlias in a room, when you want to identify the room, check both topic and bots' roomAlias in the room using `room.alias('bot')`
 
 Related issues: 
-* [#90](https://github.com/wechaty/wechaty/issues/90) 请问可以获取到群号吗？
 * [#201](https://github.com/wechaty/wechaty/issues/201) [new feature] set bot's nickname in the group
+* [#90](https://github.com/wechaty/wechaty/issues/90) 请问可以获取到群号吗？
 * [#274](https://github.com/wechaty/wechaty/issues/274) Anyone as a solution to solve problem about cannot get room uniqueId?
