@@ -1,4 +1,5 @@
 [[GettingStarted|GettingStarted]]  
+[[FAQ|FAQ]]  
 [[API|API]]  
 [[NPM|NPM]]   
 [[Docker|Docker]]    
