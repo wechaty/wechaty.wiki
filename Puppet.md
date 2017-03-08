@@ -10,3 +10,6 @@ Powered by WebDriver
 * [Yet another Docker container with Android SDK and Android emulator](https://github.com/tracer0tong/android-emulator)
 * [Android and emulator with gradle cache.](https://hub.docker.com/r/ksoichiro/android-emulator/)
 * [Appium Server setup to automate android testing on real devices](https://github.com/appium/appium-docker-android)
+* [Hooking WeChat using Xposed for incoming messages](http://stackoverflow.com/questions/40375695/hooking-wechat-using-xposed-for-incoming-messages)
+* [Xposed module for WhatsApp - The module hooks methods of standard WhatsApp application.](https://github.com/suraj0208/WhatsappExtensions)
+
