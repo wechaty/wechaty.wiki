@@ -13,3 +13,8 @@ Related issues:
 * [#201](https://github.com/wechaty/wechaty/issues/201) [new feature] set bot's nickname in the group
 * [#90](https://github.com/wechaty/wechaty/issues/90) 请问可以获取到群号吗？
 * [#274](https://github.com/wechaty/wechaty/issues/274) Anyone as a solution to solve problem about cannot get room uniqueId?
+
+## 3. Where should I put chrome driver, if I downloaded manually.
+Put it into one of the directories in your $PATH, and make sure there's no other version of chromedriver in your $PATH.
+Related issues: 
+* [#99](https://github.com/wechaty/wechaty/issues/99) chromedriver error
