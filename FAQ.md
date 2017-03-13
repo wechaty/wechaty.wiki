@@ -14,25 +14,15 @@ Related issues:
 * [#90](https://github.com/wechaty/wechaty/issues/90) 请问可以获取到群号吗？
 * [#274](https://github.com/wechaty/wechaty/issues/274) Anyone as a solution to solve problem about cannot get room uniqueId?
 
-## 3. Where should I put chrome driver, if I downloaded manually.
-Put it into one of the directories in your $PATH, and make sure there's no other version of chromedriver in your $PATH.
+## 3. I have problem with `npm install chromedriver`
+
+If your server is inside China, use CDN instead of install directly will great help you to get it done.
+
+```shell
+npm install chromedriver --chromedriver_cdnurl=https://npm.taobao.org/mirrors/chromedriver
+```
+
+Thanks @Lockon
 
 Related issues: 
 * [#99](https://github.com/wechaty/wechaty/issues/99) chromedriver error
-
-## 4. What's the latest version of chromedriver
-A) Chromedriver v2.28  
-B) Chromedriver v2.9
-
-Which one is the newer version, A) or B)?
-
-~~Error answer: B)~~  
-Right answer: A)
-
-Because version v2.28 is newer than v2.9.
-
-Related issues:
-* [#99](https://github.com/Chatie/wechaty/issues/99#issuecomment-268179139) 使用2.9最新版的chromedriver出现错误
-
-## 5. Cannot install chromedriver successfully
-npm install chromedriver --chromedriver_cdnurl=https://npm.taobao.org/mirrors/chromedriver
