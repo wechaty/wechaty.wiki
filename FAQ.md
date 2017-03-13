@@ -22,7 +22,7 @@ If your server is inside China, use CDN instead of install directly will great h
 npm install chromedriver --chromedriver_cdnurl=https://npm.taobao.org/mirrors/chromedriver
 ```
 
-Thanks @Lockon
+Thanks @[mukaiu](https://github.com/mukaiu)
 
 Related issues: 
 * [#99](https://github.com/wechaty/wechaty/issues/99) chromedriver error
