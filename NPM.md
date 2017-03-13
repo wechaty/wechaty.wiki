@@ -75,6 +75,17 @@ $ NO_HOOK=1 git push origin <tag_name>
 
 `NO_HOOK` is introduced here because if we are using the `pre-push` hook, then we need to disable it to push tag. The `pre-push` script file for Wechaty lives [here](https://github.com/wechaty/wechaty/blob/master/bin/pre-push)
 
+## How to public a scoped package on NPM for free
+
+```shell
+npm login --scope=chatie
+npm --access=public publish
+```
+
+* [publishing scoped module](https://github.com/npm/npm/issues/12194#issuecomment-279226735)
+* [solving npm’s hard problem: naming packages](http://blog.npmjs.org/post/116936804365/solving-npms-hard-problem-naming-packages)
+* [Working with scoped packages](https://docs.npmjs.com/getting-started/scoped-packages)
+
 ## See Also: 
 
 * [One simple trick for JavaScript package maintainers to avoid breaking their user’s software and to ship stable releases](https://blog.greenkeeper.io/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617) How to make use of npm’s package distribution tags to create release channels just like Google Chrome’s 
