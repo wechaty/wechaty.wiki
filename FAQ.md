@@ -19,3 +19,17 @@ Put it into one of the directories in your $PATH, and make sure there's no other
 
 Related issues: 
 * [#99](https://github.com/wechaty/wechaty/issues/99) chromedriver error
+
+## 4. What's the latest version of chromedriver
+A) Chromedriver v2.28  
+B) Chromedriver v2.9
+
+Which one is the newer version, A) or B)?
+
+~~Error answer: B)~~  
+Right answer: A)
+
+Because version v2.28 is newer than v2.9.
+
+Related issues:
+* [#99](https://github.com/Chatie/wechaty/issues/99#issuecomment-268179139) 使用2.9最新版的chromedriver出现错误
