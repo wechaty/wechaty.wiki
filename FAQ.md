@@ -33,3 +33,6 @@ Because version v2.28 is newer than v2.9.
 
 Related issues:
 * [#99](https://github.com/Chatie/wechaty/issues/99#issuecomment-268179139) 使用2.9最新版的chromedriver出现错误
+
+## 5. Cannot install chromedriver successfully
+npm install chromedriver --chromedriver_cdnurl=https://npm.taobao.org/mirrors/chromedriver
