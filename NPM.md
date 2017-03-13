@@ -42,6 +42,13 @@ Learn more about Taobao Mirror for NPM from:
 * [Taobao NPM Mirror Official Home](https://npm.taobao.org/)
 * [How to use Taobao NPM Mirror](http://www.reverseflower.com/nodejs/mirror/)
 
+## Have problem in `npm install chromedriver`
+
+If your server is inside China, use CDN instead of install directly will great help you to get it done.
+```
+npm install chromedriver --chromedriver_cdnurl=https://npm.taobao.org/mirrors/chromedriver
+```
+
 ## NPM Development Tools
 
 ### Publish version `next` to `latest`
