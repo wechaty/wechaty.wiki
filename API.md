@@ -144,6 +144,17 @@ wechaty.init()
 }
 ```
 
+### Wechaty.send(message: Message): Wechaty
+Send a `message`
+
+```typescript
+const msg = new Message()
+msg.to('filehelper')
+msg.content('hello')
+
+wechaty.send(msg)
+```
+
 ### Wechaty.say(content: string)
 
 `Wechaty` is `Sayable`, this method will send message to `filehelper`, just for logging/reporting usage for your convenience
