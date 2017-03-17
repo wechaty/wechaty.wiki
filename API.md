@@ -149,7 +149,7 @@ Send a `message`
 
 Be careful about function `msg.to()`, it's parameter is **wechatID** not name or alias.
 
-If you are trying to send message to a contact by name, try `Contact.find({name: 'contactName'})` to find the contact, then use contact.say('hello') to send message.
+If you are trying to send message to a contact by name, try `Contact.find({name: 'contactName'})` to find the contact, then use `contact.say('hello')` to send message.
 
 ```typescript
 const msg = new Message()
