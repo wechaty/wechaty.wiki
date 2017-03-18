@@ -144,21 +144,6 @@ wechaty.init()
 }
 ```
 
-### Wechaty.send(message: Message): Wechaty
-Send a `message`
-
-Be careful about function `msg.to()`, it's parameter is **wechatID** not name or alias.
-
-If you are trying to send message to a contact by name, try `Contact.find({name: 'contactName'})` to find the contact, then use `contact.say('hello')` to send message.
-
-```typescript
-const msg = new Message()
-msg.to('filehelper')
-msg.content('hello')
-
-wechaty.send(msg)
-```
-
 ### Wechaty.say(content: string)
 
 `Wechaty` is `Sayable`, this method will send message to `filehelper`, just for logging/reporting usage for your convenience
