@@ -62,7 +62,7 @@ $ wechaty media-file-bot.ts
 
 Bravo!
 
-### Run Wechaty as a Chatie
+### Run Wechaty as a Hostie
 
 ```bash
 export TOKEN="your token here"
@@ -70,7 +70,7 @@ export TOKEN="your token here"
 docker run -e WECHATY_TOKEN="$TOKEN" wechaty/wechaty
 ```
 
-`WECHATY_TOKEN` is required here, because you need this key to managing wechaty on the chatbot cloud manager: https://www.wechaty.io
+`WECHATY_TOKEN` is required here, because you need this key to managing wechaty on the chatbot cloud manager: https://www.chatie.io
 
 ## Docker Intro
 
