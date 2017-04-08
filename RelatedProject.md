@@ -67,6 +67,7 @@
 1. [ItChat](https://github.com/littlecodersh/ItChat): 微信个人号接口（支持文件、图片上下载）、微信机器人及命令行微信。三十行即可自定义个人号机器人
 1. [WechatIrcd](https://github.com/MaskRay/wechatircd): 用IRC客户端控制微信网页版
 1. [查看被删的微信好友](https://github.com/0x5e/wechat-deleted-friends): 由于微信后台已经对此类脚本做了屏蔽，无论是什么语言版本的脚本均已经失效，此项目帮助了解微信web版通讯过程，切勿再使用！
+1. [微信群机器人](https://github.com/grapeot/WechatForwardBot)
 
 ### KDE
 1. [WeChat KDE frontend 微信 KDE 前端](https://github.com/xiangzhai/qwx)
