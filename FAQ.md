@@ -40,4 +40,5 @@ So I would like to suggest all my friends to not use the semicolon, which is a _
 [![JS Standard Coding Style](https://cdn.rawgit.com/feross/standard/master/badge.svg)](https://standardjs.com/rules.html#semicolons)
 
 > No semicolons. 
-  
+
+See orignal discussion at [here](https://github.com/Chatie/wechaty/pull/362/files/3c3c9ef92b05149ab5813248d454943102ccdcd3..fe29a6c154bc64a603d934c7954c538c38e2ea60#r111056262)
