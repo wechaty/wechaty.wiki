@@ -26,3 +26,18 @@ Thanks @[mukaiu](https://github.com/mukaiu)
 
 Related issues: 
 * [#99](https://github.com/wechaty/wechaty/issues/99) chromedriver error
+
+## 4. Why doesn't the entire project use the semicolon?
+
+It's just author's favorite.
+
+And I'm also supporting to not use semicolons, because of:
+1. <http://blog.izs.me/post/2353458699/an-open-letter-to-javascript-leaders-regarding>
+1. <http://inimino.org/~inimino/blog/javascript_semicolons>
+1. <https://www.youtube.com/watch?v=gsfbh17Ax9I>
+
+So I would like to suggest all my friends to not use the semicolon, which is a _JS Standard Code Style_.
+[![JS Standard Coding Style](https://cdn.rawgit.com/feross/standard/master/badge.svg)](https://standardjs.com/rules.html#semicolons)
+
+> No semicolons. 
+  
