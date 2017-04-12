@@ -16,3 +16,4 @@
 ### PuppetIos
 
 * [IOS: A Powerful WeChat Robot for Example](https://github.com/iosre/WeChatRobotForExample)
+* [专注于非越狱环境下iOS应用逆向研究，从dylib注入，应用重签名到App Hook](https://github.com/Urinx/iOSAppHook)
