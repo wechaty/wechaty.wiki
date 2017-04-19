@@ -35,7 +35,7 @@ wechaty.on('scan', (this: Sayable, url: string, code: number) => {
 
 ### 2. Event: `login`
 
-After the bot login full successful, the event `login` will be emitted, with a [Contact](#class-contact) of current logined user.
+After the bot login full successful, the event `login` will be emitted, with a [Contact](#contact-class) of current logined user.
 ```typescript
 wechaty.on('login', (this: Sayable, user: Contact) => {
   console.log(`user ${user} login`)
@@ -44,7 +44,7 @@ wechaty.on('login', (this: Sayable, user: Contact) => {
 
 ### 3. Event: `logout`
 
-`logout` will be emitted when bot detected log out, with a [Contact](#class-contact) of the current login user.
+`logout` will be emitted when bot detected log out, with a [Contact](#contact-class) of the current login user.
 
 ```typescript
 wechaty.on('logout', (this: Sayable, user: Contact) => {
@@ -71,7 +71,7 @@ wechaty.on('error', (this: Sayable, err: Error) => {
   console.log('error ${err.message} received')
 })
 ```
-The `message` here is a [Message](#class-message).
+The `message` here is a [Message](#message-class).
 
 
 ### 6. Event: `friend`
