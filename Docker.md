@@ -74,6 +74,8 @@ docker run -e WECHATY_TOKEN="$WECHATY_TOKEN" zixia/wechaty
 
 ## Onbuild
 
+Put this line(and only this line) to your `Dockerfile`:
+
 ```dockerfile
 FROM zixia/wechaty:onbuild
 ````
