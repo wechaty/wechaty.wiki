@@ -62,15 +62,33 @@ $ wechaty media-file-bot.ts
 
 Bravo!
 
-### Run Wechaty as a Hostie
+### Run Wechaty as a Chatie
 
 ```bash
-export TOKEN="your token here"
+export WECHATY_TOKEN="your token here"
 
-docker run -e WECHATY_TOKEN="$TOKEN" wechaty/wechaty
+docker run -e WECHATY_TOKEN="$WECHATY_TOKEN" zixia/wechaty
 ```
 
 `WECHATY_TOKEN` is required here, because you need this key to managing wechaty on the chatbot cloud manager: https://www.chatie.io
+
+## Onbuild
+
+```dockerfile
+FROM zixia/wechaty:onbuild
+````
+
+This image makes building derivative images easier. For most use cases, creating
+a `Dockerfile` in the base of your project directory with the line `FROM
+zixia/wechaty:onbuild` will be enough to create a stand-alone image for your project.
+
+1. The `onbuild` variant is really useful for "getting off the ground
+running" (zero to Dockerized in a short period of time)
+1. This `onbuild` variant will only install npm packages according to the
+`package.json`
+1. The npm installs devDependencies by default, which is undesirable if
+you're building a production image. To avoid this pass NODE_ENV as a build
+argument i.e. `docker build --build-arg NODE_ENV=production …`.
 
 ## Docker Intro
 
