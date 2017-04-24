@@ -6,6 +6,12 @@
 
 Wechaty is fully dockerized. So it will be very easy to be used as a MicroService. 
 
+## Install Docker
+
+```shell
+curl -sSL https://get.docker.com | sh
+```
+
 ## Run
 
 The best practice of using Wechaty Docker is like the following:
