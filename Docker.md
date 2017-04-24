@@ -8,9 +8,19 @@ Wechaty is fully dockerized. So it will be very easy to be used as a MicroServic
 
 ## Install Docker
 
+Quick & easy install Docker via:
+
 ```shell
 curl -sSL https://get.docker.com | sh
 ```
+
+Or
+
+```shell
+wget -qO- https://get.docker.com/ | sh
+```
+
+Get to know more about Docker at: <https://www.docker.com/>
 
 ## Run
 
