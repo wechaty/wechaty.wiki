@@ -13,6 +13,7 @@
 * [Hooking WeChat using Xposed for incoming messages](http://stackoverflow.com/questions/40375695/hooking-wechat-using-xposed-for-incoming-messages)
 * [Xposed module for WhatsApp - The module hooks methods of standard WhatsApp application.](https://github.com/suraj0208/WhatsappExtensions)
 * [微控工具xp模块-开发版[微信(wechat)二次开发模块]sdk微信机器人demo](https://github.com/weechatfly/wtoolsdkrobot)
+* [微信主题](https://github.com/chaojimiaomiao/colorful_wechat)
 
 ### PuppetIos
 
