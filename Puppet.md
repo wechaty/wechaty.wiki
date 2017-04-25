@@ -16,7 +16,7 @@
 * [微信主题](https://github.com/chaojimiaomiao/colorful_wechat)
 * [微信阻止撤回](https://github.com/rarnu/wechat_no_revoke)
 
-* [Android Device Changer](http://repo.xposed.info/module/com.bigsing.changer)
+- [Android Device Changer](http://repo.xposed.info/module/com.bigsing.changer)
 
 更多Wechaty相关Xposed模块:
 
