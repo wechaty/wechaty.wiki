@@ -14,7 +14,10 @@
 * [Xposed module for WhatsApp - The module hooks methods of standard WhatsApp application.](https://github.com/suraj0208/WhatsappExtensions)
 * [微控工具xp模块-开发版[微信(wechat)二次开发模块]sdk微信机器人demo](https://github.com/weechatfly/wtoolsdkrobot)
 * [微信主题](https://github.com/chaojimiaomiao/colorful_wechat)
-* [WeXposed （微X模块）](http://repo.xposed.info/module/com.fkzhang.wechatxposed)
+* [微信阻止撤回](https://github.com/rarnu/wechat_no_revoke)
+
+更多Wechaty相关Xposed模块:
+<http://repo.xposed.info/module-overview> 搜索"微信"/"Wechat"
 
 ### PuppetIos
 
