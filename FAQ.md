@@ -89,6 +89,7 @@ npm run ts-node example/ding-dong-bot.ts
 ```
 Related issues:
 * [#48](https://github.com/Chatie/wechaty/issues/48) How to Install & Run Wechaty in Linux Server
+* [#463](https://github.com/Chatie/wechaty/issues/463) Always getSession timeout 
 * [#30](https://github.com/Chatie/wechaty/issues/30) ChromeDriver PATH problem
 * [#442](https://github.com/Chatie/wechaty/issues/442) How to run outside of docker? Get error `initChromeDriver() got invalid driver` 
 * [#423](https://github.com/Chatie/wechaty/issues/423) can't run the example
