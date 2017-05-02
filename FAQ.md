@@ -66,3 +66,31 @@ Related issues:
 * [#89](https://github.com/Chatie/wechaty/issues/89) Wechaty.send() error when send message to the room
 * [#41](https://github.com/Chatie/wechaty/issues/41) [New Feature] send message by branding new method: say() 
 
+## 6. How to Install & Run Wechaty using npm instead of docker?
+1. install google chrome
+```shell
+sudo apt-get update
+sudo apt-get install libxss1 libappindicator1 libindicator7
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+sudo dpkg -i google-chrome*.deb
+sudo apt-get install -f
+```
+2. set up wechaty 
+```shell
+cd wechaty
+npm install
+cd script
+bash xvfb.sh
+export DISPLAY=':99.0'
+```
+3. run wechaty
+```
+npm run ts-node example/ding-dong-bot.ts
+```
+Related issues:
+* [#48](https://github.com/Chatie/wechaty/issues/48) How to Install & Run Wechaty in Linux Server
+* [#30](https://github.com/Chatie/wechaty/issues/30) ChromeDriver PATH problem
+* [#442](https://github.com/Chatie/wechaty/issues/442) How to run outside of docker? Get error `initChromeDriver() got invalid driver` 
+* [#423](https://github.com/Chatie/wechaty/issues/423) can't run the example
+* [#106](https://github.com/Chatie/wechaty/issues/106) PuppetWebBrowserDriver valid() getSession() rejected: unknown error: cannot find Chrome binary
+
