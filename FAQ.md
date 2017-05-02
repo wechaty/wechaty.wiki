@@ -94,3 +94,20 @@ Related issues:
 * [#423](https://github.com/Chatie/wechaty/issues/423) can't run the example
 * [#106](https://github.com/Chatie/wechaty/issues/106) PuppetWebBrowserDriver valid() getSession() rejected: unknown error: cannot find Chrome binary
 
+## 7.How to multiple robots in a same project and non-interference each other?
+
+Currently, Wechaty can only have one instance, so you have to use the singleton method to initiate Wechaty:
+
+```ts
+const bot = Wechaty.instance()
+```
+The reason we only can have one instance is a little bit complicated. Hope we can get rid of this limitation in the future release.
+
+If you need multiple Wechaty ChatBot, I suggest you run multiple Node.js instances to do that.
+
+Related issues:
+* [#281](https://github.com/Chatie/wechaty/issues/271) how i can use multiple robot in a same project and non-interference each other?
+* [#451](https://github.com/Chatie/wechaty/issues/451) Contact.findAll with multi wechaty instance
+
+Related blog:
+* [Interact Wechaty with Ruby on Rails from scratch](https://blog.chatie.io/2017/04/21/interact-wechaty-with-ruby-on-rails-from-scratch.html) The blog demonstrated how to use ONE central controller to manage MANY Wechaty Bots by a HTTP API
