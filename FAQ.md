@@ -47,18 +47,19 @@ Related PR:
 
 ## 5. How to send mesage without onMessage?
 
-send message to one room
+Send message to one room
 ```ts
 const r = await Room.find('room name')
 r.say('hello room')
 ```
 
-send message to one contact
+Send message to one contact
 ```ts
 const c = await Contact.find('contact name')
 c.say('hello room')
 ```
-see more example at https://github.com/Chatie/wechaty/wiki/Example
+See more example at https://github.com/Chatie/wechaty/wiki/Example
+
 Related issues: 
 * [#446](https://github.com/Chatie/wechaty/issues/446) how to send mesage without onMessage
 * [#200](https://github.com/Chatie/wechaty/issues/200) [new feature] Forward Message
