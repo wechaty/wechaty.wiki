@@ -44,3 +44,24 @@ So I would like to suggest all my friends to not use the semicolon, which is a _
 
 Related PR:
 * [#362](https://github.com/Chatie/wechaty/pull/362/files/3c3c9ef92b05149ab5813248d454943102ccdcd3..fe29a6c154bc64a603d934c7954c538c38e2ea60#r111056262)
+
+## 5. How to send mesage without onMessage?
+
+send message to one room
+```ts
+const r = await Room.find('room name')
+r.say('hello room')
+```
+
+send message to one contact
+```ts
+const c = await Contact.find('contact name')
+c.say('hello room')
+```
+see more example at https://github.com/Chatie/wechaty/wiki/Example
+Related issues: 
+* [#446](https://github.com/Chatie/wechaty/issues/446) how to send mesage without onMessage
+* [#200](https://github.com/Chatie/wechaty/issues/200) [new feature] Forward Message
+* [#89] (https://github.com/Chatie/wechaty/issues/89) Wechaty.send() error when send message to the room
+* [#41] (https://github.com/Chatie/wechaty/issues/41) [New Feature] send message by branding new method: say() 
+
