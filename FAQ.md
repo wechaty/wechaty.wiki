@@ -49,13 +49,13 @@ Related PR:
 
 Send message to one room
 ```ts
-const r = await Room.find('room name')
+const r = await Room.find({topic: 'room name'})
 r.say('hello room')
 ```
 
 Send message to one contact
 ```ts
-const c = await Contact.find('contact name')
+const c = await Contact.find({name: 'contact name'})
 c.say('hello room')
 ```
 See more example at https://github.com/Chatie/wechaty/wiki/Example
