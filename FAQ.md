@@ -63,6 +63,6 @@ See more example at https://github.com/Chatie/wechaty/wiki/Example
 Related issues: 
 * [#446](https://github.com/Chatie/wechaty/issues/446) how to send mesage without onMessage
 * [#200](https://github.com/Chatie/wechaty/issues/200) [new feature] Forward Message
-* [#89] (https://github.com/Chatie/wechaty/issues/89) Wechaty.send() error when send message to the room
-* [#41] (https://github.com/Chatie/wechaty/issues/41) [New Feature] send message by branding new method: say() 
+* [#89](https://github.com/Chatie/wechaty/issues/89) Wechaty.send() error when send message to the room
+* [#41](https://github.com/Chatie/wechaty/issues/41) [New Feature] send message by branding new method: say() 
 
