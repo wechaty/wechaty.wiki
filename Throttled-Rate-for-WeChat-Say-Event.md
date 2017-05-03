@@ -50,3 +50,5 @@ function sleep(ms) {
 
 Consider using RxJS to implement a throttled module:
 * [TAKING ADVANTAGE OF OBSERVABLES](https://blog.thoughtram.io/angular/2016/01/06/taking-advantage-of-observables-in-angular2.html)
+* [Separate observable values by specific amount of time in RxJS](http://stackoverflow.com/questions/21661391/separate-observable-values-by-specific-amount-of-time-in-rxjs)
+* [Time shifts the observable sequence based on a subscription delay and a delay selector function for each element.](https://github.com/Reactive-Extensions/RxJS/blob/master/doc/api/core/operators/delay.md)
