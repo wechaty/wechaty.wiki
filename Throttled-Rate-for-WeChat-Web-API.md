@@ -1,3 +1,6 @@
+
+### Say Event
+
 As of 2017-01-29, according to @xinbenlv's measurement, when doing `await Sayable.say()`, there is an approximately <b>`120`</b> messages limit per <b>`50`</b> seconds, or more conservatively <b>`1`</b>min. Other events, such as `Contact.add()` or `Contact.del()` might also have similar throttled rate too.
 
 Here is the code to verify the limit
@@ -47,6 +50,8 @@ function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
 ```
+
+### RxSJ
 
 Consider using RxJS to implement a throttled module:
 * [TAKING ADVANTAGE OF OBSERVABLES](https://blog.thoughtram.io/angular/2016/01/06/taking-advantage-of-observables-in-angular2.html)
