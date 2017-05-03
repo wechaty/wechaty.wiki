@@ -57,3 +57,27 @@ Consider using RxJS to implement a throttled module:
 * [TAKING ADVANTAGE OF OBSERVABLES](https://blog.thoughtram.io/angular/2016/01/06/taking-advantage-of-observables-in-angular2.html)
 * [Separate observable values by specific amount of time in RxJS](http://stackoverflow.com/questions/21661391/separate-observable-values-by-specific-amount-of-time-in-rxjs)
 * [Time shifts the observable sequence based on a subscription delay and a delay selector function for each element.](https://github.com/Reactive-Extensions/RxJS/blob/master/doc/api/core/operators/delay.md)
+
+```js
+var source = Rx.Observable
+  .range(0, 3)
+  .delay(function (x) { return Rx.Observable.timer(x * 400); })
+  .timeInterval()
+  .map(function (x) { return x.value + ':' + x.interval; });
+
+var subscription = source.subscribe(
+  function (x) {
+    console.log('Next: %s', x);
+  },
+  function (err) {
+    console.log('Error: %s', err);
+  },
+  function () {
+    console.log('Completed');
+  });
+
+// => Next: 0:0
+// => Next: 1:400
+// => Next: 2:400
+// => Completed
+```
