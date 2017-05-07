@@ -69,6 +69,10 @@
 1. [查看被删的微信好友](https://github.com/0x5e/wechat-deleted-friends): 由于微信后台已经对此类脚本做了屏蔽，无论是什么语言版本的脚本均已经失效，此项目帮助了解微信web版通讯过程，切勿再使用！
 1. [微信群机器人](https://github.com/grapeot/WechatForwardBot)
 
+### PHP
+
+1. [高度自定义的微信机器人，能够实现群控制，自动回复，消息转发，防撤回，留言统计等功能](https://github.com/HanSon/vbot)
+
 ### KDE
 1. [WeChat KDE frontend 微信 KDE 前端](https://github.com/xiangzhai/qwx)
 
