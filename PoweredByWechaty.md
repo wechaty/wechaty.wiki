@@ -1,7 +1,8 @@
-[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/wechaty/wechaty)
+[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/chatie/wechaty)
 
 1. [Philly Wechat](https://github.com/Samurais/philly-wechat/) Wechat <=> philly-wechat <=> philly
 1. [Haoshiyou-Bot](https://github.com/xinbenlv/haoshiyou-bot) A chat bot supported on WeChaty, managing the HaoShiYou wechat groups run by volunteers of haoshiyou.org
+1. [A microservice implementation of WeChaty](https://github.com/imWildCat/wechaty-slave)
 
 _Please feel free to add yours to the above list._
 
@@ -12,13 +13,13 @@ Embed the following code to show Wechaty Badge on your page.
 #### Markdown
 
 ```markdown
-[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/wechaty/wechaty)
+[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/chatie/wechaty)
 ```
 
 #### Html
 
 ```html
-<a href="https://github.com/wechaty/wechaty" target="_blank">
+<a href="https://github.com/chatie/wechaty" target="_blank">
   <img src="https://img.shields.io/badge/Powered%20By-Wechaty-green.svg" alt="Powered by Wechaty" border="0">
 </a>
 ```
