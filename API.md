@@ -19,7 +19,7 @@ Wechaty supports the following events:
 A `scan` event will be emitted when the bot needs to show you a QR Code for scanning.
 
 ```typescript
-wechaty.on('scan', (this: Sayable, url: string, code: number) => {
+wechaty.on('scan', (url: string, code: number) => {
   console.log(`[${code}] Scan ${url} to login.` )
 })
 ```
@@ -37,7 +37,7 @@ wechaty.on('scan', (this: Sayable, url: string, code: number) => {
 
 After the bot login full successful, the event `login` will be emitted, with a [Contact](#contact-class) of current logined user.
 ```typescript
-wechaty.on('login', (this: Sayable, user: Contact) => {
+wechaty.on('login', (user: Contact) => {
   console.log(`user ${user} login`)
 })
 ```
@@ -47,7 +47,7 @@ wechaty.on('login', (this: Sayable, user: Contact) => {
 `logout` will be emitted when bot detected log out, with a [Contact](#contact-class) of the current login user.
 
 ```typescript
-wechaty.on('logout', (this: Sayable, user: Contact) => {
+wechaty.on('logout', (user: Contact) => {
   console.log(`user ${user} logout`)
 })
 ```
@@ -57,7 +57,7 @@ wechaty.on('logout', (this: Sayable, user: Contact) => {
 Emit when there's a new message.
 
 ```typescript
-wechaty.on('message', (this: Sayable, message: Message) => {
+wechaty.on('message', (message: Message) => {
   console.log('message ${message} received')
 })
 ```
@@ -67,7 +67,7 @@ wechaty.on('message', (this: Sayable, message: Message) => {
 Emit when there's an error occurred.
 
 ```typescript
-wechaty.on('error', (this: Sayable, err: Error) => {
+wechaty.on('error', (err: Error) => {
   console.log('error ${err.message} received')
 })
 ```
@@ -82,7 +82,7 @@ The `message` here is a [Message](#message-class).
 1. If `request?: FriendRequest` is not set, then it's a friendship confirmation
 
 ```ts
-wechaty.on('friend', (this: Sayable, contact: Contact, request?: FriendRequest) => {
+wechaty.on('friend', (contact: Contact, request?: FriendRequest) => {
   if (request) {  // 1. request to be friend from new contact
     request.accept()
     console.log('auto accepted for ' + contact + ' with message: ' + request.hello)
@@ -95,7 +95,7 @@ wechaty.on('friend', (this: Sayable, contact: Contact, request?: FriendRequest) 
 ### 7. Event: `room-join`
 
 ```ts
-wechaty.on('room-join', (this: Sayable, room: Room, inviteeList: Contact[], inviter: Contact) => {
+wechaty.on('room-join', (room: Room, inviteeList: Contact[], inviter: Contact) => {
   const nameList = inviteeList.map(c => c.name()).join(',')
   console.log(`Room ${room.topic()} got new member ${nameList}, invited by ${inviter}`)
 })
@@ -104,7 +104,7 @@ wechaty.on('room-join', (this: Sayable, room: Room, inviteeList: Contact[], invi
 ### 8. Event: `room-leave`
 
 ```typescript
-wechaty.on('room-leave', (this: Sayable, room: Room, leaverList: Contact[]) => {
+wechaty.on('room-leave', (room: Room, leaverList: Contact[]) => {
   const nameList = leaverList.map(c => c.name()).join(',')
   console.log(`Room ${room.topic()} lost member ${nameList}`)
 })
@@ -113,7 +113,7 @@ wechaty.on('room-leave', (this: Sayable, room: Room, leaverList: Contact[]) => {
 ### 9. Event: `room-topic`
 
 ```typescript
-wechaty.on('room-topic', (this: Sayable, room: Room, topic: string, oldTopic: string, changer: Contact) => {
+wechaty.on('room-topic', (room: Room, topic: string, oldTopic: string, changer: Contact) => {
   console.log(`Room ${room.topic()} topic changed from ${oldTopic} to ${topic} by ${changer.name()}`)
 })
 ```
