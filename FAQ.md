@@ -112,3 +112,6 @@ Related issues:
 
 Related blog:
 * [Interact Wechaty with Ruby on Rails from scratch](https://blog.chatie.io/2017/04/21/interact-wechaty-with-ruby-on-rails-from-scratch.html) The blog demonstrated how to use ONE central controller to manage MANY Wechaty Bots by a HTTP API
+
+## 8. does Wechaty support [Google Chrome Canary](https://www.google.cn/chrome/browser/canary.html)
+Canary is a bleeding edge version of Google Chrome, it have conflicts with **chromedriver**. If running wechaty with Google Chrome Canary, app crashes for "WebDriverError: unknown error: cannot find Chrome binary".
