@@ -278,6 +278,27 @@ Some known value of the type list here is:
 
 Reply a message to the sender.
 
+### Message.mentioned(): Contact[]
+
+Return a contactlist which this message is mentioned for?
+
+If the message is "@Botself bla...", then the mention() will return a contactlist contains just bot self contact.
+
+If the message is "@other_user bar...", then the mention() will return a contact for the "other_user".
+
+If no one was mentioned we return []. (contact.mention().length)
+
+About `@` blank in Wechat: It use special char with unicode code `8197` to indetify `real@`
+
+About message mention event:
+
+| |  Web                |  Mac PC Client | iOS Mobile |  android Mobile |
+| :--- | :----: | :----: | :---: | :---: |
+| [You were mentioned] tip ([有人@我]提示)   | ✘  |    √ | √ | √ |
+| Identify magic code (8197) by copy & paste in mobile  | ✘  |  √  | √   | ✘ |
+| Identify magic code (8197) by programming    | ✘  |  ✘  |  ✘  | ✘ |
+| Identify two contacts with the same roomAlias by [You were  mentioned] tip   | ✘   | ✘   | √ | √ |
+
 
 ### Message.self(message: Message): boolean
 
