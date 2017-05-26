@@ -51,7 +51,7 @@ $ wechaty mybot.js
 
 see? death easy to use!
 
-> You might want to confirm that you could download zixia/wechaty image successfully by run `sudo docker pull zixia/wechaty`, and this command is also could help you to upgrade the image to the latest version.
+> You might want to confirm that you can download `zixia/wechaty` image successfully by run `sudo docker pull zixia/wechaty`, and this command is also able to help you upgrade the image to the latest version.
 
 ### Docker options explanation
 
