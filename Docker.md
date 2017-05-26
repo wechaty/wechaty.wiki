@@ -38,7 +38,7 @@ Wechaty.instance() // Singleton
 EOF
 
 $ function wechaty() {
-  docker run \
+  sudo docker run \
     -t -i --rm \
     -e WECHATY_LOG="$WECHATY_LOG" \
     --volume="$(pwd)":/bot \
@@ -50,6 +50,8 @@ $ wechaty mybot.js
 ```
 
 see? death easy to use!
+
+> You might want to confirm that you could download zixia/wechaty image successfully by run `sudo docker pull zixia/wechaty`, and this command is also could help you to upgrade the image to the latest version.
 
 ### Docker options explanation
 
