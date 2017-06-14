@@ -16,7 +16,7 @@ Related issues:
 
 ## 3. I have problem with `npm install chromedriver`
 
-If your server is inside China, use CDN instead of install directly will great help you to get it done.
+If your server is inside China, use CDN instead of installing directly will great help you to get it done.
 
 ```shell
 npm install chromedriver --chromedriver_cdnurl=https://npm.taobao.org/mirrors/chromedriver
@@ -45,7 +45,7 @@ So I would like to suggest all my friends to not use the semicolon, which is a _
 Related PR:
 * [#362](https://github.com/Chatie/wechaty/pull/362/files/3c3c9ef92b05149ab5813248d454943102ccdcd3..fe29a6c154bc64a603d934c7954c538c38e2ea60#r111056262)
 
-## 5. How to send mesage without onMessage?
+## 5. How to send the message without onMessage?
 
 Send message to one room
 ```ts
@@ -107,11 +107,18 @@ The reason we only can have one instance is a little bit complicated. Hope we ca
 If you need multiple Wechaty ChatBot, I suggest you run multiple Node.js instances to do that.
 
 Related issues:
-* [#281](https://github.com/Chatie/wechaty/issues/271) how i can use multiple robot in a same project and non-interference each other?
+* [#281](https://github.com/Chatie/wechaty/issues/271) how I can use multiple robots in a same project and non-interference each other?
 * [#451](https://github.com/Chatie/wechaty/issues/451) Contact.findAll with multi wechaty instance
 
 Related blog:
-* [Interact Wechaty with Ruby on Rails from scratch](https://blog.chatie.io/2017/04/21/interact-wechaty-with-ruby-on-rails-from-scratch.html) The blog demonstrated how to use ONE central controller to manage MANY Wechaty Bots by a HTTP API
+* [Interact Wechaty with Ruby on Rails from scratch](https://blog.chatie.io/2017/04/21/interact-wechaty-with-ruby-on-rails-from-scratch.html) The blog demonstrated how to use ONE central controller to manage MANY Wechaty Bots by an HTTP API
 
 ## 8. does Wechaty support [Google Chrome Canary](https://www.google.cn/chrome/browser/canary.html)
-Canary is a bleeding edge version of Google Chrome, it have conflicts with **chromedriver**. If running wechaty with Google Chrome Canary, app crashes for "WebDriverError: unknown error: cannot find Chrome binary".
+Canary is a bleeding edge version of Google Chrome, it has conflicts with **chromedriver**. If running wechaty with Google Chrome Canary, app crashes for "WebDriverError: unknown error: cannot find Chrome binary".
+
+## 9. Why are the entire project writing in English?
+
+First, it's the author's choice: he wants to practice English writing more.
+
+Second, according to [PEP8 from Python](https://www.python.org/dev/peps/pep-0008/#comments):
+> ... coders from non-English speaking countries: please write ... in English, unless you are 120% sure that the code will never be read by people who don't speak your language.
