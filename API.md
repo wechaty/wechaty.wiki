@@ -640,3 +640,8 @@ const request = new FriendRequest()
 request.send(from, 'hello~')
 ```
 ## Class MediaMessage
+Create a media message object.
+### new MediaMessage({path:string})
+```typescript
+message.say(new MediaMessage('images.jpg'))
+```
