@@ -639,3 +639,4 @@ const from = message.from()
 const request = new FriendRequest()
 request.send(from, 'hello~')
 ```
+## Class MediaMessage
