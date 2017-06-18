@@ -121,6 +121,10 @@ wechaty.on('room-topic', (room: Room, topic: string, oldTopic: string, changer: 
 ## Wechaty Class
 Main bot class.
 
+```ts
+import { Wechaty } from 'wechaty'
+```
+
 ### Wechaty.instance(profile:string): Wechaty
 Create a bot instance
 
@@ -157,6 +161,10 @@ wechaty.say('hello')
 ## Message Class
 
 All wechat messages will be encapsulated as a Message.
+
+```ts
+import { Message } from 'wechaty'
+```
 
 `Message` is `Sayable`
 
@@ -322,6 +330,10 @@ Get the filename from a media message, if not media message, throw Error
  
 ## Contact Class
 
+```ts
+import { Contact } from 'wechaty'
+```
+
 `Contact` is `Sayable`
 
 ### Contact.id: string
@@ -440,6 +452,10 @@ Find contact by alias or name, return all the match contact
 If use `Contact.findAll()` get the contact list of the bot.
 
 ## Class Room
+
+```ts
+import { Room } from 'wechaty'
+```
 
 `Room` is `Sayable`
 
@@ -599,6 +615,10 @@ Get all room member from the room
 
 Send, receive friend request, and friend confirmation events.
 
+```ts
+import { FriendRequest } from 'wechaty'
+```
+
 When someone sends you a friend request, there will be a Wechaty `friend` event fired.
 
 ```typescript
@@ -640,7 +660,13 @@ const request = new FriendRequest()
 request.send(from, 'hello~')
 ```
 ## Class MediaMessage
+
 Create a media message object.
+
+```ts
+import { MediaMessage } from 'wechaty'
+```
+
 ### new MediaMessage(path: String)
 ```typescript
 message.say(new MediaMessage('images.jpg'))
