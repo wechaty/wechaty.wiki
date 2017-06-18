@@ -641,7 +641,7 @@ request.send(from, 'hello~')
 ```
 ## Class MediaMessage
 Create a media message object.
-### new MediaMessage({path:string})
+### new MediaMessage(path: String)
 ```typescript
 message.say(new MediaMessage('images.jpg'))
 ```
