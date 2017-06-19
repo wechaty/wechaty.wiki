@@ -51,6 +51,10 @@ function sleep(ms) {
 }
 ```
 
+### References
+
+* [wxpy.detect_freq_limit](https://wxpy.readthedocs.io/zh/latest/utils.html#id7)
+
 ### RxSJ
 
 Consider using RxJS to implement a throttled module:
