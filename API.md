@@ -665,9 +665,6 @@ Create a media message object.
 
 ```ts
 import { MediaMessage } from 'wechaty'
-```
-
-### new MediaMessage(path: string)
-```typescript
+new MediaMessage(path: string)
 message.say(new MediaMessage('images.jpg'))
 ```
