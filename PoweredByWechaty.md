@@ -3,6 +3,7 @@
 1. [Philly Wechat](https://github.com/Samurais/philly-wechat/) Wechat <=> philly-wechat <=> philly
 1. [Haoshiyou-Bot](https://github.com/xinbenlv/haoshiyou-bot) A chat bot supported on WeChaty, managing the HaoShiYou wechat groups run by volunteers of haoshiyou.org
 1. [A microservice implementation of WeChaty](https://github.com/imWildCat/wechaty-slave)
+1. [Wechaty Telegram Bot Adaptor](https://github.com/hczhcz/wechaty-telegram) Run your Telegram bot on WeChat
 
 _Please feel free to add yours to the above list._
 
