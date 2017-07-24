@@ -8,6 +8,8 @@ Here's some example bots powered by Wechaty:
 1. [room-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/room-bot.ts) - Manage Chat Room
 1. [tuling123-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/tuling123-bot.ts) - Answer Any Question
 1. [api-ai-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/api-ai-bot.ts) - Integrate with api.ai for Intents & Entities
+1. [roger-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/roger-bot.ts) - Reply "Roger" to Any Message
+1. [telegram-roger-bot.ts](https://github.com/wechaty/wechaty/blob/master/example/telegram-roger-bot.ts) - Roger Bot Uses Wechaty Telegram Bot Adaptor
 
 ### How to Run
 
@@ -27,6 +29,12 @@ $ cd wechaty
 $ npm run dist
 
 $ node dist/example/ding-dong-bot.js
+```
+
+For `telegram-roger-bot`, you need an extra package `node-telegram-bot-api`:
+
+```shell
+$ npm install node-telegram-bot-api
 ```
 
 That's it.
