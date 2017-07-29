@@ -15,6 +15,8 @@
 * [微控工具xp模块-开发版[微信(wechat)二次开发模块]sdk微信机器人demo](https://github.com/weechatfly/wtoolsdkrobot)
 * [微信主题](https://github.com/chaojimiaomiao/colorful_wechat)
 * [微信阻止撤回](https://github.com/rarnu/wechat_no_revoke)
+* [微信二次开发xposed模块sdk群发demo](https://github.com/weechatfly/wtoolbatchmsgs)
+* [WechatLuckyMoney(微信红包插件)](https://github.com/veryyoung/WechatLuckyMoney)
 
 - [Android Device Changer](http://repo.xposed.info/module/com.bigsing.changer)
 
