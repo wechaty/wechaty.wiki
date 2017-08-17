@@ -253,8 +253,7 @@ Some known value of the type list here is:
 * STATUSNOTIFY       51
 * VOIPNOTIFY         52
 * VOIPINVITE         53
-* MICROVIDEO         62    
-* APP                49   
+* MICROVIDEO         62      
 * SYSNOTICE          9999 
 * SYS                10000 
 * RECALLED           10002
