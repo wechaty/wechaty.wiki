@@ -28,3 +28,10 @@
 
 * [IOS: A Powerful WeChat Robot for Example](https://github.com/iosre/WeChatRobotForExample)
 * [专注于非越狱环境下iOS应用逆向研究，从dylib注入，应用重签名到App Hook](https://github.com/Urinx/iOSAppHook)
+* [Hook WeChat.app on non-jailbroken devices](https://github.com/yulingtianxia/FishChat)
+* [Make WeChat Great Again](http://yulingtianxia.com/blog/2017/02/28/Make-WeChat-Great-Again/)
+* [如何在逆向工程中 Hook 得更准 - 微信屏蔽好友&群消息实战(http://yulingtianxia.com/blog/2017/03/06/How-to-hook-the-correct-method-in-reverse-engineering/)
+
+### PuppetWine
+
+* [微信(WeChat)电脑端多开研究+源码](http://anhkgg.com/wechat-multi-pc/)
