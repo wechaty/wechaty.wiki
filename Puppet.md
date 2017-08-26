@@ -35,3 +35,4 @@
 ### PuppetWine
 
 * [微信(WeChat)电脑端多开研究+源码](http://anhkgg.com/wechat-multi-pc/)
+* [C/C++ Memory Hacking — API Call Hooking | Intercepting API calls](https://www.youtube.com/watch?v=knPMS01QbxU)
