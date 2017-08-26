@@ -36,3 +36,4 @@
 
 * [微信(WeChat)电脑端多开研究+源码](http://anhkgg.com/wechat-multi-pc/)
 * [C/C++ Memory Hacking — API Call Hooking | Intercepting API calls](https://www.youtube.com/watch?v=knPMS01QbxU)
+* [如何实现Hook替换Windows上的AP函数](http://blog.csdn.net/friendan/article/details/12226201)
