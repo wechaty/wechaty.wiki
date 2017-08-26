@@ -7,6 +7,7 @@
 #### Talks
 
 * [BSides Rochester 2016: Jamie Geiger: Android Application Function Hooking with Xposed](https://www.youtube.com/watch?v=xE6Tv7FJzkE)
+* [Android Application Function hooking with Xposed](https://docs.google.com/presentation/d/1pZGH-1g6Sz4DzryFmz0YQmSVAntfKsbsN8pHdhFfbww/edit#slide=id.g10f37f6a58_0_6)
 
 #### Links
 
