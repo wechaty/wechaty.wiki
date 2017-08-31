@@ -1,3 +1,10 @@
+
+# Please go to see jsdoc version at [Wechaty API Document](https://github.com/Chatie/wechaty/blob/master/docs/index.md)
+
+
+THE BELOWING DOCUMENTS ARE DEPRECATED
+-------------------------------------
+
 I'll try my best to keep the API as simple as it can be.
 
 # Event
