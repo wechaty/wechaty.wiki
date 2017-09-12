@@ -1,6 +1,6 @@
 [![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/chatie/wechaty)
 
-1. [一个给图片评分的wechaty项目](https://github.com/huyingxi/wechaty_selfie)
+1. [一个通过深度神经网络CNN给图片评分的wechaty项目](https://github.com/huyingxi/wechaty_selfie)
 1. [Philly Wechat](https://github.com/Samurais/philly-wechat/) Wechat <=> philly-wechat <=> philly
 1. [Haoshiyou-Bot](https://github.com/xinbenlv/haoshiyou-bot) A chat bot supported on WeChaty, managing the HaoShiYou wechat groups run by volunteers of haoshiyou.org
 1. [A microservice implementation of WeChaty](https://github.com/imWildCat/wechaty-slave)
