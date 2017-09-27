@@ -40,6 +40,9 @@
 
 ## Related Github Repository
 
+### Java
+1. [jeeves](https://github.com/kanjielu/jeeves) 使用Springboot封装的Web微信接口
+
 ### Javascript
 1. [Wechat4U](https://github.com/nodeWechat/wechat4u) 微信 wechat web 网页版接口的 JavaScript 实现，兼容Node和浏览器
 1. [Weixinbot](https://github.com/feit/Weixinbot) Nodejs 封装网页版微信的接口，可编程控制微信消息
