@@ -24,6 +24,7 @@
 * [微信阻止撤回](https://github.com/rarnu/wechat_no_revoke)
 * [微信二次开发xposed模块sdk群发demo](https://github.com/weechatfly/wtoolbatchmsgs)
 * [WechatLuckyMoney(微信红包插件)](https://github.com/veryyoung/WechatLuckyMoney)
+* [wtoolxposed sdk](https://github.com/weechatfly/wtoolxposed)
 
 - [Android Device Changer](http://repo.xposed.info/module/com.bigsing.changer)
 
