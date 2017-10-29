@@ -1,7 +1,7 @@
 # Troubleshooting
 This page contains a series of common challenges and troubleshooting tips when developing with WeChaty
 
-## Problem: `docker pull` cause `unauthorized: authentication required`
+## Problem: `docker pull` cause "unauthorized: authentication required"
 If you are updating `docker` and see the following message 
 ```
 docker pull zixia/wechaty
@@ -30,3 +30,13 @@ unauthorized: authentication required
 
 ### Solution
 do `docker login`
+
+## Problem: Chromium revision is not downloaded
+```
+21:19:23 INFO Wechaty v#git[fa966db] starting...
+21:19:23 ERR PuppetWebBridge init() exception: AssertionError: Chromium revision is not downloaded. Run "npm install"
+21:19:23 ERR PuppetWeb initBridge() exception: Chromium revision is not downloaded. Run "npm install"
+21:19:23 INFO Bot error: AssertionError: Chromium revision is not downloaded. Run "npm install"
+21:19:23 ERR PuppetWeb init() exception: AssertionError: Chromium revision is not downloaded. Run "npm install"
+21:19:23 INFO Bot error: AssertionError: Chromium revision is not downloaded. Run "npm install"
+```
