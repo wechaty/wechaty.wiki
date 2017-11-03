@@ -41,7 +41,7 @@ $ function wechaty() {
   sudo docker run \
     -t -i --rm \
     -e WECHATY_LOG="$WECHATY_LOG" \
-    --volume="$(pwd)":/bot \
+    --mount type=bind,source="$(pwd)",target=/bot \
     zixia/wechaty:latest \
     "$@"
 }
