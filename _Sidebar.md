@@ -15,6 +15,5 @@ Related Technologies
  - [[NPM|NPM]]   
  - [[Docker|Docker]]    
  - [[Puppet|Puppet]]  
- - [[Xvfb|Xvfb]]   
  - [[TypeScript|TypeScript]]   
 
