@@ -122,6 +122,20 @@ There could be some issue when `docker pull` in China due to Internet Censorship
 
 If you have this kind of issue, you can use either DaoCloud accelerator or AliYun accelerator.
 
+#### 0. Docker-CN
+
+You can add "https://registry.docker-cn.com" to the registry-mirrors array in /etc/docker/daemon.json to pull from the China registry mirror by default.
+
+```json
+{
+  "registry-mirrors": ["https://registry.docker-cn.com"]
+}
+```
+
+Save the file and reload Docker for the change to take effect.
+
+See more at: https://docs.docker.com/registry/recipes/mirror/#use-case-the-china-registry-mirror
+
 #### 1.DaoCloud
 
 Visit [daocloud website](https://www.daocloud.io/mirror "daocloud website") to get your own `accelerator address`  for free, mine is `http://9cb0fcd8.m.daocloud.io`
