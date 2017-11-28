@@ -4,9 +4,9 @@
 | ![@zixia](https://avatars1.githubusercontent.com/u/1361891?s=80) <br /> [@zixia](https://github.com/zixia) | #142,#141,#25 | Bio |
 | ![@mukaiu](https://avatars2.githubusercontent.com/u/7746790?s=80) <br /> [@mukaiu](https://github.com/mukaiu) | #337,#376,#415 | Bio |
 | ![@binsee](https://avatars3.githubusercontent.com/u/5285894?s=80) <br /> [@binsee](https://github.com/binsee) | #744,#727,#714 | Bio |
-| ![@JasLin](https://avatars1.githubusercontent.com/u/147611?s=80) <br /> [@JasLin](https://github.com/JasLin) | #100,#78,#76 | Bio |
-@xinbenlv: #388,#361,#280
-@hczhcz: #684,#640
+| ![@JasLin](https://avatars0.githubusercontent.com/u/25162437?s=80) <br /> [@JasLin](https://github.com/JasLin) | #100,#78,#76 | Bio |
+| ![@xinbenlv](https://avatars0.githubusercontent.com/u/640325?s=80) <br /> [@xinbenlv](https://github.com/xinbenlv) | #388,#361,#280 | Bio |
+| ![@hczhcz](https://avatars3.githubusercontent.com/u/3832986?s=80) <br /> [@hczhcz](https://github.com/hczhcz) | #684,#640 | Bio |
 @imerse: #578
 @FlyingBlazer: #531
 @zhenyong: #770
