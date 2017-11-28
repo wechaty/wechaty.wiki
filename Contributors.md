@@ -11,8 +11,7 @@
 | ![@FlyingBlazer](https://avatars0.githubusercontent.com/u/25162437?s=80) <br /> [@FlyingBlazer](https://github.com/flyingblazer) | [fix #512 #531](https://github.com/Chatie/wechaty/pull/531) | Bio |
 | ![@zhenyong](https://avatars1.githubusercontent.com/u/4012276?s=80) <br /> [@zhenyong](https://github.com/zhenyong) | [replace `document.domain` with `location.hostname`](https://github.com/Chatie/wechaty/pull/770) | Bio |
 | ![@lpmi-13](https://avatars1.githubusercontent.com/u/5070516?s=80) <br /> [@lpmi-13](https://github.com/lpmi-13) | [some typo fixes and suggested revisions #681](https://github.com/Chatie/wechaty/pull/681) | Bio |
-| ![@TingYinHelen](https://avatars2.githubusercontent.com/u/14006826?s=80) <br /> [@TingYinHelen](https://github.com/TingYinHelen) | [add the link to media message in the wiki #605
-](https://github.com/Chatie/wechaty/pull/605) |
+| ![@TingYinHelen](https://avatars2.githubusercontent.com/u/14006826?s=80) <br /> [@TingYinHelen](https://github.com/TingYinHelen) | [add the link to media message in the wiki #605](https://github.com/Chatie/wechaty/pull/605) |
 | ![@ax4](https://avatars0.githubusercontent.com/u/25162437?s=80) <br /> [@ax4](https://github.com/ax4) | [fix jsdoc flush issue #378 and minor fix on the doc examples #380](https://github.com/Chatie/wechaty/pull/380) | bio |
 | ![@Gcaufy](https://avatars2.githubusercontent.com/u/2182004?s=80) <br /> [@Gcaufy](https://github.com/gcaufy) | [added hot load bots #310](https://github.com/Chatie/wechaty/pull/310) | bio |
 | ![@cherry-geqi](https://avatars3.githubusercontent.com/u/13705685?s=80) <br /> [@cherry-geqi](https://github.com/cherry-geqi) | [convert wechaty-bro.js to plain old javascript syntax #60 #97](https://github.com/Chatie/wechaty/pull/97) | bio |
