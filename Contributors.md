@@ -7,15 +7,15 @@
 | ![@JasLin](https://avatars0.githubusercontent.com/u/25162437?s=80) <br /> [@JasLin](https://github.com/JasLin) | #100,#78,#76 | Bio |
 | ![@xinbenlv](https://avatars0.githubusercontent.com/u/640325?s=80) <br /> [@xinbenlv](https://github.com/xinbenlv) | #388,#361,#280 | Bio |
 | ![@hczhcz](https://avatars3.githubusercontent.com/u/3832986?s=80) <br /> [@hczhcz](https://github.com/hczhcz) | #684,#640 | Bio |
-@imerse: #578
-@FlyingBlazer: #531
-@zhenyong: #770
-@lpmi-13: #681
+| ![@imerse]() <br /> [@imerse]() |  #578 | Bio |
+| ![@FlyingBlazer]() <br /> [@FlyingBlazer]() | #531 | Bio |
+| ![@zhenyong]() <br /> [@zhenyong]() | #770 | Bio |
+| ![@lpmi-13]() <br /> [@lpmi-13]() | #681 | Bio |
 | ![@TingYinHelen](https://avatars2.githubusercontent.com/u/14006826?s=80) <br /> [@TingYinHelen](https://github.com/TingYinHelen) |  #605 |
-@ax4: #380
-@Gcaufy: #310
-@cherry-geqi: #97
-@xjchengo: #416
+| ![@ax4]() <br /> [@ax4]() | #380 | bio |
+| ![@Gcaufy]() <br /> [@Gcaufy]() | #310 | bio |
+| ![@cherry-geqi]() <br /> [@cherry-geqi]() | #97 | bio |
+| ![@xjchengo]() <br /> [@xjchengo]() | #416 | bio |
 
 
 @iyjian | 半路出家伪`程序员 @人在江湖飘 伍翀，有很多信用卡老婆的那位CTO | 
