@@ -7,15 +7,15 @@
 | ![@JasLin](https://avatars0.githubusercontent.com/u/25162437?s=80) <br /> [@JasLin](https://github.com/JasLin) | #100,#78,#76 | Bio |
 | ![@xinbenlv](https://avatars0.githubusercontent.com/u/640325?s=80) <br /> [@xinbenlv](https://github.com/xinbenlv) | #388,#361,#280 | Bio |
 | ![@hczhcz](https://avatars3.githubusercontent.com/u/3832986?s=80) <br /> [@hczhcz](https://github.com/hczhcz) | #684,#640 | Bio |
-| ![@imerse]() <br /> [@imerse]() |  #578 | Bio |
-| ![@FlyingBlazer]() <br /> [@FlyingBlazer]() | #531 | Bio |
-| ![@zhenyong]() <br /> [@zhenyong]() | #770 | Bio |
-| ![@lpmi-13]() <br /> [@lpmi-13]() | #681 | Bio |
+| ![@imerse](https://avatars2.githubusercontent.com/u/8415005?s=80) <br /> [@imerse](https://github.com/imerse) |  #578 | Bio |
+| ![@FlyingBlazer](https://avatars0.githubusercontent.com/u/25162437?s=80) <br /> [@FlyingBlazer](https://github.com/flyingblazer) | #531 | Bio |
+| ![@zhenyong](https://avatars1.githubusercontent.com/u/4012276?s=80) <br /> [@zhenyong](https://github.com/zhenyong) | #770 | Bio |
+| ![@lpmi-13](https://avatars1.githubusercontent.com/u/5070516?s=80) <br /> [@lpmi-13](https://github.com/lpmi-13) | #681 | Bio |
 | ![@TingYinHelen](https://avatars2.githubusercontent.com/u/14006826?s=80) <br /> [@TingYinHelen](https://github.com/TingYinHelen) |  #605 |
-| ![@ax4]() <br /> [@ax4]() | #380 | bio |
-| ![@Gcaufy]() <br /> [@Gcaufy]() | #310 | bio |
-| ![@cherry-geqi]() <br /> [@cherry-geqi]() | #97 | bio |
-| ![@xjchengo]() <br /> [@xjchengo]() | #416 | bio |
+| ![@ax4](https://avatars0.githubusercontent.com/u/25162437?s=80) <br /> [@ax4](https://github.com/ax4) | #380 | bio |
+| ![@Gcaufy](https://avatars2.githubusercontent.com/u/2182004?s=80) <br /> [@Gcaufy](https://github.com/gcaufy) | #310 | bio |
+| ![@cherry-geqi](https://avatars3.githubusercontent.com/u/13705685?s=80) <br /> [@cherry-geqi](https://github.com/cherry-geqi) | #97 | bio |
+| ![@xjchengo](https://avatars3.githubusercontent.com/u/4819996?s=80) <br /> [@xjchengo](https://github.com/xjchengo) | #416 | bio |
 
 
 @iyjian | 半路出家伪`程序员 @人在江湖飘 伍翀，有很多信用卡老婆的那位CTO | 
