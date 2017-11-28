@@ -31,4 +31,5 @@
 
 # SEE ALSO
 * https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
-
+* https://github.com/Chatie/wechaty/graphs/contributors
+* https://github.com/Chatie/blog/graphs/contributors
