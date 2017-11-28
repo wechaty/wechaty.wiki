@@ -1,4 +1,4 @@
-| Contributor | First Contribution | Bio  |
+| Contributor | Main Contribution | Bio  |
 |    :---:    | :---          | :--- |
 | ![lijiarui](https://avatars1.githubusercontent.com/u/6419514?s=80) <br /> [lijiarui](https://github.com/lijiarui) | [add wechaty document #725](https://github.com/Chatie/wechaty/pull/725) | Hi |
 | ![zixia](https://avatars1.githubusercontent.com/u/1361891?s=80) <br /> [zixia](https://github.com/zixia) | [Convert code base to Typescript from Javascript #40](https://github.com/Chatie/wechaty/issues/40) | Bio |
