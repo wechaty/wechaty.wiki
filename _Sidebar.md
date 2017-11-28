@@ -2,6 +2,7 @@
 [[FAQ|FAQ]]  
 [[Troubleshooting|Troubleshooting]]
 
+[Contributors]
 [[API|API]]  
 [[Example|Example]]   
 [[Log|Log]]   
