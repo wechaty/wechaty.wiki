@@ -2,7 +2,7 @@
 > -- @kungfu-software, Founder of Kungfu Software
 
 > "Wechaty is a great solution, I believe there would be much more users recognize it." [link](https://github.com/chatie/wechaty/pull/310#issuecomment-285574472)  
-> -- @Gcaufy, Tencent 
+> -- @Gcaufy, Tencent Engineer, Author of [WePY](https://github.com/Tencent/wepy)
 
 > "The best wechat SDK I have seen in Github!" [link](https://github.com/chatie/wechaty/issues/8#issuecomment-228971491)  
 > -- @JasLin, BotWave CTO
