@@ -39,6 +39,7 @@
 * [Hook WeChat.app on non-jailbroken devices](https://github.com/yulingtianxia/FishChat)
 * [Make WeChat Great Again](http://yulingtianxia.com/blog/2017/02/28/Make-WeChat-Great-Again/)
 * [如何在逆向工程中 Hook 得更准 - 微信屏蔽好友&群消息实战](http://yulingtianxia.com/blog/2017/03/06/How-to-hook-the-correct-method-in-reverse-engineering/)
+* [CaptainHook Tweak、Logos Tweak and Command-line Tool、Patch iOS Apps, Without Jailbreak.](https://github.com/AloneMonkey/MonkeyDev)
 
 ### PuppetWine
 
