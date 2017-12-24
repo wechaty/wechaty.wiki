@@ -5,6 +5,7 @@
 1. [RoomAnalyze](https://github.com/Wwwang-Q/wechaty-RoomAnalyze)
 1. [Wechaty 群分析统计机器人](https://github.com/Hhhhharry/wechaty_room_analysis)
 1. [Poker planning for scrum using wechat bot](https://github.com/robaggio/wechaty-scrum-poker)
+1. [help to invite people into a group](https://github.com/YZlingyu/wechaty_form)
 1. [Philly Wechat](https://github.com/Samurais/philly-wechat/) Wechat <=> philly-wechat <=> philly
 1. [Haoshiyou-Bot](https://github.com/xinbenlv/haoshiyou-bot) A chat bot supported on WeChaty, managing the HaoShiYou wechat groups run by volunteers of haoshiyou.org
 1. [A microservice implementation of WeChaty](https://github.com/imWildCat/wechaty-slave)
