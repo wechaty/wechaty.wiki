@@ -3,6 +3,7 @@
 1. [一个通过深度神经网络CNN给图片评分的wechaty项目](https://github.com/huyingxi/wechaty_selfie)
 1. [Use Wechaty to get notifications when you receive new emails](https://github.com/wnbupt/wechaty_email)
 1. [Wechaty 群分析统计机器人](https://github.com/Hhhhharry/wechaty_room_analysis)
+1. [Poker planning for scrum using wechat bot](https://github.com/robaggio/wechaty-scrum-poker)
 1. [Philly Wechat](https://github.com/Samurais/philly-wechat/) Wechat <=> philly-wechat <=> philly
 1. [Haoshiyou-Bot](https://github.com/xinbenlv/haoshiyou-bot) A chat bot supported on WeChaty, managing the HaoShiYou wechat groups run by volunteers of haoshiyou.org
 1. [A microservice implementation of WeChaty](https://github.com/imWildCat/wechaty-slave)
