@@ -113,12 +113,9 @@ Related issues:
 Related blog:
 * [Interact Wechaty with Ruby on Rails from scratch](https://blog.chatie.io/2017/04/21/interact-wechaty-with-ruby-on-rails-from-scratch.html) The blog demonstrated how to use ONE central controller to manage MANY Wechaty Bots by an HTTP API
 
-## 8. does Wechaty support [Google Chrome Canary](https://www.google.cn/chrome/browser/canary.html)
-Canary is a bleeding edge version of Google Chrome, it has conflicts with **chromedriver**. If running wechaty with Google Chrome Canary, app crashes for "WebDriverError: unknown error: cannot find Chrome binary".
-
 ## 9. Why are the entire project writing in English?
 
-First, it's the author's choice: he wants to practice English writing more.
+First, it's the author's choice: he wants to practice English by writing more.
 
 Second, according to [PEP8 from Python](https://www.python.org/dev/peps/pep-0008/#comments):
 > ... coders from non-English speaking countries: please write ... in English, unless you are 120% sure that the code will never be read by people who don't speak your language.
