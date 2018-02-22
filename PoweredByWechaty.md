@@ -1,3 +1,5 @@
+[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/chatie/wechaty)
+
 ### Add Wechaty Badge to Your Project
 
 Embed the following code to show Wechaty Badge on your page.
@@ -19,8 +21,6 @@ Embed the following code to show Wechaty Badge on your page.
 The following projects are using Wechaty to send/receive messages in Wechat.
 
 **You are welcome to add your project to the list if you are also used Wechaty and show to the community.**
-
-[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/chatie/wechaty)
 
 1. [一个通过深度神经网络CNN给图片评分的wechaty项目](https://github.com/huyingxi/wechaty_selfie)
 1. [Use Wechaty to get notifications when you receive new emails](https://github.com/wnbupt/wechaty_email)
