@@ -51,8 +51,7 @@ npm run lint
 npm run dist
 
 WECHATY_LOG="$WECHATY_LOG"
-npm run test:phantomjs
-npm run test:chrome
+npm test
 ```
 
 ## Notice:  
