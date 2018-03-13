@@ -4,7 +4,7 @@ In case that you want to dive deeper into Wechaty, fork & clone to run Wechaty b
 
 ### 1. Install Node.js
 
-Node.js Version 6.0 or above is required.
+Node.js Version 8.5 or above is required.
 
 1. Visit [Node.js](https://nodejs.org)
 1. Download NodeJS Installer(i.e. "v9.7 Current")
