@@ -10,7 +10,7 @@
 [[Debug]]  
 [[Source]]   
 [[PoweredByWechaty]]  
-[[RelatedProject]]  
+[[RelatedProjects]]  
 
 Related Technologies
  - [[NPM]]   
