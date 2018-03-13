@@ -18,7 +18,7 @@ For example, you want to run `ding-dong-bot`:
 ```shell
 $ cd wechaty
 
-$ npm run ts-node example/ding-dong-bot.ts
+$ npm run ts-node examples/ding-dong-bot.ts
 ```
 
 If you prefer JavaScript version:
@@ -28,7 +28,7 @@ $ cd wechaty
 
 $ npm run dist
 
-$ node dist/example/ding-dong-bot.js
+$ node dist/examples/ding-dong-bot.js
 ```
 
 For `telegram-roger-bot`, you need an extra package `node-telegram-bot-api`:
