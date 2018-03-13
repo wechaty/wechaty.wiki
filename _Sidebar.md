@@ -4,7 +4,7 @@
 
 [[Contributors]]  
 [[API]]  
-[[Example]]   
+[[Examples]]   
 [[Log]]   
 [[Test]]   
 [[Debug]]  
