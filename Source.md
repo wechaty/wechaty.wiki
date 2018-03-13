@@ -7,14 +7,14 @@ In case that you want to dive deeper into Wechaty, fork & clone to run Wechaty b
 Node.js Version 6.0 or above is required.
 
 1. Visit [Node.js](https://nodejs.org)
-1. Download NodeJS Installer(i.e. "v6.2.0 Current")
+1. Download NodeJS Installer(i.e. "v9.7 Current")
 1. Run Installer to install NodeJS to your machine
 
 ### 2. Fork & Clone Wechaty
 
 If you have no GitHub account, you can just clone it via https:
 ```shell
-git clone https://github.com/wechaty/wechaty.git
+git clone https://github.com/chatie/wechaty.git
 ```
 The above command will clone wechaty source code to your current directory.
 
