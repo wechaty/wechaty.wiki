@@ -4,7 +4,7 @@
 
 Wechaty use ~~[TAP protocol](http://testanything.org/)~~ [AVA](https://github.com/avajs/ava) to test itself ~~by [tap](http://www.node-tap.org/)~~.
 
-If you want to run `npm test` on a Linux server, you will have to setup a Xvfb to run Chrome as headless. How to setup Xvfb will not be covered here, because it's complicated. Using [[Docker|Docker]] will be recommended.
+If you want to run `npm test` on a Linux server, you will have to set up a Xvfb to run Chrome as headless. How to setup Xvfb will not be covered here because it's complicated. Using [[Docker|Docker]] will be recommended.
 
 ## Mac
 ### Install
@@ -14,58 +14,35 @@ brew update
 brew cleanup
 brew cask cleanup
 brew uninstall --force brew-cask; brew update
-brew cask install --force google-chrome
 brew install shellcheck
 npm --progress false --loglevel warn install
 ```
 
 ### Run
 ```shell
-git clone git@github.com:wechaty/wechaty.git
+git clone git@github.com:chatie/wechaty.git
 cd wechaty
 npm install
 
-npm run lint
-npm run dist
-
-WECHATY_LOG="$WECHATY_LOG"
-npm run nycava
+WECHATY_LOG="$WECHATY_LOG" npm test
 ```
 
 ## Linux
-### Install
-```shell
-npm config set progress=false
-wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
-sudo dpkg -i google-chrome*.deb
-npm --progress false --loglevel warn install
-```
 
 ### Run
 ```shell
-git clone git@github.com:wechaty/wechaty.git
+git clone git@github.com:chatie/wechaty.git
 cd wechaty
 npm install
 
 npm run lint
 npm run dist
 
-WECHATY_LOG="$WECHATY_LOG"
-npm test
+WECHATY_LOG="$WECHATY_LOG" npm test
 ```
 
 ## Notice:  
-1. Each time you rerun the unit test, remeber to run `npm dist` to recomplie typescript, or you cannot test the latest version.
-2. You can pass variable  to $WECHATY_LOG with `silly`, `verbose`, `info`, `warn`, `error`. We recommend  `silly` and `verbose`. Click [WECHATY_LOG](https://github.com/wechaty/wechaty/wiki/Log "`WECHATY_LOG`") to learn more about it.
-3. You can change the specific  file to test via change the `scripts` in `package.json`, change `dist/{src,test}/**/*.spec.js` as you want. Test command as follows:
-
-```shell
-WECHATY_HEAD=chrome nyc ava --serial --fail-fast --verbose --timeout=3m \"dist/{src,test}/**/*.spec.js\"
-
-cross-env LC_ALL=C WECHATY_HEAD=phantomjs ava --verbose --fail-fast --serial --timeout=3m \"dist/{src,test}/**/*.spec.js\"
-
-cross-env LC_ALL=C WECHATY_HEAD=chrome ava --serial --fail-fast --verbose --timeout=3m \"dist/{src,test}/**/*.spec.js\" 
-```
+1. You can pass the variable to $WECHATY_LOG with `silly`, `verbose`, `info`, `warn`, `error`. We recommend  `silly` and `verbose`. Click [WECHATY_LOG](https://github.com/chatie/wechaty/wiki/Log "`WECHATY_LOG`") to learn more about it.
 
 ## See more about:
 * [Details about unit testing](https://github.com/wechaty/wechaty/tree/master/test)
