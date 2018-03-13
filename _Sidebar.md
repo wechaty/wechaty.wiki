@@ -6,7 +6,7 @@
 [[API]]  
 [[Examples]]   
 [[Log]]   
-[[Test]]   
+[[Tests]]   
 [[Debug]]  
 [[Source]]   
 [[PoweredByWechaty]]  
