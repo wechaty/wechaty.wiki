@@ -34,7 +34,7 @@ Wechaty.instance() // Singleton
 .on('scan', (url, code) => console.log(`Scan QrCode to login: ${code}\n${url}`))
 .on('login',       user => console.log(`User ${user} logined`))
 .on('message',  message => console.log(`Message: ${message}`))
-.init()
+.start()
 EOF
 
 $ function wechaty() {
@@ -134,7 +134,7 @@ You can add "https://registry.docker-cn.com" to the registry-mirrors array in /e
 
 Save the file and reload Docker for the change to take effect.
 
-See more at: https://docs.docker.com/registry/recipes/mirror/#use-case-the-china-registry-mirror
+See more at https://docs.docker.com/registry/recipes/mirror/#use-case-the-china-registry-mirror
 
 #### 1.DaoCloud
 
