@@ -121,11 +121,13 @@ Second, according to [PEP8 from Python](https://www.python.org/dev/peps/pep-0008
 > ... coders from non-English speaking countries: please write ... in English, unless you are 120% sure that the code will never be read by people who don't speak your language.
 
 
-## 10. Get ERROR: can not found bot file: mybot.js when using docker to start wechaty, even though the `mybot` in the right position.
+## 10. Get ERROR: can not found bot file: mybot.js when using docker to start wechaty.
 
-The reason is that **SELinux** is enabled by default with your `CentOS` installation. (`Ubuntu` default installation had never seen this.)
+First, please make sure you have the file `mybog.js`, if you get error again, maybe is the following reason:
 
-For your case: the `root` user has no permission to read your directory, what you need to do is to run:
+**SELinux** is enabled by default with `CentOS` installation. (`Ubuntu` default installation had never seen this.)
+
+We found this case in the issue: the `root` user has no permission to read directory, what you need to do is to run:
 
 ```shell
 setenforce 0
