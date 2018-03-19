@@ -136,7 +136,5 @@ setenforce 0
 ### See Also
 1. [Find if permission denied errors are caused by SELinux](https://www.mysysadmintips.com/linux/servers/587-find-if-permission-denied-error-is-caused-by-selinux)
 
-I believe this problem/solution should be added to our [FAQ](https://github.com/Chatie/wechaty/wiki/FAQ) in order to help the future users who are using CentOS with SELinux enabled.
-
 Related issues:
 * [#66](https://github.com/Chatie/wechaty/issues/66) Dockerize Wechaty for easy start
