@@ -133,8 +133,9 @@ setenforce 0
 
 `setenforce 0` will disable SELinux for you.
 
-### See Also
-1. [Find if permission denied errors are caused by SELinux](https://www.mysysadmintips.com/linux/servers/587-find-if-permission-denied-error-is-caused-by-selinux)
+
+Related blog:
+* [Find if permission denied errors are caused by SELinux](https://www.mysysadmintips.com/linux/servers/587-find-if-permission-denied-error-is-caused-by-selinux)
 
 Related issues:
 * [#66](https://github.com/Chatie/wechaty/issues/66) Dockerize Wechaty for easy start
