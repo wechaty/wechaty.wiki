@@ -119,3 +119,24 @@ First, it's the author's choice: he wants to practice English by writing more.
 
 Second, according to [PEP8 from Python](https://www.python.org/dev/peps/pep-0008/#comments):
 > ... coders from non-English speaking countries: please write ... in English, unless you are 120% sure that the code will never be read by people who don't speak your language.
+
+
+## 10. Get ERROR: can not found bot file: mybot.js when using docker to start wechaty, even though the `mybot` in the right position.
+
+The reason is that **SELinux** is enabled by default with your `CentOS` installation. (`Ubuntu` default installation had never seen this.)
+
+For your case: the `root` user has no permission to read your directory, what you need to do is to run:
+
+```shell
+setenforce 0
+```
+
+`setenforce 0` will disable SELinux for you.
+
+### See Also
+1. [Find if permission denied errors are caused by SELinux](https://www.mysysadmintips.com/linux/servers/587-find-if-permission-denied-error-is-caused-by-selinux)
+
+I believe this problem/solution should be added to our [FAQ](https://github.com/Chatie/wechaty/wiki/FAQ) in order to help the future users who are using CentOS with SELinux enabled.
+
+Related issues:
+* [#66](https://github.com/Chatie/wechaty/issues/66) Dockerize Wechaty for easy start
