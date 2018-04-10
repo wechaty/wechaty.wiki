@@ -25,6 +25,7 @@
 * [微信二次开发xposed模块sdk群发demo](https://github.com/weechatfly/wtoolbatchmsgs)
 * [WechatLuckyMoney(微信红包插件)](https://github.com/veryyoung/WechatLuckyMoney)
 * [wtoolxposed sdk](https://github.com/weechatfly/wtoolxposed)
+* [PyMicroChat 基于Android版的Wechat通讯协议研究项目](https://github.com/InfiniteTsukuyomi/PyMicroChat)
 
 - [Android Device Changer](http://repo.xposed.info/module/com.bigsing.changer)
 
@@ -40,6 +41,10 @@
 * [Make WeChat Great Again](http://yulingtianxia.com/blog/2017/02/28/Make-WeChat-Great-Again/)
 * [如何在逆向工程中 Hook 得更准 - 微信屏蔽好友&群消息实战](http://yulingtianxia.com/blog/2017/03/06/How-to-hook-the-correct-method-in-reverse-engineering/)
 * [CaptainHook Tweak、Logos Tweak and Command-line Tool、Patch iOS Apps, Without Jailbreak.](https://github.com/AloneMonkey/MonkeyDev)
+
+### PuppetIpad
+
+* [padchat-sdk 微信ipad协议终端sdk](https://github.com/binsee/padchat-sdk)
 
 ### PuppetWine
 
