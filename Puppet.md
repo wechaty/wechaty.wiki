@@ -1,6 +1,6 @@
 ### PuppetWeb
 
-* [Powered by WebDriver: Wechaty 101](https://blog.chatie.io/wechaty-101-presentation.html)
+* [Powered by WebDriver: Wechaty 101](https://blog.chatie.io/wechaty-101-presentation/)
 
 ### PuppetAndroid
 
