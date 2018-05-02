@@ -25,7 +25,7 @@ export const PUPPET_DICT = {
 }
 ```
 
-2. RUN
+# 2. RUN
 
 1. Using puppetteer(default) to run [ding-dong-bot](https://github.com/Chatie/wechaty/blob/master/examples/ding-dong-bot.ts)
 ```
