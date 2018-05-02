@@ -1,2 +1,1 @@
-[abstract puppet](image/abstract-info.png)
-
+![abstract puppet](image/abstract-info.png)
