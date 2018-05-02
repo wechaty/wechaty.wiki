@@ -1,1 +1,2 @@
-Wechaty <== Puppet <== Puppet Mock && Puppet PadChat && Puppeteer
+[abstract puppet](image/abstract-info.png)
+
