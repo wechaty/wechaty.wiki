@@ -44,5 +44,5 @@ WECHATY_PUPPET=padchat npm run demo
 # 3. RULES
 1. Using Typescript only 
 2. noImplicitAny
-3. Strict Typings
+3. Strong Typing
 
