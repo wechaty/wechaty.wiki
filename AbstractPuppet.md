@@ -96,3 +96,13 @@ export class PuppetMyTest extends Puppet {
 
 export default PuppetMyTest
 ```
+
+#### Publish Your Puppet
+
+GitBook plugins can be published on [NPM](https://www.npmjs.com/).
+
+To publish a new plugin, you need to create an account on [npmjs.com](https://www.npmjs.com/) then publish it from the command line:
+
+```shell
+$ npm publish
+```
