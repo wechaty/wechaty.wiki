@@ -118,11 +118,13 @@ argument i.e. `docker build --build-arg NODE_ENV=production …`.
 
 ### Use Docker in China
 
-There could be some issue when `docker pull` in China due to Internet Censorship by GFW.
+There could be some issue like connection timeout or very slow when `docker pull` in China due to Internet Censorship by GFW.
 
 If you have this kind of issue, you can use either DaoCloud accelerator or AliYun accelerator.
 
-#### 0. Docker-CN
+```shell
+$ docker pull registry.docker-cn.com/zixia/wechaty
+```
 
 You can add "https://registry.docker-cn.com" to the registry-mirrors array in /etc/docker/daemon.json to pull from the China registry mirror by default.
 
@@ -134,76 +136,10 @@ You can add "https://registry.docker-cn.com" to the registry-mirrors array in /e
 
 Save the file and reload Docker for the change to take effect.
 
-See more at https://docs.docker.com/registry/recipes/mirror/#use-case-the-china-registry-mirror
+Learn more from: 
 
-#### 1.DaoCloud
-
-Visit [daocloud website](https://www.daocloud.io/mirror "daocloud website") to get your own `accelerator address`  for free, mine is `http://9cb0fcd8.m.daocloud.io`
-
-##### Linux
-Add --registry-mirror in your docker config files(/etc/default/docker).     
-It works on `Ubuntu14.04`、`Debian`、`CentOS6` 、`CentOS7`、`Fedora`、`Arch Linux`、`openSUSE Leap 42.1`
-```shell
-curl -sSL https://get.daocloud.io/daotools/set_mirror.sh | sh -s <your accelerator address>
-```
-Visit [DaoCloud Doc](http://guide.daocloud.io/dcs/daocloud-9153151.html "DaoCloud Doc") to learn more about it.
-
-##### Mac   
-* Open Docker: Preferences->Advanced
-* Add `accelerator address` in Registry mirrors
-* Click `Apply & Restart` to restart docker
-
-##### Windows   
-* Open Docker
-* Modify `Docker Daemon` json data, add  `accelerator address` into `registry-mirrors` array
-* Click `Apply ` to restart docker
-
-#### 2.AliYun accelerator
-It is said AliYun accelerator is faster than DaoCloud, you can choose what you like.
-
-Visit [Aliyun](https://cr.console.aliyun.com/?spm=5176.100239.blogcont29941.12.yr77O6#/accelerator "Aliyun") to get your  `accelerator address`  for free , mine is `https://a99rc2b4.mirror.aliyuncs.com`
-
-##### Ubuntu   
-Ubuntu 12.04 14.04, Docker version over 1.9
-``` shell
-echo "DOCKER_OPTS=\"\$DOCKER_OPTS --registry-mirror=<accelerator address>\"" | sudo tee -a /etc/default/docker
-sudo service docker restart
-```
-Ubuntu 15.04 16.04，Docker version over 1.9
-```shell
-sudo mkdir -p /etc/systemd/system/docker.service.d
-sudo tee /etc/systemd/system/docker.service.d/mirror.conf <<-'EOF'
-[Service]
-ExecStart=
-ExecStart=/usr/bin/docker daemon -H fd:// --registry-mirror=<accelerator address>
-EOF
-sudo systemctl daemon-reload
-sudo systemctl restart docker
-```
-
-##### CentOs   
-CenOS version over 7, Docker version over 1.9
-```bash
-sudo cp -n /lib/systemd/system/docker.service /etc/systemd/system/docker.service
-sudo sed -i "s|ExecStart=/usr/bin/docker daemon|ExecStart=/usr/bin/docker daemon --registry-mirror=<accelerator address>|g" /etc/systemd/system/docker.service
-sudo systemctl daemon-reload
-sudo service docker restart
-```
-
-##### Windows && Mac   
-
-* Open Docker：Preferences->Advanced
-* Add `registry.mirrors.aliyuncs.com` in Insecure registries
-* Add `accelerator address` in Registry mirrors
-* Restart docker
-
-## Ship
-
-Easy use Wechaty via Container as a Service
-
-* [Arukas Cloud](https://arukas.io/en/) - Hosting Docker Containers(Currently in Beta, provide up to 10 **free containers**)
-* [Docker Cloud](https://cloud.docker.com/) - Docker Cloud is a hosted service that provides a Registry with the build and testing facilities for Dockerized application images, tools to help you set up and manage your host infrastructure, and deployment features to help you automate deploying your images to your infrastructure.
-* [Dao Cloud](https://www.daocloud.io/) - 容器云平台
+* [Use case: the China registry mirror](https://docs.docker.com/registry/recipes/mirror/#use-case-the-china-registry-mirror)
+* [Docker 中国官方镜像加速](https://www.docker-cn.com/registry-mirror)
 
 ## Build
 
