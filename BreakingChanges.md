@@ -1,0 +1,6 @@
+# BREAKING CHANGES
+
+Wechaty API
+
+## v0.16
+
