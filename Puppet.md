@@ -169,8 +169,3 @@ $ npm publish
 
 
 ## 6. PUPPET FAQ
-### 6.1 How to save all data when init
-1. Save to cache
-2. Save to file
-3. Save to database
-4. Search when it need, like puppeteer did.
