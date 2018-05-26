@@ -42,10 +42,9 @@ WECHATY_PUPPET=padchat npm run demo
 ```
 
 ## 3. RULES
-1. Using Typescript only 
-2. noImplicitAny
-3. Strong Typing
 
+1. Strong Typing with Typescript
+2. `--strict` tsc options. (or set `strict: true` in tsconfig.json)
 
 ## 4. PUBLISH
 
