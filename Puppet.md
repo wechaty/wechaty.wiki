@@ -95,6 +95,9 @@ export class PuppetMyTest extends Puppet {
 
 export default PuppetMyTest
 ```
+#### How to implement a wechaty puppet
+
+related tutorial: [How to implement a wechaty-puppet](https://github.com/lijiarui/wechaty-puppet-padchat/issues/33)
 
 #### Publish Your Puppet
 
