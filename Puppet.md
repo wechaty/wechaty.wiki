@@ -172,3 +172,12 @@ $ npm publish
 
 
 ## 6. PUPPET FAQ
+
+## RESOURCES
+
+### Frida
+
+Frida is a framework which allows us to inject JavaScript into running applications.
+
+* [Prototyping And Reverse Engineering With Frida by Jay Harris](https://www.youtube.com/watch?v=cLUl_jK59EM)
+* [FSCONS 2017 - Karl Trygve Kalleberg - Taking back control of the software running on your hardware](https://www.youtube.com/watch?v=xBzLOLlQMLo)
