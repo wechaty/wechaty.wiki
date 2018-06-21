@@ -177,7 +177,7 @@ $ npm publish
 
 ### Frida
 
-Frida is a framework which allows us to inject JavaScript into running applications.
+Frida is a framework which allows us to inject JavaScript into native running applications for Android/iOS/Win32/Linux.
 
 * [Prototyping And Reverse Engineering With Frida by Jay Harris](https://www.youtube.com/watch?v=cLUl_jK59EM)
 * [FSCONS 2017 - Karl Trygve Kalleberg - Taking back control of the software running on your hardware](https://www.youtube.com/watch?v=xBzLOLlQMLo)
