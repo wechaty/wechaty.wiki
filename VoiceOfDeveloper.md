@@ -32,3 +32,5 @@
 > "Thanks for great SDK" [link](https://github.com/chatie/wechaty/issues/57) - @naishstar
 
 > "Your docker solution is awesome!" [link](https://github.com/chatie/wechaty/issues/164#issuecomment-278633203) - @ax4 
+
+> "you're using ALL the tools available for CI/CD and all best practice." [link](https://github.com/Chatie/wechaty/issues/1427#issuecomment-401603142) - @realtebo, Italian
