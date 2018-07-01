@@ -154,13 +154,12 @@ npm install wechaty@next
 
 #### 2. Run
 
-- Get `WECHATY_PUPPET_PADCHAT_TOKEN` from #1296 
-
+- Get `WECHATY_PUPPET_PADCHAT_TOKEN` from [#1296](https://github.com/Chatie/wechaty/issues/1296)
 - Set `WECHATY_PUPPET_PADCHAT_TOKEN` and Set `WECHATY_PUPPET=padchat`
 
 #### 3. Start Command
 ```shell
-WECHATY_PUPPET_PADCHAT_TOKEN=your padchat token WECHATY_PUPPET=padchat   node examples/ding-dong-bot.js
+WECHATY_PUPPET_PADCHAT_TOKEN=your_padchat_token WECHATY_PUPPET=padchat node examples/ding-dong-bot.js
 
 ```
 
