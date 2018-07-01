@@ -10,5 +10,5 @@ The above 10 mins video tutorial was presented by [@lijiarui](github.com/lijiaru
 ### Related Wiki Pages
 
 * [[Docker|Docker]]
-* [[Example|Example]]
+* [[Examples|Examples]]
 * [[API|API]]
