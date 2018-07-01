@@ -3,4 +3,6 @@
 
 Please go to read Wechaty document from the JSDoc generated MarkDown version at <https://chatie.io/wechaty>
 
-~~THIS WIKI PAGE ARE DEPRECATED~~
+## TODO
+
+THIS WIKI PAGE SHOULD NOT DEPRECATED, SHOULD BE A LIST OF ALL VALID APIS
