@@ -4,9 +4,9 @@
 
 [![Known Vulnerabilities](https://snyk.io/test/github/Chatie/wechaty/badge.svg)](https://snyk.io/test/github/Chatie/wechaty) [![Coverage Status](https://coveralls.io/repos/github/Chatie/wechaty/badge.svg?branch=master)](https://coveralls.io/github/Chatie/wechaty?branch=master) [![Code Climate](https://codeclimate.com/github/Chatie/wechaty/badges/gpa.svg)](https://codeclimate.com/github/Chatie/wechaty) [![Issue Count](https://codeclimate.com/github/Chatie/wechaty/badges/issue_count.svg)](https://codeclimate.com/github/Chatie/wechaty) [![Test Coverage](https://codeclimate.com/github/Chatie/wechaty/badges/coverage.svg)](https://codeclimate.com/github/Chatie/wechaty/coverage)
 
-Wechaty use ~~[TAP protocol](http://testanything.org/)~~ [AVA](https://github.com/avajs/ava) to test itself ~~by [tap](http://www.node-tap.org/)~~.
+Wechaty use ~~[TAP protocol](http://testanything.org/)~~ ~~[AVA](https://github.com/avajs/ava)~~ [BlueTape](https://www.npmjs.com/package/blue-tape) to test itself ~~by [tap](http://www.node-tap.org/)~~.
 
-If you want to run `npm test` on a Linux server, you will have to set up a Xvfb to run Chrome as headless. How to setup Xvfb will not be covered here because it's complicated. Using [[Docker|Docker]] will be recommended.
+If you want to run `npm test` on a Linux server, you will have to set up an Xvfb to run Chrome as headless. How to setup Xvfb will not be covered here because it's complicated. Using [[Docker|Docker]] will be recommended.
 
 ## Mac
 ### Install
