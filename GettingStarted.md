@@ -1,5 +1,5 @@
-We have a wechaty starter project at <https://github.com/lijiarui/wechaty-getting-started>
+We have a wechaty starter project at <https://github.com/lijiarui/wechaty-getting-started>, and it should work out-of-the-box.
 
 Please clone that repo, follows the README, then you can set your bot up very easy and quick in minutes.
 
-> Before start, please make sure your internet connection is not blocked if you are in China.
+> Before starting, please make sure your internet connection is not blocked if you are in China.
