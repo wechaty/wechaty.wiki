@@ -46,7 +46,7 @@ Related issues:
 
 ## 4. Get ERROR: can not found bot file: xxx.js when using docker to start wechaty.
 
-First, please make sure you have the file `mybog.js`, if you get an error again, maybe is the following reason:
+First, please make sure you have the file `xxx.js`, if you get an error again, please check `SELinux` settings for your linux:
 
 **SELinux** is enabled by default with `CentOS` installation. (`Ubuntu` default installation had never seen this.)
 
