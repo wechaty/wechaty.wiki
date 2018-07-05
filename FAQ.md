@@ -1,11 +1,11 @@
-## 1. Why are the entire project writing in English?
+## Why are the entire project writing in English?
 
 First, it's the author's choice: he wants to practice English by writing more.
 
 Second, according to [PEP8 from Python](https://www.python.org/dev/peps/pep-0008/#comments):
 > ... coders from non-English speaking countries: please write ... in English, unless you are 120% sure that the code will never be read by people who don't speak your language.
 
-## 2. Why doesn't the entire project use the semicolon?
+## Why doesn't the entire project use the semicolon?
 
 It's just author's favorite.
 
@@ -23,7 +23,19 @@ So I would like to suggest all my friends not to use the semicolon, which is a _
 Related PR:
 * [#362](https://github.com/Chatie/wechaty/pull/362/files/3c3c9ef92b05149ab5813248d454943102ccdcd3..fe29a6c154bc64a603d934c7954c538c38e2ea60#r111056262)
 
-## 3. How to send the message without onMessage?
+## Why login via scanning the QRcode instead of just username and password?
+
+> I see in the code the ability to log in via username and password, so probably I can create an account from scratch and do not need to scan the qr .... but why not? 
+
+Yes, you are right.
+
+Some of the puppet(Wechaty Puppet, specifically) has the ability to login via username and password, as you see in the code. However, I have no plan to add an API to enable login via username and password yet, because of the following three reasons:
+
+1. some of the puppets do not have the ability to do that, for example, PuppetWechat4u, which is using the Web API;
+1. when you log in by scan QR Code, you can keep your session on your phone, which means you can use WeChat at the same time when your Bot is online; If you login in by username/password, then all other login sessions will be terminated, only your Bot can use WeChat.
+1. as you have already seen, we are using a Protocol Server to control the iPad WeChat. If you want to use username/password to log in, then you will have to send that sensitive information to a 3rd party server, which will not be comfortable for most people.
+
+## How to send the message without onMessage?
 
 Send message to one room
 ```ts
@@ -44,7 +56,7 @@ Related issues:
 * [#89](https://github.com/Chatie/wechaty/issues/89) Wechaty.send() error when send message to the room
 * [#41](https://github.com/Chatie/wechaty/issues/41) [New Feature] send message by branding new method: say() 
 
-## 4. Get ERROR: can not found bot file: xxx.js when using docker to start wechaty.
+## Get ERROR: can not found bot file: xxx.js when using docker to start wechaty.
 
 First, please make sure you have the file `xxx.js`, if you get an error again, please check `SELinux` settings for your linux:
 
