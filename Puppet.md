@@ -1,4 +1,9 @@
-## 1. CONSTRUCTOR
+## WHAT IS WECHATY PUPPET
+
+1. "puppet system is related to wechat?" NO. Puppet system is neither related to wechat nor associated with Wechaty. In wechaty, the Puppet we talk about is different to the puppet that you used before.
+1. the term `Puppet` in Wechaty is a name that we had picked up to describe part of our system: Puppet is an Abstract Class for implementing plugins, the plugins are the component that helps Wechaty to control the Wechat, that's the reason we call it `puppet`.
+1. the plugins are named XXXPuppet, like PuppetPuppeteer is using the chrome puppeteer to control the WeChat Web API via a chrome browser, PuppetPadchat is using the WebSocket protocol to connect with a Protocol Server for controlling an iPad program.
+1. For a deeper understanding of the Puppet in Wechaty, you can read its source code if you like at <https://github.com/Chatie/wechaty-puppet/blob/master/src/puppet.ts>
 
 ![abstract puppet](image/abstract-info.png)
 
