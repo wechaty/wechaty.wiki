@@ -1,10 +1,11 @@
-| Stage   | Name      | Wechaty Puppet        | Version |
-| :---    | :---      | :---                  | :--- |
-| Release | mock      | [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock)        | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
-| Stable  | puppeteer | [PuppetPuppeteer](https://github.com/Chatie/wechaty-puppet-puppeteer) | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) |
-| Beta    | padchat   | [PuppetPadchat](https://github.com/lijiarui/wechaty-puppet-padchat) | ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg) |
-| Alpha   | wechat4u  | [PuppetWechat4u](https://github.com/Chatie/wechaty-puppet-wechat4u) | ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg) |
-| Alpha   | ioscat    | [PuppetIoscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat) (WIP)      | ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg) |
+| Stage   | Name      | Wechaty Puppet | Backend | Version |
+| :---    | :---      | :---           | :---    | :---    |
+| Release | N/A       | [Puppet](https://github.com/Chatie/wechaty-puppet) | Abstract Base Class | ![Puppet](https://badge.fury.io/js/wechaty-puppet.svg) |
+| Release | mock      | [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock) | Mocking | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
+| Stable  | puppeteer | [PuppetPuppeteer](https://github.com/Chatie/wechaty-puppet-puppeteer) | Web API via Browser Hooking | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) |
+| Beta    | padchat   | [PuppetPadchat](https://github.com/lijiarui/wechaty-puppet-padchat) | iPad Protocol | ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg) |
+| Alpha   | wechat4u  | [PuppetWechat4u](https://github.com/Chatie/wechaty-puppet-wechat4u) | Web API via HTTP | ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg) |
+| Alpha   | ioscat    | [PuppetIoscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat) (WIP) | iPhone App Hooking | ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg) |
 
 ## WHAT IS WECHATY PUPPET
 
@@ -16,91 +17,39 @@ For a deeper understanding of the Puppet in Wechaty, you can read its source cod
 
 ![abstract puppet](image/abstract-info.png)
 
-### 1.1 Core directory
-under src folder:
+### Puppet
 
-* [src/puppet](https://github.com/Chatie/wechaty/tree/master/src/puppet) All core puppet abstract class
-* [src/puppet-puppeteer](https://github.com/Chatie/wechaty/tree/master/src/puppet-puppeteer) A web solution to connect weChat, Wechaty init implement is by web weChat, which inject js code into chrome.
-* [src/puppet-mock](https://github.com/Chatie/wechaty/tree/master/src/puppet-mock) A mock function to connect weChat, not a real implement, for testing other connectors to connect with Wechaty, in other words: a mock solution to implement puppet. This is used for further to connect other solutions, such as iPad, xPosed, iOs, windows client... see more in [README](https://github.com/Chatie/wechaty/tree/master/src/puppet-mock)
-* [src/puppet-padchat] A iPad solution to connect weChat is on the way, see [padchat-sdk](https://github.com/binsee/padchat-sdk)
-* [src/puppet-ioscat] A iOs solution to connect weChat is on the way.
+All core puppet abstract class
 
-### 1.2 Other directory
+### PuppetPuppeteer
 
-* [src/puppet-config.ts](https://github.com/Chatie/wechaty/blob/master/src/puppet-config.ts) config all puppet name here and set for env. Example as follows:
-```ts
-/**
- * Wechaty Official Puppet Plugins List
- */
-export const PUPPET_DICT = {
-  mock:       PuppetMock,
-  puppeteer:  PuppetPuppeteer,
-  padchat:    PuppetPadChat,
-}
+A web solution to connect weChat, Wechaty init implement is by web weChat, which inject js code into chrome.
+
+### PuppetMock
+
+A mock function to connect weChat, not a real implement, for testing other connectors to connect with Wechaty, in other words: a mock solution to implement puppet. This is used for further to connect other solutions, such as iPad, xPosed, iOs, windows client... 
+
+### PuppetPadchat
+
+A iPad solution to connect weChat
+
+### PuppetIos
+
+A iOs solution to connect weChat is on the way.
+
+## RUN
+
+1. Using puppet-mock to run [ding-dong-bot](https://github.com/Chatie/wechaty/blob/master/examples/ding-dong-bot.ts)
 ```
-
-## 2. RUN
-
-1. Using puppeteer(default) to run [ding-dong-bot](https://github.com/Chatie/wechaty/blob/master/examples/ding-dong-bot.ts)
-```
-npm run demo
-```
-2. Using puppet-mock to run [ding-dong-bot](https://github.com/Chatie/wechaty/blob/master/examples/ding-dong-bot.ts)
-```
-WECHATY_PUPPET=mock npm run demo
+WECHATY_PUPPET=mock npm start
 ```
 3.  Using puppet-padchat to run [ding-dong-bot](https://github.com/Chatie/wechaty/blob/master/examples/ding-dong-bot.ts)
 
 ```
-WECHATY_PUPPET=padchat npm run demo
-```
-### 2.1 How to run a new wecahty-puppet-padchat
-
-#### NPM
-
-##### 1. Install
-```shell
-npm install wechaty@next
+WECHATY_PUPPET=padchat npm start
 ```
 
-##### 2. Run
-
-- Get `WECHATY_PUPPET_PADCHAT_TOKEN` from #1296 
-
-- Set `WECHATY_PUPPET_PADCHAT_TOKEN` and Set `WECHATY_PUPPET=padchat`
-
-##### 3. Start Command
-```shell
-WECHATY_PUPPET_PADCHAT_TOKEN=your padchat token WECHATY_PUPPET=padchat   node examples/ding-dong-bot.js
-
-```
-
-#### Docker
-
-##### 1. Install
-```shell
-docker pull zixia/wechaty:latest
-```
-
-##### 2. Run
-
-- Get `WECHATY_PUPPET_PADCHAT_TOKEN` from #1296 
-
-- Set `WECHATY_PUPPET_PADCHAT_TOKEN` and Set `WECHATY_PUPPET=padchat`
-
-##### 3. Start Command
-
-```shell
-docker run -t -i  -e WECHATY_PUPPET="padchat" -e WECHATY_PUPPET_PADCHAT_TOKEN="your token"  --volume="$(pwd)":/bot --name=wechaty zixia/wechaty:latest examples/ding-dong-bot.ts
-```
-
-
-## 3. RULES
-
-1. Strong Typing with Typescript
-2. `--strict` tsc options. (or set `strict: true` in tsconfig.json)
-
-## 4. PUBLISH
+## PUBLISH
 
 A Wechaty Puppet is a node package published on NPM that follow a defined convention.
 
