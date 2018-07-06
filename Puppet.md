@@ -1,3 +1,9 @@
+[![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg)](https://badge.fury.io/js/wechaty-puppet-padchat)
+[![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg)](https://badge.fury.io/js/wechaty-puppet-mock)
+[![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg)](https://badge.fury.io/js/wechaty-puppet-puppeteer)
+[![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg)](https://badge.fury.io/js/wechaty-puppet-wechat4u)
+[![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg)](https://badge.fury.io/js/wechaty-puppet-ioscat)
+
 ## WHAT IS WECHATY PUPPET
 
 1. "puppet system is related to wechat?" NO. Puppet system is neither related to wechat nor associated with Wechaty. In wechaty, the Puppet we talk about is different to the puppet that you used before.
