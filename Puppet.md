@@ -8,6 +8,8 @@
 | Beta    | padchat   | [PuppetPadchat](https://github.com/lijiarui/wechaty-puppet-padchat) | iPad Protocol | ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg) |
 | Alpha   | wechat4u  | [PuppetWechat4u](https://github.com/Chatie/wechaty-puppet-wechat4u) | Web API via HTTP | ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg) |
 | Alpha   | ioscat    | [PuppetIoscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat) (WIP) | iPhone App Hooking | ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg) |
+| TBW | Android | | Android Hook | 0.0.0 |
+| TBW | Win32   | | Win32 Hook   | 0.0.0 |
 
 ### 2. For Puppet Builder
 
