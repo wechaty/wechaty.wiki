@@ -1,12 +1,12 @@
-[![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg)](https://badge.fury.io/js/wechaty-puppet-padchat)
-[![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg)](https://badge.fury.io/js/wechaty-puppet-mock)
-[![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg)](https://badge.fury.io/js/wechaty-puppet-puppeteer)
-[![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg)](https://badge.fury.io/js/wechaty-puppet-wechat4u)
-[![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg)](https://badge.fury.io/js/wechaty-puppet-ioscat)
+1. [PuppetPadchat]() ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg)
+1. [PuppetMock]() ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg)
+1. [PuppetPuppeteer]() ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg)
+1. [PuppetWechat4u]() ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg)
+1. [PuppetIoscat]() ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg)
 
 ## WHAT IS WECHATY PUPPET
 
-1. "puppet system is related to wechat?" NO. Puppet system is neither related to wechat nor associated with Wechaty. In wechaty, the Puppet we talk about is different to the puppet that you used before.
+1. "is the puppet system related to wechat?" NO. Puppet system is neither related to wechat nor associated with Wechaty. In wechaty, the Puppet we talk about is different to the puppet that you used before.
 1. the term `Puppet` in Wechaty is a name that we had picked up to describe part of our system: Puppet is an Abstract Class for implementing plugins, the plugins are the component that helps Wechaty to control the Wechat, that's the reason we call it `puppet`.
 1. the plugins are named XXXPuppet, like PuppetPuppeteer is using the chrome puppeteer to control the WeChat Web API via a chrome browser, PuppetPadchat is using the WebSocket protocol to connect with a Protocol Server for controlling an iPad program.
 1. For a deeper understanding of the Puppet in Wechaty, you can read its source code if you like at <https://github.com/Chatie/wechaty-puppet/blob/master/src/puppet.ts>
