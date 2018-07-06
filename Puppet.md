@@ -1,6 +1,6 @@
 | Wechaty Puppet        | NPM Version |
 | :---                  | :--- |
-| [PuppetPuppeteer(STABLE)](https://github.com/Chatie/wechaty-puppet-puppeteer) | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) |
+| [PuppetPuppeteer(Stable)](https://github.com/Chatie/wechaty-puppet-puppeteer) | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) |
 | [PuppetPadchat(Beta)](https://github.com/lijiarui/wechaty-puppet-padchat) | ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg) |
 | [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock)        | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
 | [PuppetWechat4u(Alpha)](https://github.com/Chatie/wechaty-puppet-wechat4u) | ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg) |
