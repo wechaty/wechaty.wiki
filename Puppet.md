@@ -4,7 +4,7 @@
 | [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock)        | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
 | [PuppetPuppeteer](https://github.com/Chatie/wechaty-puppet-puppeteer) | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) |
 | [PuppetWechat4u](https://github.com/Chatie/wechaty-puppet-wechat4u) | ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg) |
-| [PuppetIoscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat) (In Developing)      | ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg) |
+| [PuppetIoscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat) (WIP)      | ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg) |
 
 ## WHAT IS WECHATY PUPPET
 
