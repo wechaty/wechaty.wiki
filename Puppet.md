@@ -1,8 +1,8 @@
 | Stage   | Wechaty Puppet        | NPM Version |
 | :---    | :---                  | :--- |
+| Release | [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock)        | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
 | Stable  | [PuppetPuppeteer](https://github.com/Chatie/wechaty-puppet-puppeteer) | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) |
 | Beta    | [PuppetPadchat](https://github.com/lijiarui/wechaty-puppet-padchat) | ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg) |
-| Release | [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock)        | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
 | Alpha   | [PuppetWechat4u](https://github.com/Chatie/wechaty-puppet-wechat4u) | ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg) |
 | Alpha   | [PuppetIoscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat) (WIP)      | ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg) |
 
