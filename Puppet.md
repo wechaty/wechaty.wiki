@@ -1,4 +1,4 @@
-| Stage   | Wechaty Puppet        | NPM Version |
+| Stage   | Wechaty Puppet        | Version |
 | :---    | :---                  | :--- |
 | Release | [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock)        | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
 | Stable  | [PuppetPuppeteer](https://github.com/Chatie/wechaty-puppet-puppeteer) | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) |
