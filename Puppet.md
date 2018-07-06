@@ -1,8 +1,10 @@
-1. [PuppetPadchat]() ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg)
-1. [PuppetMock]() ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg)
-1. [PuppetPuppeteer]() ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg)
-1. [PuppetWechat4u]() ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg)
-1. [PuppetIoscat]() ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg)
+| Wechaty Puppet        | NPM Version |
+| :---                  | :--- |
+| [PuppetPadchat]()     | ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg) |
+| [PuppetMock]()        | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
+| [PuppetPuppeteer]()   | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) |
+| [PuppetWechat4u]()    | ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg) |
+| [PuppetIoscat]()      | ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg) |
 
 ## WHAT IS WECHATY PUPPET
 
