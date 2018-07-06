@@ -2,7 +2,7 @@
 | :---    | :---      | :---           | :---    | :---    |
 | Release | N/A       | [Puppet](https://github.com/Chatie/wechaty-puppet) | Abstract Base Class | ![Puppet](https://badge.fury.io/js/wechaty-puppet.svg) |
 | Release | mock      | [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock) | Mocking | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
-| Stable  | puppeteer | [PuppetPuppeteer](https://github.com/Chatie/wechaty-puppet-puppeteer) | Web API via Browser Hooking | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) |
+| Release  | puppeteer | [PuppetPuppeteer](https://github.com/Chatie/wechaty-puppet-puppeteer) | Web API via Browser Hooking | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) |
 | Beta    | padchat   | [PuppetPadchat](https://github.com/lijiarui/wechaty-puppet-padchat) | iPad Protocol | ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg) |
 | Alpha   | wechat4u  | [PuppetWechat4u](https://github.com/Chatie/wechaty-puppet-wechat4u) | Web API via HTTP | ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg) |
 | Alpha   | ioscat    | [PuppetIoscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat) (WIP) | iPhone App Hooking | ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg) |
