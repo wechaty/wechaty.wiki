@@ -76,3 +76,22 @@ Related blog:
 
 Related issues:
 * [#66](https://github.com/Chatie/wechaty/issues/66#issuecomment-374086724) Dockerize Wechaty for easy start
+
+## I found there is a `default.memory-card.json` in the root directory, what does this do?
+
+The `default.memory-card.json` stores the bot's login information, which can be used to save bot's personal information, so the bot can auto login to Wechat after the first time. 
+
+## If the `default.memory-card.json` stores my bot's personal information, what if I want to start multiple bots? Are they gonna share the same file?
+
+If you want to fire up multiple bots on one machine, you can setup the name for the memory-card, so you will have multiple `memory-card.json` files, To setup the name, you need to setup the `profile` for your bot, you have two options to do this:
+
+##### 1. Set the profile with option of the constructor, like this
+```typescript
+const bot = Wechaty.instance({ profile: 'your-cute-bot-name' })
+```
+##### 2. Set the environment variable for `WECHATY_PROFILE` during the start
+```shell
+WECHATY_PROFILE="your-cute-bot-name" ts-node bot.ts
+```
+
+Then you will see a file called `your-cute-bot-name.memory-card.json` file in the root folder.
