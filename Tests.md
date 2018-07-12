@@ -6,18 +6,15 @@
 
 Wechaty use ~~[TAP protocol](http://testanything.org/)~~ ~~[AVA](https://github.com/avajs/ava)~~ [BlueTape](https://www.npmjs.com/package/blue-tape) to test itself ~~by [tap](http://www.node-tap.org/)~~.
 
-If you want to run `npm test` on a Linux server, you will have to set up an Xvfb to run Chrome as headless. How to setup Xvfb will not be covered here because it's complicated. Using [[Docker|Docker]] will be recommended.
-
 ## Mac
 ### Install
 ``` shell
-npm config set progress=false
 brew update
 brew cleanup
 brew cask cleanup
 brew uninstall --force brew-cask; brew update
 brew install shellcheck
-npm --progress false --loglevel warn install
+npm install
 ```
 
 ### Run
@@ -51,7 +48,3 @@ WECHATY_LOG="$WECHATY_LOG" npm test
 * Know more about TAP: [Why I use Tape Instead of Mocha & So Should You](https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4)
 * [Log](https://github.com/wechaty/wechaty/wiki/Log)
 * [Debug](https://github.com/wechaty/wechaty/wiki/Debug)
-
-## Links
-
-1. [Using proxyquire to mock dependencies for unit tests with ES6 Modules](http://stackoverflow.com/a/39258017/1123955)
