@@ -31,9 +31,9 @@ $ cat > mybot.js <<'EOF'
 const { Wechaty } = require('wechaty')
 
 Wechaty.instance() // Singleton
-.on('scan', (url, code) => console.log(`Scan QrCode to login: ${code}\n${url}`))
-.on('login',       user => console.log(`User ${user} logined`))
-.on('message',  message => console.log(`Message: ${message}`))
+.on('scan', (qrcode, status) => console.log(`Scan QrCode to login: ${status}\n${qrcode}`))
+.on('login',       user      => console.log(`User ${user} logined`))
+.on('message',  message      => console.log(`Message: ${message}`))
 .start()
 EOF
 
@@ -41,6 +41,8 @@ $ function wechaty() {
   sudo docker run \
     -t -i --rm \
     -e WECHATY_LOG="$WECHATY_LOG" \
+    -e WECHATY_PUPPET="$WECHATY_PUPPET" \
+    -e WECHATY_TOKEN="$WECHATY_TOKEN" \
     --mount type=bind,source="$(pwd)",target=/bot \
     zixia/wechaty:latest \
     "$@"
