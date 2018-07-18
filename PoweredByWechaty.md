@@ -33,5 +33,6 @@ The following projects are using Wechaty to send/receive messages in Wechat.
 1. [A microservice implementation of WeChaty](https://github.com/imWildCat/wechaty-slave)
 1. [Wechaty Telegram Bot Adaptor](https://github.com/hczhcz/wechaty-telegram) Run your Telegram bot on WeChat
 1. [Bot Builder Wechaty Connector](https://github.com/zixia/botbuilder-wechaty-connector) Connector for UniversalBot from Bot Builder
+1. [命令行版的微信](https://github.com/Lupino/purescript-wechaty-bot)
 
 _Please feel free to add yours to the above list._
