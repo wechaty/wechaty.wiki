@@ -24,6 +24,7 @@
 | Permanent Contact.id  | No | Yes | Yes |
 | Permanent Room.id | No | Yes | Yes |
 | Wechaty.say(Contact) | No | Yes | Yes |
+| Contact.friend() | No | Yes | Yes |
 | Contact.say(Contact) | No | Yes | Yes |
 | Room.qrcode() | No | Yes | Yes |
 | Room.say(Contact) | No | Yes | Yes |
