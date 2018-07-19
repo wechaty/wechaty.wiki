@@ -19,24 +19,24 @@
 | Release | mock      | [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock) | Mocking | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
 
 ### 3. Puppet Compatible Table
-| API Support | wechat4u &<br />puppeteer | padchat | ioscat |
-| --- | :---: | :---: | :---: |
-| Permanent Contact.id  | No | Yes | Yes |
-| Permanent Room.id | No | Yes | Yes |
-| Wechaty.say(Contact) | No | Yes | Yes |
-| Contact.friend() | No | Yes | Yes |
-| Contact.say(Contact) | No | Yes | Yes |
-| Room.qrcode() | No | Yes | Yes |
-| Room.say(Contact) | No | Yes | Yes |
-| Room.add(Contact) | No | Yes | Yes |
-| Room.del(Contact) | No | Yes | Yes |
-| Room.quit() | No | Yes | Yes |
-| Room.announce([text]) | No | Yes | Yes |
-| Room.qrcode() | No | Yes | Yes |
-| Room.owner() | No | Yes | Yes |
-| Message.say(Contact) | No | Yes | Yes |
-| Message.toFileBox() | Yes | Yes for Image/Audio/Video<br />No for other Attachments | ??? |
-| Message.toContact() | Yes | Yes for Image/Audio/Video<br />No for other Attachments | ??? |
+| API Support | wechat4u &<br />puppeteer | padchat |
+| --- | :---: | :---: |
+| Permanent Contact.id  | No | Yes |
+| Permanent Room.id | No | Yes | 
+| Wechaty.say(Contact) | No | Yes |
+| Contact.friend() | No | Yes |
+| Contact.say(Contact) | No | Yes |
+| Room.qrcode() | No | Yes |
+| Room.say(Contact) | No | Yes | 
+| Room.add(Contact) | No | Yes |
+| Room.del(Contact) | No | Yes | 
+| Room.quit() | No | Yes | 
+| Room.announce([text]) | No | Yes | 
+| Room.qrcode() | No | Yes |
+| Room.owner() | No | Yes | 
+| Message.say(Contact) | No | Yes | 
+| Message.toFileBox() | Yes | Yes for Image/Audio/Video<br />No for other Attachments |
+| Message.toContact() | Yes | Yes for Image/Audio/Video<br />No for other Attachments | 
 
 ## WHAT IS WECHATY PUPPET
 
