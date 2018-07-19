@@ -20,7 +20,7 @@
 
 ### 3. Puppet Compatible Table
 | API Support | wechat4u &<br />puppeteer | padchat | ioscat |
-| --- | --- | --- | --- |
+| --- | :---: | :---: | :---: |
 | Permanent Contact.id  | No | Yes | Yes |
 | Permanent Room.id | No | Yes | Yes |
 | Wechaty.say(Contact) | No | Yes | Yes |
@@ -35,7 +35,7 @@
 | Room.owner() | No | Yes | Yes |
 | Message.say(Contact) | No | Yes | Yes |
 | Message.toFileBox() | Yes | Yes for Image/Audio/Video<br />No for other Attachments | ??? |
-| Message.toFileBox() | Yes | Yes for Image/Audio/Video<br />No for other Attachments | ??? |
+| Message.toContact() | Yes | Yes for Image/Audio/Video<br />No for other Attachments | ??? |
 
 ## WHAT IS WECHATY PUPPET
 
