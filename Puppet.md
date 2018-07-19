@@ -18,6 +18,25 @@
 | Release | N/A       | [Puppet](https://github.com/Chatie/wechaty-puppet) | Abstract Base Class | ![Puppet](https://badge.fury.io/js/wechaty-puppet.svg) |
 | Release | mock      | [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock) | Mocking | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
 
+### 3. Puppet Compatible Table
+| API Support | wechat4u &<br />puppeteer | padchat | ioscat |
+| --- | --- | --- | --- |
+| Permanent Contact.id  | No | Yes | Yes |
+| Permanent Room.id | No | Yes | Yes |
+| Wechaty.say(Contact) | No | Yes | Yes |
+| Contact.say(Contact) | No | Yes | Yes |
+| Room.qrcode() | No | Yes | Yes |
+| Room.say(Contact) | No | Yes | Yes |
+| Room.add(Contact) | No | Yes | Yes |
+| Room.del(Contact) | No | Yes | Yes |
+| Room.quit() | No | Yes | Yes |
+| Room.announce([text]) | No | Yes | Yes |
+| Room.qrcode() | No | Yes | Yes |
+| Room.owner() | No | Yes | Yes |
+| Message.say(Contact) | No | Yes | Yes |
+| Message.toFileBox() | Yes | Yes for Image/Audio/Video<br />No for other Attachments | ??? |
+| Message.toFileBox() | Yes | Yes for Image/Audio/Video<br />No for other Attachments | ??? |
+
 ## WHAT IS WECHATY PUPPET
 
 The term `Puppet` in Wechaty is a name that we had picked up to describe part of our system: Puppet is an Abstract Class for implementing plugins, the plugins are the component that helps Wechaty to control the Wechat, that's the reason we call it `puppet`.
