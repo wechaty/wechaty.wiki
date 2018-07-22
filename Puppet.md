@@ -4,10 +4,10 @@
 
 | Stage   | Name      | Wechaty Puppet | Backend | Version |
 | :---    | :---      | :---           | :---    | :---    |
-| Release  | puppeteer | [PuppetPuppeteer](https://github.com/Chatie/wechaty-puppet-puppeteer) | Web API via Browser Hooking | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) |
-| Beta    | padchat   | [PuppetPadchat](https://github.com/lijiarui/wechaty-puppet-padchat) | iPad Protocol | ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg) |
-| Alpha   | wechat4u  | [PuppetWechat4u](https://github.com/Chatie/wechaty-puppet-wechat4u) | Web API via HTTP | ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg) |
-| Alpha   | ioscat    | [PuppetIoscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat) (WIP) | iPhone App Hooking | ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg) |
+| Release  | wechaty-puppet-puppeteer | [PuppetPuppeteer](https://github.com/Chatie/wechaty-puppet-puppeteer) | Web API via Browser Hooking | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) |
+| Beta    | wechaty-puppet-padchat   | [PuppetPadchat](https://github.com/lijiarui/wechaty-puppet-padchat) | iPad Protocol | ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg) |
+| Alpha   | wechaty-puppet-wechat4u  | [PuppetWechat4u](https://github.com/Chatie/wechaty-puppet-wechat4u) | Web API via HTTP | ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg) |
+| Alpha   | wechaty-puppet-ioscat    | [PuppetIoscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat) (WIP) | iPhone App Hooking | ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg) |
 | TBW | Android | | Android Hook | 0.0.0 |
 | TBW | Win32   | | Win32 Hook   | 0.0.0 |
 
@@ -16,7 +16,7 @@
 | Stage   | Name      | Wechaty Puppet | Backend | Version |
 | :---    | :---      | :---           | :---    | :---    |
 | Release | N/A       | [Puppet](https://github.com/Chatie/wechaty-puppet) | Abstract Base Class | ![Puppet](https://badge.fury.io/js/wechaty-puppet.svg) |
-| Release | mock      | [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock) | Mocking | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
+| Release | wechaty-puppet-mock      | [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock) | Mocking | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
 
 ### 3. Puppet Compatible Table
 | API Support | wechat4u &<br />puppeteer | padchat |
@@ -42,7 +42,7 @@
 
 The term `Puppet` in Wechaty is a name that we had picked up to describe part of our system: Puppet is an Abstract Class for implementing plugins, the plugins are the component that helps Wechaty to control the Wechat, that's the reason we call it `puppet`.
 
-Plugins are named XXXPuppet, like PuppetPuppeteer is using the chrome puppeteer to control the WeChat Web API via a chrome browser, PuppetPadchat is using the WebSocket protocol to connect with a Protocol Server for controlling an iPad program.
+Plugins are named PuppetXXX, like PuppetPuppeteer is using the chrome puppeteer to control the WeChat Web API via a chrome browser, PuppetPadchat is using the WebSocket protocol to connect with a Protocol Server for controlling an iPad program.
 
 For a deeper understanding of the Puppet in Wechaty, you can read its source code if you like at <https://github.com/Chatie/wechaty-puppet/blob/master/src/puppet.ts>
 
@@ -61,15 +61,15 @@ A web solution to connect weChat, Wechaty init implement is by web weChat, which
 
 ### PuppetMock
 
-A mock function to connect weChat, not a real implement, for testing other connectors to connect with Wechaty, in other words: a mock solution to implement puppet. This is used for further to connect other solutions, such as iPad, xPosed, iOs, windows client... 
+A mock function to connect weChat, not a real implement, for testing other connectors to connect with Wechaty, in other words: a mock solution to implement puppet. This is used for further to connect other solutions, such as iPad, Xposed, iOs, windows client... 
 
 ### PuppetPadchat
 
-A iPad solution to connect weChat
+An iPad solution to connect weChat
 
 ### PuppetIos
 
-A iOs solution to connect weChat is on the way.
+An iOs solution to connect weChat is on the way.
 
 ## RUN
 
