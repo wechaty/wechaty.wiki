@@ -53,7 +53,7 @@ For a deeper understanding of the Puppet in Wechaty, you can read its source cod
 All core puppet abstract class
 
 * Repository: <https://github.com/Chatie/wechaty-puppet>
-* Documentation: <http://wechaty-puppet.surge.sh/classes/puppet.html>
+* Documentation: <https://wechaty-puppet.surge.sh/classes/puppet.html>
 
 ### PuppetPuppeteer
 
