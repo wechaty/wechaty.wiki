@@ -27,6 +27,7 @@
 | Contact.friend() | No | Yes |
 | Contact.say(Contact) | No | Yes |
 | Room.qrcode() | No | Yes |
+| Room.create(contactList, [topic]) | No | Yes |
 | Room.say(Contact) | No | Yes | 
 | Room.add(Contact) | No | Yes |
 | Room.del(Contact) | No | Yes | 
