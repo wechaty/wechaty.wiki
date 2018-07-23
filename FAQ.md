@@ -1,11 +1,11 @@
-## Why are the entire project writing in English?
+## 1. Why are the entire project writing in English?
 
 First, it's the author's choice: he wants to practice English by writing more.
 
 Second, according to [PEP8 from Python](https://www.python.org/dev/peps/pep-0008/#comments):
 > ... coders from non-English speaking countries: please write ... in English, unless you are 120% sure that the code will never be read by people who don't speak your language.
 
-## Why doesn't the entire project use the semicolon?
+## 2. Why doesn't the entire project use the semicolon?
 
 It's just author's favorite.
 
@@ -23,7 +23,7 @@ So I would like to suggest all my friends not to use the semicolon, which is a _
 Related PR:
 * [#362](https://github.com/Chatie/wechaty/pull/362/files/3c3c9ef92b05149ab5813248d454943102ccdcd3..fe29a6c154bc64a603d934c7954c538c38e2ea60#r111056262)
 
-## How to Understand the Wechaty Semantic Versioning?
+## 3. How to Understand the Wechaty Semantic Versioning?
 
 ### Short answer: 
 
@@ -64,9 +64,9 @@ Copy from **Linux Kernel Version Numbering** - http://www.linfo.org/kernel_versi
 
 > The second number denotes the major revision of the kernel version. It was formerly the case that even numbers indicated a stable release, that is, one that was deemed fit for production use (i.e., use in a non-experimental environment), such as 1.2, 2.4 or 2.6. Likewise, odd numbers, such as 1.1 or 2.5, have historically represented development releases. They were for testing new features and device drivers until they became sufficiently stable to be included in a stable release. However, this has changed starting with the Linux 2.6.x series, and new feature development now takes place in the same revision number.
 
-## Why login via scanning the QRcode instead of just username and password?
+## 4. Why login via scanning the QRcode instead of just username and password?
 
-> I see in the code the ability to log in via username and password, so probably I can create an account from scratch and do not need to scan the qr .... but why not? 
+> I see in the code the ability to log in via username and password, so probably I can create an account from scratch and do not need to scan the QR .... but why not? 
 
 Yes, you are right.
 
@@ -99,7 +99,7 @@ Related issues:
 
 ## Get ERROR: can not found bot file: xxx.js when using docker to start wechaty.
 
-First, please make sure you have the file `xxx.js`, if you get an error again, please check `SELinux` settings for your linux:
+First, please make sure you have the file `xxx.js`, if you get an error again, please check `SELinux` settings for your Linux:
 
 **SELinux** is enabled by default with `CentOS` installation. (`Ubuntu` default installation had never seen this.)
 
@@ -124,9 +124,9 @@ The `default.memory-card.json` stores the bot's login information, which can be 
 
 ## If the `default.memory-card.json` stores my bot's personal information, what if I want to start multiple bots? Are they gonna share the same file?
 
-If you want to fire up multiple bots on one machine, you can setup the name for the memory-card, so you will have multiple `memory-card.json` files, To setup the name, you need to setup the `profile` for your bot, you have two options to do this:
+If you want to fire up multiple bots on one machine, you can set up the name for the memory-card, so you will have multiple `memory-card.json` files, To set up the name, you need to set up the `profile` for your bot, you have two options to do this:
 
-##### 1. Set the profile with option of the constructor, like this
+##### 1. Set the profile with an option of the constructor, like this
 ```typescript
 const bot = Wechaty.instance({ profile: 'your-cute-bot-name' })
 ```
