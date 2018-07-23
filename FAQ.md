@@ -23,39 +23,46 @@ So I would like to suggest all my friends not to use the semicolon, which is a _
 Related PR:
 * [#362](https://github.com/Chatie/wechaty/pull/362/files/3c3c9ef92b05149ab5813248d454943102ccdcd3..fe29a6c154bc64a603d934c7954c538c38e2ea60#r111056262)
 
-## Wechaty SemVer Numbering: Even Minor Number for Production
+## How to Understand the Wechaty Semantic Versioning?
 
-Copy from **Linux Kernel Version Numbering** - http://www.linfo.org/kernel_version_numbering.html :
+### Short answer: 
 
-> The second number denotes the major revision of the kernel version. It was formerly the case that even numbers indicated a stable release, that is, one that was deemed fit for production use (i.e., use in a non-experimental environment), such as 1.2, 2.4 or 2.6. Likewise, odd numbers, such as 1.1 or 2.5, have historically represented development releases. They were for testing new features and device drivers until they became sufficiently stable to be included in a stable release. However, this has changed starting with the Linux 2.6.x series, and new feature development now takes place in the same revision number.
+Even Minor Number is for Production.
 
-Wechaty is following the Semantic Versioning 2.0 <http://semver.org/>, and will use the MINOR version to indicated the release is STABLE or NOT.
+### Long Answer:
+
+Wechaty is following the Semantic Versioning 2.0 <http://semver.org/> and will use the MINOR version to indicated the release is for **Production** or NOT.
 
 Numbering rule:
 1. even numbers, such as 0.8, 0.12 indicated a stable release, which is fit for production use.
 1. odd numbers, such as 0.11 or 0.13, represented as development releases.
 
-According to #905 #1158, when the **minor version number** in semvar is odd, it means it comes from a developing branch, and it's very like UNSTABLE.
+According to [#905](https://github.com/Chatie/wechaty/issues/905) [#1158](https://github.com/Chatie/wechaty/issues/1158), when the **minor version number** in SemVer is odd, it means it comes from a developing branch, and it will not be ready for Production.
 
-**odd** Examples: (UNSTABLE, in developing)
-* 0.**15**.1
-* 0.**15**.2
-* 1.**1**.1
-* 1.**1**.2
-
-**even** Examples: (STABLE, production)
+**even** Examples: (for Production)
 * 0.**16**.1
 * 0.**16**.2
 * 1.**0**.1
 * 1.**0**.2
 
+**odd** Examples: (for Development)
+* 0.**15**.1
+* 0.**15**.2
+* 1.**1**.1
+* 1.**1**.2
+
 At the same time, we publish all the version to NPM when the code base passed the Automatic Testing by Travis CI.
 
-We should only publish to NPM via CI/CD for the STABLE/PROD version for master branch, which means we should limit it to the version number is even.
+We should only publish to NPM via CI/CD for the STABLE/PROD version for the master branch, which means we should limit it to the version number is even.
 
 ### See Also
+
 * https://stackoverflow.com/q/43210945/1123955
 * https://docs.npmjs.com/misc/config#environment-variables
+
+Copy from **Linux Kernel Version Numbering** - http://www.linfo.org/kernel_version_numbering.html :
+
+> The second number denotes the major revision of the kernel version. It was formerly the case that even numbers indicated a stable release, that is, one that was deemed fit for production use (i.e., use in a non-experimental environment), such as 1.2, 2.4 or 2.6. Likewise, odd numbers, such as 1.1 or 2.5, have historically represented development releases. They were for testing new features and device drivers until they became sufficiently stable to be included in a stable release. However, this has changed starting with the Linux 2.6.x series, and new feature development now takes place in the same revision number.
 
 ## Why login via scanning the QRcode instead of just username and password?
 
