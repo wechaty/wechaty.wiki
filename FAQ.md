@@ -34,8 +34,8 @@ Even Minor Number is for Production.
 Wechaty is following the Semantic Versioning 2.0 <http://semver.org/> and will use the MINOR version to indicated the release is for **Production** or NOT.
 
 Numbering rule:
-1. even numbers, such as 0.8, 0.12 indicated a stable release, which is fit for production use.
-1. odd numbers, such as 0.11 or 0.13, represented as development releases.
+1. even numbers, such as 0.8, 0.12, is for production use.
+1. odd numbers, such as 0.11 or 0.13, is development releases.
 
 According to [#905](https://github.com/Chatie/wechaty/issues/905) [#1158](https://github.com/Chatie/wechaty/issues/1158), when the **minor version number** in SemVer is odd, it means it comes from a developing branch, and it will not be ready for Production.
 
