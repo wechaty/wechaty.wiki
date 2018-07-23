@@ -35,7 +35,7 @@ Numbering rule:
 1. even numbers, such as 0.8, 0.12 indicated a stable release, which is fit for production use.
 1. odd numbers, such as 0.11 or 0.13, represented as development releases.
 
-According to #905, when the **minor version number** in semvar is odd, it means it comes from a developing branch, and it's very like UNSTABLE.
+According to #905 #1158, when the **minor version number** in semvar is odd, it means it comes from a developing branch, and it's very like UNSTABLE.
 
 **odd** Examples: (UNSTABLE, in developing)
 * 0.**15**.1
