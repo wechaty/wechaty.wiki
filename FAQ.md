@@ -1,3 +1,11 @@
+## 0. What's the easiest way to start using Wechaty?
+
+1. Clone our Starter Project at <https://github.com/Chatie/wechaty-getting-started>
+1. Run `npm install`
+1. Run `npm start`
+1. Our demo example will be runned out-of-the-box
+1. Modify our demo example to implement your own bot logic
+
 ## 1. Why are the entire project writing in English?
 
 First, it's the author's choice: he wants to practice English by writing more.
