@@ -40,3 +40,10 @@ do `docker login`
 21:19:23 ERR PuppetWeb init() exception: AssertionError: Chromium revision is not downloaded. Run "npm install"
 21:19:23 INFO Bot error: AssertionError: Chromium revision is not downloaded. Run "npm install"
 ```
+
+## Problem: QR Code is looks awful, I can't scan it
+
+1. If you use the 'qrcode-terminal', try adjust setting of qrcode-terminal
+2. Download the QR image yourself
+
+Reference: https://github.com/Chatie/wechaty-getting-started/blob/master/examples/starter-bot.js
