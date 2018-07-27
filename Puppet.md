@@ -37,7 +37,7 @@
 | Room.owner() | No | Yes | 
 | Message.say(Contact) | No | Yes | 
 | Message.toFileBox() | Yes | Yes for Image/Audio/Video<br />No for other Attachments |
-| Message.toContact() | Yes | Yes for Image/Audio/Video<br />No for other Attachments | 
+| Message.toContact() | No | No for Image/Audio/Video<br />No for other Attachments | 
 
 ## WHAT IS WECHATY PUPPET
 
