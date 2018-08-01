@@ -2,21 +2,21 @@
 
 ### 1. For Puppet User
 
-| Stage   | Name      | Wechaty Puppet | Backend | Version |
-| :---    | :---      | :---           | :---    | :---    |
-| Release  | wechaty-puppet-puppeteer | [PuppetPuppeteer](https://github.com/Chatie/wechaty-puppet-puppeteer) | Web API via Browser Hooking | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) |
-| Beta    | wechaty-puppet-padchat   | [PuppetPadchat](https://github.com/lijiarui/wechaty-puppet-padchat) | iPad Protocol | ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg) |
-| Alpha   | wechaty-puppet-wechat4u  | [PuppetWechat4u](https://github.com/Chatie/wechaty-puppet-wechat4u) | Web API via HTTP | ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg) |
-| Alpha   | wechaty-puppet-ioscat    | [PuppetIoscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat) (WIP) | iPhone App Hooking | ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg) |
-| TBW | Android | | Android Hook | 0.0.0 |
-| TBW | Win32   | | Win32 Hook   | 0.0.0 |
+| Wechaty Puppet                                                               | Npm Name                 | Backend                     | Version                                                                   | Stage   |
+| :----------------------------------------------------------------------------| :------------------------| :---------------------------| :-------------------------------------------------------------------------| :-------|
+| [PuppetPuppeteer](https://github.com/Chatie/wechaty-puppet-puppeteer)        | wechaty-puppet-puppeteer | Web API via Browser Hooking | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg) | Release |
+| [PuppetPadchat](https://github.com/lijiarui/wechaty-puppet-padchat)          | wechaty-puppet-padchat   | iPad Protocol               | ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg)     | Beta    |
+| [PuppetWechat4u](https://github.com/Chatie/wechaty-puppet-wechat4u)          | wechaty-puppet-wechat4u  | Web API via HTTP            | ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg)   | Alpha   |
+| [PuppetIoscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat) (WIP) | wechaty-puppet-ioscat    | iPhone App Hooking          | ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg)       | Alpha   |
+| WIP                                                                          | Android                  | Android Hook                | 0.0.0                                                                     | Plan    |
+| WIP                                                                          | Win32                    | Win32 Hook                  | 0.0.0                                                                     | Plan    |
 
 ### 2. For Puppet Builder
 
-| Stage   | Name      | Wechaty Puppet | Backend | Version |
-| :---    | :---      | :---           | :---    | :---    |
-| Release | N/A       | [Puppet](https://github.com/Chatie/wechaty-puppet) | Abstract Base Class | ![Puppet](https://badge.fury.io/js/wechaty-puppet.svg) |
-| Release | wechaty-puppet-mock      | [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock) | Mocking | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) |
+| Wechaty Puppet                                              | Npm Name            | Backend             | Version                                                         | Stage   |
+| :-----------------------------------------------------------| :-------------------| :-------------------| :---------------------------------------------------------------| :-------|
+| [Puppet](https://github.com/Chatie/wechaty-puppet)          | wechaty-puppet      | Abstract Base Class | ![Puppet](https://badge.fury.io/js/wechaty-puppet.svg)          | Release |
+| [PuppetMock](https://github.com/Chatie/wechaty-puppet-mock) | wechaty-puppet-mock | Mocking             | ![PuppetMock](https://badge.fury.io/js/wechaty-puppet-mock.svg) | Release |
 
 ### 3. Puppet Compatible Table
 | API Support | wechat4u &<br />puppeteer | padchat |
