@@ -209,6 +209,9 @@ $ npm publish
 
 * [两行代码组织 Mac 微信撤回消息](https://juejin.im/entry/58d8bdff570c350058e1d210)
 
+### PuppetPhp
+
+* [ipad协议http接口服务](https://github.com/fastgoo/ipadchat-api)
 
 ## 6. PUPPET FAQ
 
