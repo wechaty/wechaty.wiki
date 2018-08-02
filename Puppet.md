@@ -185,6 +185,8 @@ $ npm publish
 更多Wechaty相关Xposed模块:
 
 * <http://repo.xposed.info/module-overview> 搜索"微信"/"Wechat"
+* [利用 Xposed 快速实现一个简易微信机器人](https://blankeer.github.io/2018/05/09/%E5%88%A9%E7%94%A8-Xposed-%E5%BF%AB%E9%80%9F%E5%AE%9E%E7%8E%B0%E4%B8%80%E4%B8%AA%E7%AE%80%E6%98%93%E5%BE%AE%E4%BF%A1%E6%9C%BA%E5%99%A8%E4%BA%BA/)
+* [Wechat Spellbook 是一个使用Kotlin编写的开源微信插件框架，底层需要 Xposed 或 VirtualXposed 等Hooking框架的支持，而顶层可以轻松对接Java、Kotlin、Scala等JVM系语言。让程序员能够在几分钟内编写出简单的微信插件，随意揉捏微信的内部逻辑。](https://github.com/Gh0u1L5/WechatSpellbook)
 
 ### PuppetIos
 
