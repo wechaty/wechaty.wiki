@@ -45,3 +45,6 @@ WECHATY_PUPPET=padchat npm start
 ```
 
 
+## SEE ALSO
+
+Learn more about Wechaty Puppet at <https://github.com/Chatie/wechaty-puppet/wiki>
