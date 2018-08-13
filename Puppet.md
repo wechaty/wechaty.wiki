@@ -1,3 +1,11 @@
+### OVERVIEW
+
+Learn more about Wechaty Puppet at <https://github.com/Chatie/wechaty-puppet/wiki>
+
+- Puppet Directory: https://github.com/Chatie/wechaty-puppet/wiki/Directory
+- Puppet Compatibility Table: https://github.com/Chatie/wechaty-puppet/wiki/Compatibility
+- Puppet Development Guide: https://github.com/Chatie/wechaty-puppet/wiki/Development
+- Puppet Related Links: https://github.com/Chatie/wechaty-puppet/wiki/Links
 
 ## WHAT IS WECHATY PUPPET
 
@@ -43,8 +51,3 @@ WECHATY_PUPPET=mock npm start
 ```
 WECHATY_PUPPET=padchat npm start
 ```
-
-
-## SEE ALSO
-
-Learn more about Wechaty Puppet at <https://github.com/Chatie/wechaty-puppet/wiki>
