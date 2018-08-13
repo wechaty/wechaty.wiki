@@ -1,4 +1,4 @@
-[[GettingStarted]]  
+[[Getting Started]]  
 [[FAQ]]  
 [[Troubleshooting]]
 
