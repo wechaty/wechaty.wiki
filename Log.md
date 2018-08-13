@@ -4,7 +4,7 @@ the environment variable `WECHATY_LOG` values:
 
 1. `silly`
 1. `verbose`
-1. `info`
+1. `info` the default level
 1. `warn`
 1. `error`
 1. `silent` for disable logging
