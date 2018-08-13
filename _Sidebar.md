@@ -4,10 +4,8 @@
 
 [[Contributors]]  
 [[API]]  
-[[Examples]]   
 [[Log]]   
 [[Tests]]   
-[[Debug]]  
 [[Source]]   
 [[Badge]]  
 [[Projects Using Wechaty]]  
