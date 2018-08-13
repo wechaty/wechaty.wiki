@@ -9,7 +9,7 @@
 [[Tests]]   
 [[Debug]]  
 [[Source]]   
-[[Wechaty Badge]]  
+[[Badge]]  
 [[Projects Using Wechaty]]  
 [[RelatedProjects]]  
 
