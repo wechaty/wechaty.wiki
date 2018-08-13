@@ -1,1 +1,0 @@
-Moved to Wechaty Official Example Directory at <https://github.com/Chatie/wechaty-getting-started/tree/master/examples>
