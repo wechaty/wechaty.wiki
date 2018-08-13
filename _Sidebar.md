@@ -10,6 +10,7 @@
 [[Debug]]  
 [[Source]]   
 [[PoweredByWechaty]]  
+[[Projects Using Wechaty]]  
 [[RelatedProjects]]  
 
 Related Technologies
