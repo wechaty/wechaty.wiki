@@ -6,6 +6,10 @@
 
 Wechaty is fully dockerized. So it will be very easy to be used as a MicroService. 
 
+## Getting Started with Docker
+
+Getting Started Template for Docker Users: <https://github.com/Chatie/docker-wechaty-getting-started>
+
 ## Install Docker
 
 Quick & easy install Docker via:
