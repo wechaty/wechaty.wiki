@@ -11,7 +11,7 @@
 [[Source]]   
 [[Badge]]  
 [[Projects Using Wechaty]]  
-[[RelatedProjects]]  
+[[Links]]  
 
 Related Technologies
  - [[NPM]]   
