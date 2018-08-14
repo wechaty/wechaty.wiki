@@ -32,6 +32,7 @@
 | ![solarhell](https://avatars3.githubusercontent.com/u/10279583?s=460&v=4) <br /> [solarhell](https://github.com/solarhell) | [Doc improvement for developers in mainland China](https://github.com/Chatie/wechaty-puppet-puppeteer/pull/15) | Interested in economics. Backend Developer, and now available for hire. |
 | ![kaffa](https://avatars1.githubusercontent.com/u/4386281?s=460&v=4) <br /> [kaffa](https://github.com/kaffa) | [Wechaty Installation in Windows 10](https://blog.chatie.io/wechaty-installation-in-windows-10/) | a life-long learner / a Psychology, Astrology, Ancient Egyptian culture lover, also a coffee mocha lover. My new blog: https://kaffa.im/
 | ![judaschrist](https://avatars0.githubusercontent.com/u/5763903?s=400&v=4) <br /> [judaschrist](https://github.com/judaschrist) | [用wechaty实现新闻资讯播报机器人](https://blog.chatie.io/wechaty-xiaoli/) | Co-founder of [小理智能](xiaoli.ai), Musical lover, Movie addict.
+| ![bitwater](https://avatars3.githubusercontent.com/u/5607770?s=460&v=4) <br /> [bitwater](https://github.com/bitwater) | [add mentionSelf method #1532](https://github.com/Chatie/wechaty/pull/1532) | Full stack developer at [ColorfulClouds](http://caiyunapp.com), interested in AI, Game and Philosophy |
 
 # SEE ALSO
 * https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
