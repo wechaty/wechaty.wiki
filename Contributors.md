@@ -34,7 +34,7 @@
 | ![judaschrist](https://avatars0.githubusercontent.com/u/5763903?s=400&v=4) <br /> [judaschrist](https://github.com/judaschrist) | [用wechaty实现新闻资讯播报机器人](https://blog.chatie.io/wechaty-xiaoli/) | Co-founder of [小理智能](xiaoli.ai), Musical lover, Movie addict.
 | ![bitwater](https://avatars3.githubusercontent.com/u/5607770?s=460&v=4) <br /> [bitwater](https://github.com/bitwater) | [add mentionSelf method #1532](https://github.com/Chatie/wechaty/pull/1532) | Full stack developer at [ColorfulClouds](http://caiyunapp.com), interested in AI, Game and Philosophy |
 | ![LittleStrong](https://avatars1.githubusercontent.com/u/7434920?s=460&v=4) <br /> [LittleStrong](https://github.com/zhoumh1988) | [Lightbot统计分析管理平台](https://blog.chatie.io/wechaty-lightbot/) | WEB Development Manager at [iTrustdata](http://itrustdata.com/), 喜欢挖坑与填坑😝 |
-
+| ![TbhT](https://avatars1.githubusercontent.com/u/10486739?s=40&v=4)  <br />
 # SEE ALSO
 * https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
 * https://github.com/Chatie/wechaty/graphs/contributors
