@@ -90,3 +90,16 @@ npm --access=public publish
 
 * [One simple trick for JavaScript package maintainers to avoid breaking their user’s software and to ship stable releases](https://blog.greenkeeper.io/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617) How to make use of npm’s package distribution tags to create release channels just like Google Chrome’s 
 * http://stackoverflow.com/a/5195913/1123955
+
+## PUBLISH
+
+When we need to publish a STABLE version(the minor version is even), we need to make sure the following modules is all STABLE version:
+
+- [ ] wechaty-puppet
+- [ ] wechaty-puppet-puppeteer
+- [ ] wechaty-puppet-mock
+- [ ] wechaty-puppet-wechat4u
+- [ ] wechaty-puppet-padchat
+- [ ] wechaty-puppet-ioscat
+- [ ] wechaty
+
