@@ -95,13 +95,12 @@ npm --access=public publish
 
 When we need to publish a STABLE version(the minor version is even), we need to make sure the following modules is all STABLE version:
 
-- [ ] wechaty-puppet - Publish `wechaty-puppet@latest`
-- [ ] wechaty Update - to `wechaty-puppet@latest`, then publish `next`
-- [ ] wechaty-puppet-puppeteer - Update `wechaty-puppet@latest`, then publish `latest`
-- [ ] wechaty-puppet-mock - Update `wechaty-puppet@latest`, then publish `latest`
-- [ ] wechaty-puppet-wechat4u - Update `wechaty-puppet@latest`, then publish `latest`
-- [ ] wechaty-puppet-padchat - Update `wechaty-puppet@latest`, then publish `latest`
-- [ ] wechaty-puppet-ioscat - Update `wechaty-puppet@latest`, then publish `latest`
-- [ ] wechaty-puppet-hostie - Update `wechaty-puppet@latest`, then publish `latest`
-- [ ] wechaty - Publish `wechaty@latest`
+- [ ] wechaty-puppet
+- [ ] wechaty-puppet-puppeteer
+- [ ] wechaty-puppet-mock
+- [ ] wechaty-puppet-wechat4u
+- [ ] wechaty-puppet-padchat
+- [ ] wechaty-puppet-ioscat
+- [ ] wechaty-puppet-hostie
+- [ ] wechaty
 
