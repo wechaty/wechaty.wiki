@@ -102,5 +102,6 @@ When we need to publish a STABLE version(the minor version is even), we need to 
 - [ ] wechaty-puppet-padchat
 - [ ] wechaty-puppet-ioscat
 - [ ] wechaty-puppet-hostie
+- [ ] wechaty - Update CHANGELOG
 - [ ] wechaty
 
