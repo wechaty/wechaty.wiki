@@ -12,7 +12,9 @@ Install `Better Align` from the Marketplace, then `Shift + Command + p` -> `>Pre
 ]
 ```
 
-## Code.com
+## Coder.com
+
+https://coder.com
 
 ```
 # https://github.com/Googlechrome/puppeteer/issues/290#issuecomment-322921352
