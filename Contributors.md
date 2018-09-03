@@ -35,6 +35,8 @@
 | ![bitwater](https://avatars3.githubusercontent.com/u/5607770?s=460&v=4) <br /> [bitwater](https://github.com/bitwater) | [add mentionSelf method #1532](https://github.com/Chatie/wechaty/pull/1532) | Full stack developer at [ColorfulClouds](http://caiyunapp.com), interested in AI, Game and Philosophy |
 | ![LittleStrong](https://avatars1.githubusercontent.com/u/7434920?s=460&v=4) <br /> [LittleStrong](https://github.com/zhoumh1988) | [Lightbot统计分析管理平台](https://blog.chatie.io/wechaty-lightbot/) | WEB Development Manager at [iTrustdata](http://itrustdata.com/), 喜欢挖坑与填坑😝 |
 | ![TbhT](https://avatars1.githubusercontent.com/u/10486739?s=460&v=4)  <br /> [TbhT](https://github.com/TbhT)| [wechaty-getting-started PR#47](https://github.com/Chatie/wechaty-getting-started/pull/47) [#48](https://github.com/Chatie/wechaty-getting-started/pull/48)| Developer |
+| ![kis87988](https://avatars3.githubusercontent.com/u/25014776?s=460&v=4)  <br /> [kis87988](https://github.com/kis87988)| Edit API documentation PR#1570| Full stack developer, [De Anza WIKI](https://www.deanzawiki.org) Student groups manager,<br> for(;;)love(people,sleep,eat,code) |
+
 # SEE ALSO
 * https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
 * https://github.com/Chatie/wechaty/graphs/contributors
