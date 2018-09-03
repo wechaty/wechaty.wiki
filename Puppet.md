@@ -38,7 +38,7 @@ An iPad solution to connect weChat
 
 ### PuppetIos
 
-An iOs solution to connect weChat is on the way.
+An iOS solution to connect weChat is on the way.
 
 ## RUN
 
