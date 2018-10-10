@@ -38,7 +38,7 @@
 | ![kis87988](https://avatars3.githubusercontent.com/u/25014776?s=460&v=4)  <br /> [kis87988](https://github.com/kis87988)| Edit API documentation [PR#1570](https://github.com/Chatie/wechaty/pull/1570)| Full stack developer, [De Anza WIKI](https://www.deanzawiki.org) Student groups manager,<br> for(;;)love(people,sleep,eat,code) |
 | ![windmemory](https://avatars2.githubusercontent.com/u/6801292?s=460&v=4)  <br /> [windmemory](https://github.com/windmemory)|Add Url message implementation [PR#1539](https://github.com/Chatie/wechaty/issues/1539)|Co-founder of [BotOrange](http://www.botorange.com/) |
 | ![linyimin](https://avatars2.githubusercontent.com/u/17776713?s=460&v=4)  <br /> [linyimin](https://github.com/linyimin-bupt)| [wechaty-puppet-ioscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat)| A graduate student in BUPT |
-| ![basicthinker](https://avatars2.githubusercontent.com/u/592493) <br /> [Jinglei Ren](https://people.persper.org/jinglei/) | Wrote the blog "[Birthday Cake](https://blog.chatie.io/birthday-cake-2018/)" | Found & Chairman of [Persper Foundation](https://www.persper.org/). Persper Foundation provides solution to quantify the value of code contributions and assign virtual shares to developers |
+| ![basicthinker](https://avatars2.githubusercontent.com/u/592493) <br /> [Jinglei Ren](https://people.persper.org/jinglei/) | Wrote the blog "[Birthday Cake](https://blog.chatie.io/birthday-cake-2018/)" | Found & Chairman of [Persper Foundation](https://www.persper.org/), Tsinghua PhD, MSRA Researcher. Persper Foundation provides solution to quantify the value of code contributions and assign virtual shares to developers |
 
 # SEE ALSO
 * https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
