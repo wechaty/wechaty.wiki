@@ -40,6 +40,7 @@
 | ![linyimin](https://avatars2.githubusercontent.com/u/17776713?s=80)  <br /> [linyimin](https://github.com/linyimin-bupt)| [wechaty-puppet-ioscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat)| A graduate student in BUPT |
 | ![basicthinker](https://avatars2.githubusercontent.com/u/592493?s=80) <br /> [Jinglei Ren](https://people.persper.org/jinglei/) | Wrote the blog "[Birthday Cake](https://blog.chatie.io/birthday-cake-2018/)" | Found & Chairman of [Persper Foundation](https://www.persper.org/), Tsinghua PhD, MSRA Researcher. Persper Foundation provides solution to quantify the value of code contributions and assign virtual shares to developers |
 | ![zhuangbiaowei](https://avatars1.githubusercontent.com/u/93194?s=80) <br /> [zhuangbiaowei](https://github.com/zhuangbiaowei) | Wrote the blog "[微信机器人能够做些什么事？](https://blog.chatie.io/Wechat-robot-can-do-anything/)" | Ex-community-platform-architect in Huawei and a senior product manager for Huawei [Devcloud](https://www.huaweicloud.com/devcloud/) now. Also, he is the sponsor and president of [开源社](http://www.kaiyuanshe.cn/index.html), which is a community for open source. |
+| ![江子健](https://avatars1.githubusercontent.com/u/2093721?s=400) <br /> [江子健](https://github.com/jzj1993) | [Fix bug Message.mention()](https://github.com/Chatie/wechaty/pull/1661) | Android Developer. |
 
 # SEE ALSO
 * https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
