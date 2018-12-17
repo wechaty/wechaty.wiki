@@ -42,7 +42,7 @@
 | ![zhuangbiaowei](https://avatars1.githubusercontent.com/u/93194?s=80) <br /> [zhuangbiaowei](https://github.com/zhuangbiaowei) | Wrote the blog "[微信机器人能够做些什么事？](https://blog.chatie.io/Wechat-robot-can-do-anything/)" | Ex-community-platform-architect in Huawei and a senior product manager for Huawei [Devcloud](https://www.huaweicloud.com/devcloud/) now. Also, he is the sponsor and president of [开源社](http://www.kaiyuanshe.cn/index.html), which is a community for open source. |
 | ![江子健](https://avatars1.githubusercontent.com/u/2093721?s=80) <br /> [江子健](https://github.com/jzj1993) | [Fix bug Message.mention()](https://github.com/Chatie/wechaty/pull/1661) | Android Developer. |
 | ![lhr0909](https://avatars1.githubusercontent.com/u/1154575?s=80) <br /> [Simon Liang](https://github.com/lhr0909) | [#1666](https://github.com/Chatie/wechaty/pull/1666) | Ex-Amazon Software Engineer. Returned to China in 2016 to join startups, now runs a full remote team to help startups around the world build interesting tech products/prototypes. |
-| ![qhduan](https://avatars0.githubusercontent.com/u/3895924?s=460&v=4) <br /> [qhduan](https://github.com/qhduan) | Wechaty-doc https://github.com/Chatie/wechaty/pull/1458 | 人工智能工程师 |
+| ![qhduan](https://avatars0.githubusercontent.com/u/3895924?s=460&v=4) <br /> [qhduan](https://github.com/qhduan) | Wechaty-doc https://github.com/Chatie/wechaty/pull/1458 <br /> https://github.com/wechaty/wechaty-getting-started/pull/40 | 人工智能工程师 |
 
 # SEE ALSO
 * https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
