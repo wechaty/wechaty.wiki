@@ -1,5 +1,7 @@
 If your open-source project uses Wechaty, please link to its test suite below.
 
+- [koa+wechaty实现的微信个人秘书，把你闲置的微信号利用起来做个个人秘书](https://github.com/gengchen528/wechat-assistant)
+- [微信每日说，每日自动发送微信消息](https://github.com/gengchen528/wechatBot)
 - [一个通过深度神经网络CNN给图片评分的wechaty项目](https://github.com/huyingxi/wechaty_selfie)
 - [Use Wechaty to get notifications when you receive new emails](https://github.com/wnbupt/wechaty_email)
 - [RoomAnalyze](https://github.com/Wwwang-Q/wechaty-RoomAnalyze)
