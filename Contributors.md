@@ -44,7 +44,7 @@
 | ![lhr0909](https://avatars1.githubusercontent.com/u/1154575?s=80) <br /> [Simon Liang](https://github.com/lhr0909) | [#1666](https://github.com/Chatie/wechaty/pull/1666) | Ex-Amazon Software Engineer. Returned to China in 2016 to join startups, now runs a full remote team to help startups around the world build interesting tech products/prototypes. |
 | ![qhduan](https://avatars0.githubusercontent.com/u/3895924?s=80&v=4) <br /> [qhduan](https://github.com/qhduan) | Wechaty-doc https://github.com/Chatie/wechaty/pull/1458 <br /> https://github.com/wechaty/wechaty-getting-started/pull/40 | 人工智能工程师 |
 |![Leo_Chen](https://avatars3.githubusercontent.com/u/20028566?s=460&v=4) <br /> [Leo_Chen](https://github.com/gengchen528) | Wrote the blog "[使用koa2+wechaty打造个人微信小秘书](https://blog.chatie.io/koa-wechaty-assistant/)" and "[用Node+wechaty写一个爬虫脚本每天定时给女(男)朋友发微信暖心话](https://blog.chatie.io/node-wechaty-spider/)" | node全栈工程师，大数据公司任职 |
-|![{{name}}](https://avatars3.githubusercontent.com/u/22722944?s=460&v=4) <br /> [{{name}}](https://github.com/gengchen528) | pr: [#17](https://github.com/Chatie/docs/pull/17) | FE Developer |
+|![{{name}}](https://avatars3.githubusercontent.com/u/22722944?s=460&v=4) <br /> [{{name}}](https://github.com/no-ane) | pr: [#17](https://github.com/Chatie/docs/pull/17) | FE Developer |
 
 # SEE ALSO
 * https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
