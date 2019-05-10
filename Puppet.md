@@ -46,7 +46,7 @@ An iOS solution to connect weChat is on the way.
 ```
 WECHATY_PUPPET=wechaty-puppet-mock npm start
 ```
-3.  Using [wechaty-puppet-padpro](https://www.npmjs.com/package/wechaty-puppet-padpro) to run [ding-dong-bot](https://github.com/Chatie/wechaty/blob/master/examples/ding-dong-bot.ts)
+2.  Using [wechaty-puppet-padpro](https://www.npmjs.com/package/wechaty-puppet-padpro) to run [ding-dong-bot](https://github.com/Chatie/wechaty/blob/master/examples/ding-dong-bot.ts)
 
 ```
 WECHATY_PUPPET=wechaty-puppet-padpro npm start
