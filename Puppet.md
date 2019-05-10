@@ -42,12 +42,12 @@ An iOS solution to connect weChat is on the way.
 
 ## RUN
 
-1. Using puppet-mock to run [ding-dong-bot](https://github.com/Chatie/wechaty/blob/master/examples/ding-dong-bot.ts)
+1. Using [wechaty-puppet-mock](https://www.npmjs.com/package/wechaty-puppet-mock) to run [ding-dong-bot](https://github.com/Chatie/wechaty/blob/master/examples/ding-dong-bot.ts)
 ```
-WECHATY_PUPPET=mock npm start
+WECHATY_PUPPET=wechaty-puppet-mock npm start
 ```
-3.  Using puppet-padchat to run [ding-dong-bot](https://github.com/Chatie/wechaty/blob/master/examples/ding-dong-bot.ts)
+3.  Using [wechaty-puppet-padpro](https://www.npmjs.com/package/wechaty-puppet-padpro) to run [ding-dong-bot](https://github.com/Chatie/wechaty/blob/master/examples/ding-dong-bot.ts)
 
 ```
-WECHATY_PUPPET=padchat npm start
+WECHATY_PUPPET=wechaty-puppet-padpro npm start
 ```
