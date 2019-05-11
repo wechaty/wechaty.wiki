@@ -17,3 +17,7 @@ $ npm run changelog
 ```
 
 [CHANGELOG](https://github.com/chatie/wechaty/blob/master/CHANGELOG.md)
+
+### Troubleshooting
+
+- [Triggering Github Rate limits #656](https://github.com/github-changelog-generator/github-changelog-generator/issues/656#issuecomment-491502805)
