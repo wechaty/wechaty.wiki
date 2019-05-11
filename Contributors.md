@@ -45,6 +45,7 @@
 | ![qhduan](https://avatars0.githubusercontent.com/u/3895924?s=80&v=4) <br /> [qhduan](https://github.com/qhduan) | Wechaty-doc https://github.com/Chatie/wechaty/pull/1458 <br /> https://github.com/wechaty/wechaty-getting-started/pull/40 | 人工智能工程师 |
 |![Leo_Chen](https://avatars3.githubusercontent.com/u/20028566?s=460&v=4) <br /> [Leo_Chen](https://github.com/gengchen528) | Wrote the blog "[使用koa2+wechaty打造个人微信小秘书](https://blog.chatie.io/koa-wechaty-assistant/)" and "[用Node+wechaty写一个爬虫脚本每天定时给女(男)朋友发微信暖心话](https://blog.chatie.io/node-wechaty-spider/)" | node全栈工程师，大数据公司任职 |
 |![{{name}}](https://avatars3.githubusercontent.com/u/22722944?s=460&v=4) <br /> [{{name}}](https://github.com/no-ane) | pr: [#17](https://github.com/Chatie/docs/pull/17) | FE Developer |
+|![犀利豆](https://avatars3.githubusercontent.com/u/8286584)<br /> [犀利豆](https://github.com/diaozxin007)|wrote the blog :[居然有人能忘记吃饭？写个微信机器人提醒他](https://xilidou.com/2019/05/07/wx-bot/)| Java Developer|
 
 # SEE ALSO
 * https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
