@@ -1,6 +1,6 @@
 ## WECHATY GETTING STARTED
 
-<https://github.com/Chatie/wechaty-getting-started>
+<https://github.com/wechaty/wechaty-getting-started>
 
 Please clone the above repository, follows the README, then you can get your bot up almost out-of-the-box.
 
@@ -8,14 +8,14 @@ Please clone the above repository, follows the README, then you can get your bot
 
 ### Wechaty Official Examples Directory
 
-Learn more from Wechaty Official Example Directory at <https://github.com/Chatie/wechaty-getting-started/tree/master/examples>
+Learn more from Wechaty Official Example Directory at <https://github.com/wechaty/wechaty-getting-started/tree/master/examples>
 
 ## SEE ALSO
 
 ### Docker Getting Started
 
-https://github.com/chatie/docker-wechaty-getting-started
+https://github.com/wechaty/docker-wechaty-getting-started
 
 ### Heroku Getting Started
 
-https://github.com/chatie/heroku-wechaty-getting-started
+https://github.com/wechaty/heroku-wechaty-getting-started
