@@ -88,13 +88,13 @@ Some of the puppet(Wechaty Puppet, specifically) has the ability to login via us
 
 Send message to one room
 ```ts
-const room = await Room.find('room name')
+const room = await wechaty.Room.find('room name')
 room.say('hello room')
 ```
 
 Send message to one contact
 ```ts
-const contact = await Contact.find('contact name')
+const contact = await wechaty.Contact.find('contact name')
 contact.say('hello room')
 ```
 See more example at https://github.com/Chatie/wechaty/wiki/Example
@@ -126,7 +126,7 @@ Related blog:
 Related issues:
 * [#66](https://github.com/Chatie/wechaty/issues/66#issuecomment-374086724) Dockerize Wechaty for easy start
 
-## I found there is a `default.memory-card.json` in the root directory, what does this do?
+## I found there is a `default.memory-card.json` in the project root directory, what does this do?
 
 The `default.memory-card.json` stores the bot's login information, which can be used to save bot's personal information, so the bot can auto login to Wechat after the first time. 
 
@@ -136,11 +136,11 @@ If you want to fire up multiple bots on one machine, you can set up the name for
 
 ##### 1. Set the profile with an option of the constructor, like this
 ```typescript
-const bot = Wechaty.instance({ profile: 'your-cute-bot-name' })
+const bot = new Wechaty({ name: 'your-cute-bot-name' })
 ```
 ##### 2. Set the environment variable for `WECHATY_PROFILE` during the start
 ```shell
-WECHATY_PROFILE="your-cute-bot-name" ts-node bot.ts
+WECHATY_NAME="your-cute-bot-name" ts-node bot.ts
 ```
 
 Then you will see a file called `your-cute-bot-name.memory-card.json` file in the root folder.
