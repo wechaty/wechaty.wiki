@@ -136,7 +136,7 @@ If you want to fire up multiple bots on one machine, you can set up the name for
 
 ##### 1. Set the profile with an option of the constructor, like this
 ```typescript
-const bot = new Wechaty({ name: 'your-cute-bot-name' })
+const wechaty = new Wechaty({ name: 'your-cute-bot-name' })
 ```
 ##### 2. Set the environment variable for `WECHATY_PROFILE` during the start
 ```shell
