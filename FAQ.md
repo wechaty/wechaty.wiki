@@ -109,21 +109,30 @@ Related issues:
 
 First, please make sure you have the file `xxx.js`, if you get an error again, please check `SELinux` settings for your Linux:
 
-**SELinux** is enabled by default with `CentOS` installation. (`Ubuntu` default installation had never seen this.)
+**SELinux** is setting to enforcing mode by default with `CentOS/RHEL` installation. (`Ubuntu` default installation had never seen this.)
 
-We found this case in the issue: the `root` user has no permission to read directory, what you need to do is to run:
+_SELinux is another user access control system. By setting user/role/type attribute for folder and files, it define how processes interact with files, as well as how processes interact with each other. Using `getenforce` and `sestatus` to check the SELinux status._
 
+Add :Z label to allow docker to modify the selinux label: (check with ```ls -laZ```)
+```shell
+docker run -ti --rm --volume="$(pwd)":/bot:Z zixia/wechaty xxx.js
+```
+(Note: It will lost their last selinux label, that may raise another 'Permission Denied' from program which using this folder.)
+
+**Another method**, disable SELinux (Not recommended)
+What you need to do is to run:
 ```shell
 setenforce 0
 ```
 
-`setenforce 0` will disable SELinux for you.
+**Related documents:**
+* [Docker: Configure the selinux label](https://docs.docker.com/storage/bind-mounts/#configure-the-selinux-label)
+* [RHEL: SELinux Introduction](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/selinux_users_and_administrators_guide/chap-security-enhanced_linux-introduction)
 
-
-Related blog:
+**Related blog:**
 * [Find if permission denied errors are caused by SELinux](https://www.mysysadmintips.com/linux/servers/587-find-if-permission-denied-error-is-caused-by-selinux)
 
-Related issues:
+**Related issues:**
 * [#66](https://github.com/Chatie/wechaty/issues/66#issuecomment-374086724) Dockerize Wechaty for easy start
 
 ## I found there is a `default.memory-card.json` in the project root directory, what does this do?
