@@ -48,7 +48,7 @@
 |![犀利豆](https://avatars3.githubusercontent.com/u/8286584)<br /> [犀利豆](https://github.com/diaozxin007)|wrote the blog :[居然有人能忘记吃饭？写个微信机器人提醒他](https://xilidou.com/2019/05/07/wx-bot/)| Java Developer|
 | ![limingth](https://avatars0.githubusercontent.com/u/1249369?s=460&v=4) <br /> [limingth](https://github.com/limingth) | [a new third-party bot named maodou-classes-bot #81](https://github.com/wechaty/wechaty-getting-started/pull/81) | Active serial entreprneur with rich failure experience. Full stack developer, A former C language teacher, CS Master student from Tsinghua|
 | ![CoderWhoCode](https://avatars1.githubusercontent.com/u/1627446?s=400&v=4) <br /> [CoderWhoCode](https://github.com/coderwhocode) | Wrote the blog: [Wechaty - 让线上没有难做的生意](https://github.com/wechaty/wechaty-getting-started/pull/40) | Full Stack Hacker, Cofounder@[MugglePay](https://mugglePay.com)|
-| ![timqian](https://avatars1.githubusercontent.com/u/5512552?s=460&v=4) <br /> [timqian](https://github.com/timqian) | Wrote the blog: [wewe 向全世界公开群消息](https://github.com/Chatie/blog/pull/137) | Full Stack Hacker, Building transparent products at [t9t.io](t9t.io) |
+| ![timqian](https://avatars1.githubusercontent.com/u/5512552?s=460&v=4) <br /> [timqian](https://github.com/timqian) | Wrote the blog: [wewe 向全世界公开群消息](https://github.com/Chatie/blog/pull/137) | Full Stack Hacker. Building transparent products at [t9t.io](t9t.io) |
 
 # SEE ALSO
 * https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
