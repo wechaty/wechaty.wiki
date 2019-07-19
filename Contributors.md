@@ -49,7 +49,7 @@
 | ![limingth](https://avatars0.githubusercontent.com/u/1249369?s=460&v=4) <br /> [limingth](https://github.com/limingth) | [a new third-party bot named maodou-classes-bot #81](https://github.com/wechaty/wechaty-getting-started/pull/81) | Active serial entreprneur with rich failure experience. Full stack developer, A former C language teacher, CS Master student from Tsinghua|
 | ![CoderWhoCode](https://avatars1.githubusercontent.com/u/1627446?s=400&v=4) <br /> [CoderWhoCode](https://github.com/coderwhocode) | Wrote the blog: [Wechaty - 让线上没有难做的生意](https://github.com/wechaty/wechaty-getting-started/pull/40) | Full Stack Hacker, Cofounder@[MugglePay](https://mugglePay.com)|
 | ![timqian](https://avatars1.githubusercontent.com/u/5512552?s=460&v=4) <br /> [timqian](https://github.com/timqian) | Wrote the blog: [wewe 向全世界公开群消息](https://github.com/Chatie/blog/pull/137) | Building transparent products at [t9t.io](t9t.io) |
-| ![vrqq](https://avatars0.githubusercontent.com/u/3143626?s=460&v=4) <br /> [vrqq](https://github.com/vrqq) | Update wiki:[wiki/FAQ](https://github.com/Chatie/wechaty/wiki/FAQ#get-error-can-not-found-bot-file-xxxjs-when-using-docker-to-start-wechaty) | Individual Developer |
+| ![vrqq](https://avatars0.githubusercontent.com/u/3143626?s=460&v=4) <br /> [vrqq](https://github.com/vrqq) | Update wiki:[wiki/FAQ](https://github.com/Chatie/wechaty/wiki/FAQ#get-error-can-not-found-bot-file-xxxjs-when-using-docker-to-start-wechaty) for how to use SELinux with Docker | Individual Developer, SE Linux expert. |
 
 # SEE ALSO
 * https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
