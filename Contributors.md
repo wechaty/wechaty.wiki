@@ -51,6 +51,7 @@
 | ![timqian](https://avatars1.githubusercontent.com/u/5512552?s=460&v=4) <br /> [timqian](https://github.com/timqian) | Wrote the blog: [wewe 向全世界公开群消息](https://github.com/Chatie/blog/pull/137) | Building transparent products at [t9t.io](t9t.io) |
 | ![vrqq](https://avatars0.githubusercontent.com/u/3143626?s=460&v=4) <br /> [vrqq](https://github.com/vrqq) | Update wiki:[wiki/FAQ](https://github.com/Chatie/wechaty/wiki/FAQ#get-error-can-not-found-bot-file-xxxjs-when-using-docker-to-start-wechaty) for how to use SELinux with Docker | Individual Developer, SE Linux expert. |
 | ![zhaoic](https://avatars0.githubusercontent.com/u/3889726?s=460&v=4) <br /> [zhaoic](https://github.com/zhaoic) | Feature:[Send Mini-Program #1806](https://github.com/Chatie/wechaty/issues/1806) | Developer, A former hardware engineer. |
+| ![jijiechen](https://avatars0.githubusercontent.com/u/1180092?s=460&v=4) <br /> [jijiechen](https://github.com/jijiechen) | Wrote the blog:[dotnet club 借助 WeChaty 沉淀深度技术对话](https://blog.chatie.io/dotnet-club-use-wechaty-to-collect-valuable-wechat-threads/) | Author of [dotnetclub-chaty](https://github.com/jijiechen/dotnetclub-chaty) used by wechaty. A senior consultant of Red Hat Software Open Innovation Lab, evangelist of .NET Core, agile software development and DevOps practitioner.Involved in the translation of ".NET Performance Optimization" and has published a large number of technical articles. |
 
 # SEE ALSO
 * https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
