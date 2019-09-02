@@ -6,7 +6,6 @@
 [[API]]  
 [[Log]]   
 [[Tests]]   
-[[Source]]   
 [[Badge]]  
 [[Projects Using Wechaty]]  
 [[Links]]  
