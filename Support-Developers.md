@@ -1,9 +1,19 @@
 Our Mission: Make it easy to build a WeChat Chatbot for developers.
 
-We provide a free token for the developers who have a strong will and ability to build a valuable chatbot for users.
+We provide a **free** token for the developers who have a strong will and ability to build a valuable chatbot for users.
 
 Any developers can send info following the [template](https://github.com/Chatie/wechaty/issues/1846) to dev@juzi.bot
 
+### Support the project
+
+Welcome to support this project by becoming a backer.  [![Backers on Open Collective](https://opencollective.com/wechaty/backers/badge.svg)](#backers)
+
+Thank you to all our backers! 🙏 [[Become a backer](https://opencollective.com/wechaty#backer)]
+
+<a href="https://opencollective.com/wechaty#backers" target="_blank"><img src="https://opencollective.com/wechaty/backers.svg?width=890"></a>
+
+
+### Support Developers List
 Here is the developer list who have already got the free token:
 
 | Developer | Bio | Chatbot Scenario |
