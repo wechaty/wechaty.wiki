@@ -1,1 +1,0 @@
-I am a Java Developer in xi’an，My name is Wang Tian Lei，In addition, I am also a technical instructor，I'm helping a priest do some statistical functions，I hope my work can help the priest to finish his work more easily。This project will be used to count the number and time of Bible reading in wechat group and remind those who don't read to read on time.
