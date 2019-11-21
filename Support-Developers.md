@@ -2,7 +2,7 @@ Our Mission: Make it easy to build a WeChat Chatbot for developers.
 
 We provide a **free** token for the developers who have a strong will and ability to build a valuable chatbot for users.
 
-Any developers can send info following the [template](https://github.com/Chatie/wechaty/issues/1846) to dev@juzi.bot
+Any developers can send info following the [template](https://github.com/wechaty/wechaty/wiki/Request-For-Free-Token-Template) to dev@juzi.bot
 
 ### Support the project
 
