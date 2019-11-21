@@ -10,6 +10,7 @@
 [[Badge]]  
 [[Projects Using Wechaty]]  
 [[Links]]  
+[[Request For Free Token Template]]
 
 Related Technologies
  - [[NPM]]   
