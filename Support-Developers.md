@@ -50,3 +50,4 @@ Here is the developer list who have already got the free token:
 |![NeThunder](https://avatars0.githubusercontent.com/u/15866249) <br />[NeThunder](https://github.com/zzk1314)| I work for an education company in Shanghai  | I want to push the articles to user, when my WeChatPublic account send it 
 |![L.L](https://avatars3.githubusercontent.com/u/47036117?s=40&v=4) <br />[L.L](https://github.com/leonnlooi99)| Hello Guys!! Full Stack Developer in Malaysia!  | I wan to do a little store application in Wechat! |
 |![CNet](https://avatars1.githubusercontent.com/u/46365797?s=40&v=4) <br />[CNet](https://github.com/iboxun)| I am a software developer from Zhangzhou  | We would like to try to use wechaty to help our team manage WeChat group、reply some information automatically and set alarm。 |
+|![王鹏程](https://avatars3.githubusercontent.com/u/26229441?s=460&v=4) <br />[王鹏程](https://github.com/wangershuai90)| 我是来自河南三门峡的独立开发人员  | 我想用它来帮助解决家里在销售/售后中遇到的一些问题 |
