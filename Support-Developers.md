@@ -1,6 +1,6 @@
 Our Mission: Make it easy to build a WeChat Chatbot for developers.
 
-We provide a **free** access using (iPad protocol)[https://github.com/wechaty/wechaty-puppet-padplus] for the developers who have a strong will and ability to build a valuable chatbot for users.
+We provide a **free** access using [iPad protocol](https://github.com/wechaty/wechaty-puppet-padplus) for the developers who have a strong will and ability to build a valuable chatbot for users.
 
 Any developers can send info following the [template](https://github.com/wechaty/wechaty/wiki/Request-For-Free-Token-Template) to dev@juzi.bot. If you pass the interview, you can use our iPad protocol for free！
 
