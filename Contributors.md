@@ -54,6 +54,7 @@
 | ![jijiechen](https://avatars0.githubusercontent.com/u/1180092?s=460&v=4) <br /> [jijiechen](https://github.com/jijiechen) | Wrote the blog:[dotnet club 借助 WeChaty 沉淀深度技术对话](https://blog.chatie.io/dotnet-club-use-wechaty-to-collect-valuable-wechat-threads/) | Author of [dotnetclub-chaty](https://github.com/jijiechen/dotnetclub-chaty) used by wechaty. A senior consultant of Red Hat Software Open Innovation Lab, evangelist of .NET Core, agile software development and DevOps practitioner.Involved in the translation of ".NET Performance Optimization" and has published a large number of technical articles. |
 | ![sososoyoung](https://avatars1.githubusercontent.com/u/17797610?s=460&v=4) <br /> [sososoyoung](https://github.com/sososoyoung) |[#104 support custom puppeteer launchOptions](https://github.com/Chatie/wechaty-puppet-puppeteer/pull/104) | 页面仔, node 弱鸡 |
 |![Rick](https://avatars0.githubusercontent.com/u/1450685?s=400&u=9ebd4373578a82540f97f204317df40a852265af&v=4)<br /> [LinuxSuRen](https://github.com/LinuxSuRen)|[Typo](https://github.com/Chatie/wechaty/pull/1838)|Contributor of @jenkinsci . Jenkins press contact in China. Jenkins Chinese community leader. |
+|![Walker](https://avatars1.githubusercontent.com/u/8768431?s=460&v=4)<br /> [Walker](https://github.com/WClouds)|[RICEPO北美地道中餐外卖](https://blog.chatie.io/wechaty-ricepo/)|Full stack developer in [RICEPO](https://github.com/ricepo). |
 
 # SEE ALSO
 * https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
