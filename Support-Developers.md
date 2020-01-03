@@ -78,6 +78,6 @@ Here is the developer list who have already got the free token:
 |![Dewdrops](https://avatars2.githubusercontent.com/u/3994564?s=40&v=4)<br />[Dewdrops](https://github.com/Dewdrops)|I am a software developer from Hangzhou. |We plan to use WeChat bot as a general notification/publication system for OP & QA, to improve overall productivity in our company.|
 |![Eden](https://avatars3.githubusercontent.com/u/11380330?s=400&v=4)<br />[Eden](https://github.com/edenlu)|我是个在国外上学的程序员<br/>I am a software developer from Canada Vancouver. | 我想用wechaty来做一个音乐机器人来给我朋友们点歌，真的是非常期待呢！<br/>I planned to create a Wechat music bot so my friends can ask him to play music! Very exciting and will put a great use on the token!|
 |![Wjmcat](https://avatars1.githubusercontent.com/u/10242208?s=460&v=4)<br />[Wjmcat](https://github.com/wj-Mcat)|I am a graduate student from Beijing University of Posts and Telecommunications , majoring in nlp | I want to build a bot, using stat-of-art models, to conmunicate with humans likes a human|
-|![znl1087](https://avatars3.githubusercontent.com/u/10596215?s=460&v=4)<br />[znl1087](https://github.com/znl1087)|I am a independent developer, and I want to use wechaty to develop a bot to manage my sneaker wechat group automatic|
+|![znl1087](https://avatars3.githubusercontent.com/u/10596215?s=460&v=4)<br />[znl1087](https://github.com/znl1087)|I am a independent developer, focus on sneakers programing| I want to use wechaty to develop a bot to manage my sneaker wechat group automatic|
 
 
