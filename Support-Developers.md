@@ -81,5 +81,5 @@ Here is the developer list who have already got the free token:
 |![Wjmcat](https://avatars1.githubusercontent.com/u/10242208?s=460&v=4)<br />[Wjmcat](https://github.com/wj-Mcat)|I am a graduate student from Beijing University of Posts and Telecommunications , majoring in nlp | I want to build a bot, using stat-of-art models, to conmunicate with humans likes a human|
 |![znl1087](https://avatars3.githubusercontent.com/u/10596215?s=460&v=4)<br />[znl1087](https://github.com/znl1087)|I am a independent developer, focus on sneakers programing| I want to use wechaty to develop a bot to manage my sneaker wechat group automatic|
 |![Helen](https://avatars2.githubusercontent.com/u/14006826?s=460&v=4)<br />[Helen](https://github.com/TingYinHelen)|I am a software engineer from Chengdu. |I want to use a bot to manage our Technical Community group. I will make the project open source. At the same time I want another bot to help me manage our customer group in my company. |
-
+|![sub1s](https://avatars2.githubusercontent.com/u/37167400?s=400&v=4)<br />[sub1s](https://github.com/sub1s)|I am an Android software developer from Nanjing. |I want to make a bot through wechaty, which can remind me of the information I am interested in real time. |
 
