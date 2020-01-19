@@ -90,5 +90,5 @@ Here is the developer list who have already got the free token:
 | ![Wei](https://avatars2.githubusercontent.com/u/1393181?s=460&v=4) <br /> [Wei](https://github.com/wangwei0609) | I am Wei from Shanghai, I am responsible for IT innovation topics for an automotive company. | I want to test a new solution to connect with our customers via WeChat group with some automatic functionalities. |
 | ![Ethan](https://avatars2.githubusercontent.com/u/16516294?s=40&v=4) <br /> [Ethan](https://github.com/Ethan-9606) | I am Ethan, a NLP Engineer from Beijing. | I have no specific problem to solve. I am just interested in Chatbot and want to have a try, expecting to do something cool. |
 | ![Darren](https://avatars0.githubusercontent.com/u/5728274?s=460&v=4) <br /> [Darren](https://github.com/Jesn) | I am Darren, a C# developer from hefei. | I plan to connect one of my mother and baby's public account with personal WeChat, and can provide various services to Baoma intelligently in real time. |
-
+| ![DOCACOLA](https://avatars3.githubusercontent.com/u/670114?s=460&v=4) <br /> [DOCACOLA](https://github.com/fengliu222) | I am DOCA from Shanghai, a full stack engineer. |I plan to use robots to share information within enterprises to improve the efficiency of information transmission.|
 
