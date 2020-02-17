@@ -2,7 +2,9 @@ Our Mission: Make it easy to build a WeChat Chatbot for developers.
 
 We provide a **free** access using [iPad protocol](https://github.com/wechaty/wechaty-puppet-padplus) for the developers who have a strong will and ability to build a valuable chatbot for users.
 
-Any developers can send info following the [template](https://github.com/wechaty/wechaty/wiki/Request-For-Free-Token-Template) to dev@juzi.bot. If you pass the interview, you can use our iPad protocol for free！
+Any developers can add JuziBOT Inc's staff ( **Wechat number : botorange_yeah** ) as a Wechat friend. You will receive a review form after adding. If you pass the review and willing to write a blog in Wechaty , you can use our iPad protocol for free！
+
+> **About JuziBOT Inc** : Web protocol can not use in many accounts. As a result, JuziBOT Inc developed Wechaty iPad protocol based in Wechaty Web protocol.
 
 ### Support the project
 
@@ -104,4 +106,3 @@ Here is the developer list who have already got the free token:
 | ![hzqst](https://avatars0.githubusercontent.com/u/12287588?s=460&v=4) <br /> [hzqst](https://github.com/hzqst)  | A windows kernel developer   |Wechaty + PC Wechat = productivity  |
 | ![wangdongjun](https://avatars0.githubusercontent.com/u/4587224?s=460&v=4) <br /> [Eric Wang](https://github.com/wangdongjun)  | Hi, this is Eric from Beijing. I love coding and have been a programmer over 20 years. Our company ([manze.com](http://www.manze.com)) is focusing on Web, WeChat and Apps design & development.   | First step, we will try to build a shopping wishlist application with Wechaty. And we also have some ideas for the future. |
 | ![azraellamber](https://avatars1.githubusercontent.com/u/6290222?s=400&v=4) <br /> [azraellamber](https://github.com/azraellamber)  | A developer from KUNMING. I have been working for several years. Providing backend services. | We plan to using a wechat bot to send all messages for our clients and we will manage all their groups in the bot. |
-| ![mrvege](https://avatars3.githubusercontent.com/u/3477425?s=400&v=4) <br /> [mrvege](https://github.com/mrvege)  |I am a java enginner from HangZhou. I come from Huawei Cloud Conversational Bot Service. | We plan to using a task bot with wechat or other Multimodal chat bot with wechaty to provide service， And we also have some creative idea with bot|
