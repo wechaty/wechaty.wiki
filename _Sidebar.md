@@ -3,7 +3,7 @@
 [[Troubleshooting]]
 
 [[Contributors]]  
-[[Support Developers]]  
+[[Wechaty Developer Program]]  
 [[API]]  
 [[Log]]   
 [[Tests]]   
