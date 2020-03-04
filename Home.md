@@ -14,4 +14,4 @@ Our goal is to help you straightforward implement your business logic and keep f
 
 We have a plan to support good open-source developers who are building meaningful chatbots.
 
-Register yourself at here: [[Support Developers]]
+Register yourself at here: [[Wechaty Developer Program]]
