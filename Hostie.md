@@ -1,10 +1,16 @@
-Wechaty Hostie is a Runtime for Wechaty, which can provide the CPU/Memory/Network/Source Codes to host a Bot.
+### Hostie /hōsty/
 
-For examples:
+noun
+1. a run time who provides the necessary resources (CPU/Memory/Network, etc) for serving bots.
+
+> "a Wechaty hostie"
+
+When we created a Wechaty hostie, it could be one of the following:
 
 1. A Running Wechaty Docker Container
 1. A Running Wechaty Electron Application
 1. A Running Wechaty in a VPS.
+1. etc.
 
 ### See Also
 
