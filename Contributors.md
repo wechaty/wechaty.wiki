@@ -58,6 +58,6 @@
 | ![moderncrazy](https://avatars3.githubusercontent.com/u/24598244?s=60&v=4)<br /> [moderncrazy](https://github.com/moderncrazy) | [使用 SQLite 和 pullword 实现简易的业务助手](https://blog.chatie.io/sqlite-wechat-assistant/) | Node.js engineer, like to try all kinds of interesting things. If you have any good ideas, please contact me. |
 
 # SEE ALSO
-* https://github.com/Chatie/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
-* https://github.com/Chatie/wechaty/graphs/contributors
-* https://github.com/Chatie/blog/graphs/contributors
+* https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
+* https://github.com/wechaty/wechaty/graphs/contributors
+* https://github.com/wechaty/wechaty.github.io/graphs/contributors
