@@ -56,7 +56,7 @@
 | ![Rick](https://avatars0.githubusercontent.com/u/1450685?s=400&u=9ebd4373578a82540f97f204317df40a852265af&v=4)<br /> [LinuxSuRen](https://github.com/LinuxSuRen) | [Typo](https://github.com/Chatie/wechaty/pull/1838)          | Contributor of @jenkinsci . Jenkins press contact in China. Jenkins Chinese community leader. |
 | ![Walker](https://avatars1.githubusercontent.com/u/8768431?s=460&v=4)<br /> [Walker](https://github.com/WClouds) | [RICEPO北美地道中餐外卖](https://blog.chatie.io/wechaty-ricepo/) | Full stack developer in [RICEPO](https://github.com/ricepo). |
 | ![moderncrazy](https://avatars3.githubusercontent.com/u/24598244?s=60&v=4)<br /> [moderncrazy](https://github.com/moderncrazy) | [使用 SQLite 和 pullword 实现简易的业务助手](https://blog.chatie.io/sqlite-wechat-assistant/) | Node.js engineer, like to try all kinds of interesting things. If you have any good ideas, please contact me. |
-| ![SuperCharlesZhu]()<br /> [SuperCharlesZhu](https://github.com/SuperKittyFan) | [UmiUni北美校友圈](https://blog.chatie.io/wechaty-umiuni/) | Full stack developer in [Umiuni]. Full-time Bay-area software engineer in big data field. Interested in distributed system (kafka, spark, hadoop) (https://github.com/umiuni-community). |
+| ![SuperCharlesZhu]()<br /> [SuperCharlesZhu](https://github.com/SuperKittyFan) | [UmiUni北美校友圈](https://blog.chatie.io/wechaty-umiuni/) | Full stack developer in [Umiuni] (https://github.com/umiuni-community). Full-time Bay-area software engineer in big data field. Interested in distributed system (kafka, spark, hadoop). |
 
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
