@@ -59,6 +59,7 @@
 | ![SuperCharlesZhu]()<br /> [SuperCharlesZhu](https://github.com/SuperKittyFan) | [UmiUni北美校友圈](https://blog.chatie.io/wechaty-umiuni/) | Full stack developer in [Umiuni] (https://github.com/umiuni-community). Full-time Bay-area software engineer in big data field. Interested in distributed system (kafka, spark, hadoop). |
 | ![CubeSky/LiYin](https://avatars0.githubusercontent.com/u/8038511?s=60&v=4)<br /> [CubeSky/LiYin](https://github.com/cubesky) | [使用 [Matrix] 收发微信消息](https://blog.chatie.io/matrix-wechat-bridge/) | Personal developer 个人开发者 <br /> Blog: [天空之边](https://liyin.date/) |
 | ![Silkage](https://avatars2.githubusercontent.com/u/37325878?s=460&v=4)<br />[Silkage](https://github.com/SilkageNet) | [ Translation from TypeScript to Go](https://github.com/wechaty/go-wechaty/pull/9) | World Peace. |
+| ![dingdayu](https://avatars2.githubusercontent.com/u/2040348?s=400&u=7abd3a527ec740eb02a7634c2eaa3a86e30c229c&v=4)<br />[dingdayu](https://github.com/dingdayu) | [wechaty/go-wechaty Contributors](https://github.com/wechaty/go-wechaty/graphs/contributors) | Go/PHP Developer, Amateur Radio[BI1JAK], Tech lovers[hackrf,raspberry,and more] |
 
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
