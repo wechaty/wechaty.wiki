@@ -61,6 +61,7 @@
 | ![Silkage](https://avatars2.githubusercontent.com/u/37325878?s=460&v=4)<br />[Silkage](https://github.com/SilkageNet) | [ Translation from TypeScript to Go](https://github.com/wechaty/go-wechaty/pull/9) | World Peace. |
 | ![dingdayu](https://avatars2.githubusercontent.com/u/2040348?s=400&u=7abd3a527ec740eb02a7634c2eaa3a86e30c229c&v=4)<br />[dingdayu](https://github.com/dingdayu) | [wechaty/go-wechaty Contributors](https://github.com/wechaty/go-wechaty/graphs/contributors) | Go/PHP Developer, Amateur Radio[BI1JAK], Tech lovers[hackrf,raspberry,and more] |
 | ![dchaofei](https://avatars2.githubusercontent.com/u/29528188?s=460&u=35f3e3fffab658b2c163103bdd3ecfa28447cbc6&v=4)<br />[dchaofei](https://github.com/dchaofei) | [wechaty/go-wechaty Contributors](https://github.com/wechaty/go-wechaty/graphs/contributors) | Go/PHP Developer,Try to be a big cow |
+| ![yeojongki](https://avatars3.githubusercontent.com/u/21023676?s=460&u=86c5791b1d27564fae6b02493701088fb9259d89&v=4)<br />[yeojongki](https://github.com/yeojongki) | [wechaty-check-in-robot](https://github.com/yeojongki/wechaty-check-in-robot) | FE Developer. |
 
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
