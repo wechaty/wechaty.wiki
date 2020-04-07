@@ -62,7 +62,7 @@
 | ![dingdayu](https://avatars2.githubusercontent.com/u/2040348?s=400&u=7abd3a527ec740eb02a7634c2eaa3a86e30c229c&v=4)<br />[dingdayu](https://github.com/dingdayu) | [wechaty/go-wechaty Contributors](https://github.com/wechaty/go-wechaty/graphs/contributors) | Go/PHP Developer, Amateur Radio[BI1JAK], Tech lovers[hackrf,raspberry,and more] |
 | ![dchaofei](https://avatars2.githubusercontent.com/u/29528188?s=460&u=35f3e3fffab658b2c163103bdd3ecfa28447cbc6&v=4)<br />[dchaofei](https://github.com/dchaofei) | [wechaty/go-wechaty Contributors](https://github.com/wechaty/go-wechaty/graphs/contributors) | Go/PHP Developer,Try to be a big cow |
 | ![yeojongki](https://avatars3.githubusercontent.com/u/21023676?s=460&u=86c5791b1d27564fae6b02493701088fb9259d89&v=4)<br />[yeojongki](https://github.com/yeojongki) | [微信打卡机器人](https://blog.chatie.io/wechaty-check-in-robot/)<br />[wechaty-check-in-robot](https://github.com/yeojongki/wechaty-check-in-robot) | FE Developer. |
-
+| ![cr4fun](https://avatars1.githubusercontent.com/u/38368200?s=460&u=588e2522f5ae9d44228adef9fc7f83b7297572e7&v=4)<br />[cr4fun](https://github.com/cr4fun) | [使用句子秒回控制家里的台灯](https://blog.chatie.io/iot-based-on-juzibot/) | 不务正业的SDK产品经理 |
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
 * https://github.com/wechaty/wechaty/graphs/contributors
