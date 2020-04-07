@@ -14,4 +14,4 @@ When we created a Wechaty hostie, it could be one of the following:
 
 ### See Also
 
-* [Wechaty 101: from v0.0 to v0.7](https://blog.chatie.io/wechaty-101-presentation/)
+* [Wechaty 101: from v0.0 to v0.7](https://wechaty.github.io/wechaty-101-presentation/)
