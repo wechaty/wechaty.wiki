@@ -63,6 +63,7 @@
 | ![dchaofei](https://avatars2.githubusercontent.com/u/29528188?s=460&u=35f3e3fffab658b2c163103bdd3ecfa28447cbc6&v=4)<br />[dchaofei](https://github.com/dchaofei) | [wechaty/go-wechaty Contributors](https://github.com/wechaty/go-wechaty/graphs/contributors) | Go/PHP Developer,Try to be a big cow |
 | ![yeojongki](https://avatars3.githubusercontent.com/u/21023676?s=460&u=86c5791b1d27564fae6b02493701088fb9259d89&v=4)<br />[yeojongki](https://github.com/yeojongki) | [微信打卡机器人](https://wechaty.github.io/wechaty-check-in-robot/)<br />[wechaty-check-in-robot](https://github.com/yeojongki/wechaty-check-in-robot) | FE Developer. |
 | ![cr4fun](https://avatars1.githubusercontent.com/u/38368200?s=460&u=588e2522f5ae9d44228adef9fc7f83b7297572e7&v=4)<br />[cr4fun](https://github.com/cr4fun) | [使用句子秒回控制家里的台灯](https://wechaty.github.io/iot-based-on-juzibot/) | 不务正业的SDK产品经理 |
+| ![lemonsX](https://avatars1.githubusercontent.com/u/35106813?s=460&v=4)<br />[lemonsX](https://github.com/lemonsX) | [使用Wechaty助力金融营销实践](https://wechaty.github.io/2020/03/30/financial-marketing-practice/) | Financial practitioner, Former PM |
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
 * https://github.com/wechaty/wechaty/graphs/contributors
