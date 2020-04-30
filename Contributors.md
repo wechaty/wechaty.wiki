@@ -64,6 +64,7 @@
 | ![yeojongki](https://avatars3.githubusercontent.com/u/21023676?s=460&u=86c5791b1d27564fae6b02493701088fb9259d89&v=4)<br />[yeojongki](https://github.com/yeojongki) | [微信打卡机器人](https://wechaty.github.io/2020/04/05/wechaty-check-in-robot/)<br />[wechaty-check-in-robot](https://github.com/yeojongki/wechaty-check-in-robot) | FE Developer. |
 | ![cr4fun](https://avatars1.githubusercontent.com/u/38368200?s=460&u=588e2522f5ae9d44228adef9fc7f83b7297572e7&v=4)<br />[cr4fun](https://github.com/cr4fun) | [使用句子秒回控制家里的台灯](https://wechaty.github.io/2020/04/05/iot-based-on-juzibot/) [在树莓派上运行wechaty](https://wechaty.github.io/2020/04/20/run-wechaty-on-raspberry-pi/)| 不务正业的SDK产品经理 |
 | ![lemonsX](https://avatars1.githubusercontent.com/u/35106813?s=460&v=4)<br />[lemonsX](https://github.com/lemonsX) | [使用Wechaty助力金融营销实践](https://wechaty.github.io/2020/03/30/financial-marketing-practice/) | Financial practitioner, Former PM |
+| ![hzzzzzz](https://avatars0.githubusercontent.com/u/12187971?s=460&v=4)<br />[hzzzzzz](https://github.com/hzzzzzz) | [Wechaty 服务器的最小化实现](https://wechaty.github.io/2020/04/16/wechaty-forwarder/) | Node.js developer, Zzz..zzz... |
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
 * https://github.com/wechaty/wechaty/graphs/contributors
