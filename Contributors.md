@@ -67,6 +67,7 @@
 | ![hzzzzzz](https://avatars0.githubusercontent.com/u/12187971?s=460&v=4)<br />[hzzzzzz](https://github.com/hzzzzzz) | [Wechaty 服务器的最小化实现](https://wechaty.github.io/2020/04/16/wechaty-forwarder/) | Node.js developer, Zzz..zzz... |
 | ![huangaszaq](https://avatars1.githubusercontent.com/u/63045150?s=460&v=4)<br />[huangaszaq](https://github.com/huangaszaq) | [python-wechaty translate](https://github.com/wechaty/python-wechaty/pull/42) | Coder, Embedded Engineer, Ptyhon |
 |![LegendaryJesse](https://avatars2.githubusercontent.com/u/23567445?s=460&v=4)<br />[LegendaryJesse](https://github.com/JesseWeb) | [如何用Wechaty打造一个推广机器人](https://wechaty.github.io/2020/04/30/wechat-promote-tool/) | 悦享推广联合创始人，半路出家的程序员。
+|![ershing](https://avatars0.githubusercontent.com/u/24764598?s=200)<br />[github](https://github.com/ershing) | [Wechaty 实时公交查询](https://wechaty.github.io/2020/05/05/when-bus-come/) | Node.js developer
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
 * https://github.com/wechaty/wechaty/graphs/contributors
