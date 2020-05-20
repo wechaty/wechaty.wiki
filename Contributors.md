@@ -70,6 +70,7 @@
 |![ershing](https://avatars0.githubusercontent.com/u/24764598?s=200)<br />[ershing](https://github.com/ershing) | [Wechaty 实时公交查询](https://wechaty.github.io/2020/05/05/when-bus-come/) | Node.js developer
 |![likai](https://avatars2.githubusercontent.com/u/1356974?s=200)<br />[likai](https://github.com/tlikai) | [Chatbot 在定制旅游行业的应用](https://wechaty.github.io/2020/05/09/chatbot-on-uniqueway/) | 无二之旅研发总监、资深后端工程师
 |![xiaogan18](https://avatars0.githubusercontent.com/u/30039239?s=200)<br />[xiaogan18](https://github.com/xiaogan18) | [repe-assistant A convenient assistant for manage WeChat group activitys](https://wechaty.github.io/2020/05/16/repe-assistant/) | Full stack developer,specialized golang and blockchain
+| ![redmaple1](https://avatars2.githubusercontent.com/u/34436684)<br /> [redmaple1](https://github.com/redmaple1) | [java-wechaty contributor](https://github.com/wechaty/java-wechaty/graphs/contributors) | Java Developer                                               |
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
 * https://github.com/wechaty/wechaty/graphs/contributors
