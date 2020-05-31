@@ -72,8 +72,11 @@
 |![xiaogan18](https://avatars0.githubusercontent.com/u/30039239?s=200)<br />[xiaogan18](https://github.com/xiaogan18) | [repe-assistant A convenient assistant for manage WeChat group activitys](https://wechaty.github.io/2020/05/16/repe-assistant/) | Full stack developer,specialized golang and blockchain
 | ![redmaple1](https://avatars2.githubusercontent.com/u/34436684)<br /> [redmaple1](https://github.com/redmaple1) | [java-wechaty contributor](https://github.com/wechaty/java-wechaty/graphs/contributors) | Java Developer  
 | ![suruozhong](https://avatars2.githubusercontent.com/u/22618493?s=60&v=4)<br /> [suruozhong](https://github.com/suruozhong) | [wechaty-team-robot团队小助手](https://wechaty.github.io/2020/05/20/wechaty-team-robot/) | 一贫如洗的java开发工程师                                              
+| ![lwp](https://avatars3.githubusercontent.com/u/12541388?s=400&v=4)<br /> [lwp](https://github.com/beclass) | [wechaty-team-robot团队小助手](https://wechaty.github.io/2020/05/31/wxbot/) | Small full stack programmer                                             
 |
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
 * https://github.com/wechaty/wechaty/graphs/contributors
 * https://github.com/wechaty/wechaty.github.io/graphs/contributors
+
+
