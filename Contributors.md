@@ -74,6 +74,8 @@
 | ![suruozhong](https://avatars2.githubusercontent.com/u/22618493?s=60&v=4)<br /> [suruozhong](https://github.com/suruozhong) | [wechaty-team-robot团队小助手](https://wechaty.github.io/2020/05/20/wechaty-team-robot/) | 一贫如洗的java开发工程师                                              
 | ![lwp](https://avatars3.githubusercontent.com/u/12541388?s=400&v=4)<br /> [lwp](https://github.com/beclass) | [微信机器人管理平台](https://wechaty.github.io/2020/05/31/wxbot/) | Small full stack programmer      
 | ![remainsu](https://avatars3.githubusercontent.com/u/13496358?s=400&v=4)<br /> [remainsu](https://github.com/remainsu) | [无水印下载短视频机器人](https://wechaty.github.io/2020/06/03/wechaty-mqbot/) | 一个没什么作为的程序员
+| ![jcai](https://avatars2.githubusercontent.com/u/6152?s=400&v=4)<br /> [jcai](https://github.com/jcai) | [Scala-wechaty](https://github.com/wechaty/scala-wechaty) | 屌丝地摊程序员
+                                          
                                      
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
