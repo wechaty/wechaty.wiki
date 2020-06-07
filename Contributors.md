@@ -75,6 +75,8 @@
 | ![lwp](https://avatars3.githubusercontent.com/u/12541388?s=400&v=4)<br /> [lwp](https://github.com/beclass) | [微信机器人管理平台](https://wechaty.github.io/2020/05/31/wxbot/) | Small full stack programmer      
 | ![remainsu](https://avatars3.githubusercontent.com/u/13496358?s=400&v=4)<br /> [remainsu](https://github.com/remainsu) | [无水印下载短视频机器人](https://wechaty.github.io/2020/06/03/wechaty-mqbot/) | 一个没什么作为的程序员
 | ![jcai](https://avatars2.githubusercontent.com/u/6152?s=400&v=4)<br /> [jcai](https://github.com/jcai) | [Scala-wechaty](https://github.com/wechaty/scala-wechaty) | 屌丝地摊程序员
+| ![osindex](https://avatars3.githubusercontent.com/u/4703215?s=60&v=4)<br /> [osindex](https://github.com/osindex) | [聚会娱乐机器人](https://github.com/osindex/im-robot) | 大概是一个全栈码字机器(ctrl+CV)人 (Go/PHP/Python/Node.js/以及因业务需要正在转战的java~)
+
                                           
                                      
 # SEE ALSO
