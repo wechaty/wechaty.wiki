@@ -77,6 +77,7 @@
 | ![jcai](https://avatars2.githubusercontent.com/u/6152?s=400&v=4)<br /> [jcai](https://github.com/jcai) | [Scala-wechaty](https://github.com/wechaty/scala-wechaty) | 屌丝地摊程序员
 | ![osindex](https://avatars3.githubusercontent.com/u/4703215?s=60&v=4)<br /> [osindex](https://github.com/osindex) | [聚会娱乐机器人](https://github.com/osindex/im-robot) | 大概是一个全栈码字机器(ctrl+CV)人 (Go/PHP/Python/Node.js/以及因业务需要正在转战的java~)
 | ![fish-ball](https://avatars0.githubusercontent.com/u/2227971?s=60&v=4)<br /> [fish-ball](https://github.com/fish-ball) | [B站订阅机器人](https://github.com/fish-ball/wechaty-subsbot) | 分母为零的斜杠大龄青年程序员
+| ![Sam](https://avatars3.githubusercontent.com/u/32804492?s=460&u=377b50399902f9a25be75b46d47eae2bfcedccb5&v=4)<br /> [Sam](https://github.com/PXingwei) | [微信群管理小助手](https://github.com/PXingwei/GroupWechatBot) | Software Engineer
                                           
                                      
 # SEE ALSO
