@@ -79,7 +79,7 @@
 | ![fish-ball](https://avatars0.githubusercontent.com/u/2227971?s=60&v=4)<br /> [fish-ball](https://github.com/fish-ball) | [B站订阅机器人](https://github.com/fish-ball/wechaty-subsbot) | 分母为零的斜杠大龄青年程序员
 | ![Sam](https://avatars3.githubusercontent.com/u/32804492?s=460&u=377b50399902f9a25be75b46d47eae2bfcedccb5&v=4)<br /> [Sam](https://github.com/PXingwei) | [微信群管理小助手](https://github.com/PXingwei/GroupWechatBot) | Software Engineer
 | ![lucifer1004](https://avatars0.githubusercontent.com/u/13583761?s=460&v=4)<br /> [lucifer1004](https://github.com/lucifer1004) | [Typo](https://github.com/wechaty/wechaty/pull/1989) | Ph.D @ Peking University
-| ![Kelly Cheng](https://avatars3.githubusercontent.com/u/20569868?s=88&u=f0156c110d571794f187643c1f81e4178cac499d&v=4)<br />[Kelly Cheng](https://github.com/hkenter) | [BAU碎片化响应及任务处理](https://github.com/hkenter/wechatfordata)<br />[加密货币矿业机器人](https://github.com/hkenter/wechatforhash) | 打杂工程师 |                                         
+| ![Kelly Cheng](https://avatars3.githubusercontent.com/u/20569868?s=88&u=f0156c110d571794f187643c1f81e4178cac499d&v=4)<br />[Kelly Cheng](https://github.com/hkenter) | [BAU碎片化响应及任务处理](https://github.com/hkenter/wechatfordata)<br />[加密货币矿业机器人](https://github.com/hkenter/wechatforhash) | 数据工程师，Java工程师,偶尔写写python、Node.js在医疗,医药行业打杂 |                                         
                                      
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
