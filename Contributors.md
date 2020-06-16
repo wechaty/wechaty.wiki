@@ -82,7 +82,7 @@
 | ![Kelly Cheng](https://avatars3.githubusercontent.com/u/20569868?s=88&u=f0156c110d571794f187643c1f81e4178cac499d&v=4)<br />[Kelly Cheng](https://github.com/hkenter) | [BAU碎片化响应及任务处理](https://github.com/hkenter/wechatfordata)<br />[加密货币矿业机器人](https://github.com/hkenter/wechatforhash) | 数据工程师，Java工程师,偶尔写写python、Node.js在医疗,医药行业打杂 |                                         
 | ![plainheart](https://avatars1.githubusercontent.com/u/26999792?s=60&v=4)<br /> [plainheart](https://github.com/plainheart) | [Document(#1999)](https://github.com/wechaty/wechaty/pull/1999) | A coding-lover who holds a plain heart. :-D |
 | ![Evany](https://avatars0.githubusercontent.com/u/31529258?s=460&u=80a959aec0369d38f749a4e764fc96f6930c66e4&v=4) <br /> [Evany](https://github.com/IvanEvan) | [资讯推送自动化机器人](https://github.com/IvanEvan/daily-push-wechat-robot) | 喜欢喝酒烫头但不抽烟的程序员 |
-| ![generalbao](https://avatars0.githubusercontent.com/u/18185856?s=600&v=400) <br /> [generalbao](https://github.com/generalbao) | [资讯推送自动化机器人](https://github.com/generalbao/paipiange-wechat-bot) | php工程师,拍片哥 |
+| ![generalbao](https://avatars0.githubusercontent.com/u/18185856?s=600&v=400) <br /> [generalbao](https://github.com/generalbao) | [拍片哥娱乐机器人,段子,舔狗,美图,毒鸡汤](https://github.com/generalbao/paipiange-wechat-bot) | php工程师,拍片哥 |
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
 * https://github.com/wechaty/wechaty/graphs/contributors
