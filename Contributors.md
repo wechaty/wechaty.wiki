@@ -84,6 +84,7 @@
 | ![Evany](https://avatars0.githubusercontent.com/u/31529258?s=460&u=80a959aec0369d38f749a4e764fc96f6930c66e4&v=4) <br /> [Evany](https://github.com/IvanEvan) | [资讯推送自动化机器人](https://github.com/IvanEvan/daily-push-wechat-robot) | 喜欢喝酒烫头但不抽烟的程序员 |
 | ![generalbao](https://avatars0.githubusercontent.com/u/18185856?s=600&v=400) <br /> [generalbao](https://github.com/generalbao) | [拍片哥娱乐机器人,段子,舔狗,美图,毒鸡汤](https://github.com/generalbao/paipiange-wechat-bot) | php工程师,拍片哥 |
 | ![Darren](https://avatars2.githubusercontent.com/u/5728274?s=460&u=3daa5e1f70f3bb428ee2b6f2fb8e324b82068178&v=4) <br /> [Darren](https://github.com/Jesn) | [fix #10](https://github.com/wechaty/wechaty-plugin-contrib/pull/10) | C#,Python,Vue,TypeScript |
+| ![Chaogan-Yan](https://avatars3.githubusercontent.com/u/2280786?s=400&v=4)<br />[Chaogan-Yan](https://github.com/Chaogan-Yan) | [wechaty academic application](https://github.com/Chaogan-Yan/YanBot)<br />[Forward the nickname (RoomAlias) from one chatroom to another chatroom](https://github.com/wechaty/wechaty.github.io/pull/291) | Professor, Institute of Psychology, Chinese Academy of Sciences, Programmer for DPABI/DPABISurf/DPARSF |  
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
 * https://github.com/wechaty/wechaty/graphs/contributors
