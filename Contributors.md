@@ -85,6 +85,7 @@
 | ![generalbao](https://avatars0.githubusercontent.com/u/18185856?s=600&v=400) <br /> [generalbao](https://github.com/generalbao) | [拍片哥娱乐机器人,段子,舔狗,美图,毒鸡汤](https://github.com/generalbao/paipiange-wechat-bot) | php工程师,拍片哥 |
 | ![Darren](https://avatars2.githubusercontent.com/u/5728274?s=460&u=3daa5e1f70f3bb428ee2b6f2fb8e324b82068178&v=4) <br /> [Darren](https://github.com/Jesn) | [fix #10](https://github.com/wechaty/wechaty-plugin-contrib/pull/10) | C#,Python,Vue,TypeScript |
 | ![Chaogan-Yan](https://avatars3.githubusercontent.com/u/2280786?s=400&v=4)<br />[Chaogan-Yan](https://github.com/Chaogan-Yan) | [wechaty academic application](https://github.com/Chaogan-Yan/YanBot)<br />[Forward the nickname (RoomAlias) from one chatroom to another chatroom](https://github.com/wechaty/wechaty.github.io/pull/291) | Professor, Institute of Psychology, Chinese Academy of Sciences, Programmer for DPABI/DPABISurf/DPARSF |  
+| ![Archy Will He](https://avatars3.githubusercontent.com/u/10269911?s=460&u=2c786233b39069d4d4e235ccfdf31e173991967c&v=4)<br />[Archy Will He 何魏奇](https://github.com/archywillhe) | [Archy.sh: a WeChat Assistant That Generates Anki Flashcards for Chinese Learners 吖奇说：一个帮助外国人与海归学习中文的微信助理，可生成Anki卡片](https://github.com/archywillhe/archy-the-anki-bot) | [![stackoverflow flair](https://stackexchange.com/users/flair/1340453.png)](https://stackoverflow.com/users/2041954/) |  
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
 * https://github.com/wechaty/wechaty/graphs/contributors
