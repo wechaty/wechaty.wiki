@@ -87,6 +87,8 @@
 | ![Darren](https://avatars2.githubusercontent.com/u/5728274?s=460&u=3daa5e1f70f3bb428ee2b6f2fb8e324b82068178&v=4) <br /> [Darren](https://github.com/Jesn) | [fix #10](https://github.com/wechaty/wechaty-plugin-contrib/pull/10) | C#,Python,Vue,TypeScript |
 | ![Chaogan-Yan](https://avatars3.githubusercontent.com/u/2280786?s=400&v=4)<br />[Chaogan-Yan](https://github.com/Chaogan-Yan) | [wechaty academic application](https://github.com/Chaogan-Yan/YanBot)<br />[Forward the nickname (RoomAlias) from one chatroom to another chatroom](https://github.com/wechaty/wechaty.github.io/pull/291) | Professor, Institute of Psychology, Chinese Academy of Sciences, Programmer for DPABI/DPABISurf/DPARSF |  
 | ![Archy Will He](https://avatars3.githubusercontent.com/u/10269911?s=460&u=2c786233b39069d4d4e235ccfdf31e173991967c&v=4)<br />[Archy Will He 何魏奇](https://github.com/archywillhe) | [Archy.sh: a WeChat Assistant That Generates Anki Flashcards for Chinese Learners 吖奇说：一个帮助外国人与海归学习中文的微信助理，可生成Anki卡片](https://github.com/archywillhe/archy-the-anki-bot) | [![stackoverflow flair](https://stackexchange.com/users/flair/1340453.png)](https://stackoverflow.com/users/2041954/) |  
+| ![ssine](https://avatars0.githubusercontent.com/u/20841764?s=460&u=5effe8036dd1a3a373802170b7a63547a8fe937b&v=4)<br />[ssine](https://github.com/ssine) | [Message Awaiter: a plugin to help developing multi-turn dialogs with async-await grammar](https://github.com/wechaty/wechaty-plugin-contrib/pull/12) | CS Bachelor@BUPT, Master@UCSD. Interested in everything about CS. |  
+
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
 * https://github.com/wechaty/wechaty/graphs/contributors
