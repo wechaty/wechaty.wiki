@@ -34,3 +34,5 @@
 > "Your docker solution is awesome!" [link](https://github.com/wechaty/wechaty/issues/164#issuecomment-278633203) - @ax4 
 
 > "you're using ALL the tools available for CI/CD and all best practice." [link](https://github.com/wechaty/wechaty/issues/1427#issuecomment-401603142) - @realtebo, Italian
+
+> "测试使用中，使用起来很简单" - @liaochao1994
