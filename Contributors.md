@@ -93,7 +93,7 @@
 | ![shijianzhong](https://avatars1.githubusercontent.com/u/15205387?s=460&u=68589f5c9a429cd9ee4488a0992c9786914a571e&v=4)<br />[shijianzhong](https://github.com/shijianzhong) |[旨在帮助往返北京跨城上下班的同学快速查找顺路车辆信息的公益项目【博客地址】](https://wechaty.github.io/2020/06/23/info-subtotal/) [【源码地址】](https://github.com/shijianzhong/wechatserve)| Full stack developer, working in beijing  |
 | ![Zophyr](https://avatars0.githubusercontent.com/u/23242688?s=460&u=064ed8dc08ea9a353de79b0aa32b94251bec72a3&v=4)<br />[Zophyr](https://github.com/Zophyr) |[TomChat-为生活增趣味](https://wechaty.github.io/2020/06/28/tom-chat/)<br />[项目 Github 地址](https://github.com/Zophyr/TomChat)| New Coder, New attempt. <br />blog: https://zophyr.com/ |
 | ![jihuayu](https://avatars3.githubusercontent.com/u/32858525?s=460&u=fc345be4c72189bdfd3aee87d3b7660409e5a8a6&v=4)<br />[jihuayu](https://github.com/jihuayu) |[update git-scripts #104](https://github.com/wechaty/wechaty-puppet/pull/104)|  student, minecraft mod dev |
-| ![sl1673495](https://avatars1.githubusercontent.com/u/23615778?s=460&u=dfafce9be474c8cface7cd5e0a7c32a0822c3556&v=4)<br />[sl1673495](https://github.com/sl1673495) |[微信公众号社群小助手](https://github.com/sl1673495/wechaty-bot)|  前端工程师，目前在字节跳动工作。 https://blog.sl1673495.now.sh |
+| ![sl1673495](https://avatars1.githubusercontent.com/u/23615778?s=460&u=dfafce9be474c8cface7cd5e0a7c32a0822c3556&v=4)<br />[sl1673495](https://github.com/sl1673495) |[微信公众号社群小助手](https://wechaty.github.io/2020/07/01/a-guide-to-official-account-bot)|  前端工程师，目前在字节跳动工作。 https://blog.sl1673495.now.sh |
 
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
