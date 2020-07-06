@@ -95,6 +95,7 @@
 | ![jihuayu](https://avatars3.githubusercontent.com/u/32858525?s=460&u=fc345be4c72189bdfd3aee87d3b7660409e5a8a6&v=4)<br />[jihuayu](https://github.com/jihuayu) |[update git-scripts #104](https://github.com/wechaty/wechaty-puppet/pull/104)|  student, minecraft mod dev |
 | ![sl1673495](https://avatars1.githubusercontent.com/u/23615778?s=460&u=dfafce9be474c8cface7cd5e0a7c32a0822c3556&v=4)<br />[sl1673495](https://github.com/sl1673495) |[微信公众号社群小助手](https://wechaty.github.io/2020/07/01/a-guide-to-official-account-bot)|  前端工程师，目前在字节跳动工作。 https://blog.sl1673495.now.sh |
 | ![secreter](https://avatars0.githubusercontent.com/u/10734397?s=460&u=1aaeb13c93e7d951e756c4ef736f7b4012480c8f&v=4)<br />[secreter](https://github.com/secreter) |[OCR 群打卡机器人](https://wechaty.github.io/2020/07/03/a-room-punch-bot/)|  [My blog](https://www.redream.cn/) |
+| ![chengaopan](https://avatars1.githubusercontent.com/u/18641281?s=400&u=6209d11327a220b8852fd9291f8f0f1605f20e62&v=4)<br />[chengaopan](https://github.com/chengaopan) |[910taoBot](https://wechaty.github.io/2020/07/03/910taobot/)| Java/PHP工程师，偶尔写写python、Node.js|
 
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
