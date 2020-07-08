@@ -97,6 +97,7 @@
 | ![secreter](https://avatars0.githubusercontent.com/u/10734397?s=460&u=1aaeb13c93e7d951e756c4ef736f7b4012480c8f&v=4)<br />[secreter](https://github.com/secreter) |[OCR 群打卡机器人](https://wechaty.github.io/2020/07/03/a-room-punch-bot/)|  [A front-end engineer working on bytedance,this is my blog](https://www.redream.cn/) |
 | ![chengaopan](https://avatars1.githubusercontent.com/u/18641281?s=400&u=6209d11327a220b8852fd9291f8f0f1605f20e62&v=4)<br />[chengaopan](https://github.com/chengaopan) |[910taoBot](https://wechaty.github.io/2020/07/03/910taobot/)| Java/PHP工程师，偶尔写写python、Node.js|
 | ![Ray](https://avatars2.githubusercontent.com/u/6951638?s=460&u=508a06f9f02922ba190de06213d95c316d043463&v=4)<br />[Ray](https://github.com/leiroc) |[wechat-calculator](https://github.com/leiroc/wechat-calculator)<br />[微信计算器机器人（wechat robot calculator）](https://wechaty.github.io/2020/07/06/wechat-calculator/)| 前端开发工程师，喜欢爬虫，喜欢nodejs，喜欢wechaty|
+| ![ray7551](https://avatars0.githubusercontent.com/u/1812388?s=460&u=6d7fb7cdb384672a3bc0fd611925c1b9cdcbf5cc&v=4)<br />[ray7551](https://github.com/ray7551) |[用 Wechaty 实现微信诗歌搜索机器人（wechat poem robot）](https://wechaty.github.io/2020/07/06/wechat-poem-robot/)| Don't know how to introduce myself. Ah~<br>I love [creative coding](https://codepen.io/ray7551).<br>I want to be a 🌲 |
 
 # SEE ALSO
 * https://github.com/wechaty/wechaty/blob/master/CHANGELOG.md#wechaty-contributors
