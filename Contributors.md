@@ -100,7 +100,7 @@
 | ![ray7551](https://avatars0.githubusercontent.com/u/1812388?s=460&u=6d7fb7cdb384672a3bc0fd611925c1b9cdcbf5cc&v=4)<br />[ray7551](https://github.com/ray7551) |[用 Wechaty 实现微信诗歌搜索机器人（wechat poem robot）](https://wechaty.github.io/2020/07/06/wechat-poem-robot/)| Don't know how to introduce myself. Ah~<br>I love [creative coding](https://codepen.io/ray7551).<br>I want to be a 🌲 |
 | ![willcup](https://avatars3.githubusercontent.com/u/7053864?s=460&u=7e7d65c143bc91496739ad2f8468dcbc862655eb&v=4)<br />[willcup](https://github.com/willcup) |[用 Wechaty 自动算卦（wechat decision robot）](https://wechaty.github.io/2020/06/28/yibot/)| big data, micro service, devops |
 | ![why2lyj](https://avatars1.githubusercontent.com/u/31466760?s=460&u=46de5cd121507230e8b40a0975b06ffc2e87e4a0&v=4)<br />[why2lyj](https://github.com/why2lyj) |[padding message forward](https://github.com/wechaty/python-wechaty-puppet-hostie/pull/25)<br />[fix message_image function bug](https://github.com/wechaty/python-wechaty-puppet-hostie/pull/22)<br />[基于python-wechaty的CPS BOT](https://wechaty.github.io/2020/06/18/python-wechaty-cps-bot/)| PM of H3C, was a member of HP and Motorola, [http://www.farseer.vip](http://www.farseer.vip) |
-
+| ![leijiahang](https://avatars0.githubusercontent.com/u/68017996?s=460&u=001aba78259ed16a3363fcb7e0a3e4533598f4de&v=4)<br />[leijiahang](https://github.com/leijiahang) |[wechat-daycard](https://github.com/leijiahang/wechat-daycard)<br />[每日微信音乐卡片分享机器人（wechat-daycard）](https://wechaty.github.io/2020/07/09/wechat-daycard/)| I like code, i am a web developer|
 
 
 # SEE ALSO
