@@ -101,12 +101,12 @@ docker run -e WECHATY_TOKEN="$WECHATY_TOKEN" zixia/wechaty
 Put this line(and only this line) to your `Dockerfile`:
 
 ```dockerfile
-FROM zixia/wechaty:onbuild
+FROM wechaty/onbuild
 ````
 
 This image makes building derivative images easier. For most use cases, creating
 a `Dockerfile` in the base of your project directory with the line `FROM
-zixia/wechaty:onbuild` will be enough to create a stand-alone image for your project.
+wechaty/onbuild` will be enough to create a stand-alone image for your project.
 
 1. The `onbuild` variant is really useful for "getting off the ground
 running" (zero to Dockerized in a short period of time)
@@ -124,28 +124,7 @@ argument i.e. `docker build --build-arg NODE_ENV=production …`.
 
 ### Use Docker in China
 
-There could be some issue like connection timeout or very slow when `docker pull` in China due to Internet Censorship by GFW.
-
-If you have this kind of issue, you can use either DaoCloud accelerator or AliYun accelerator.
-
-```shell
-$ docker pull registry.docker-cn.com/zixia/wechaty
-```
-
-You can add "https://registry.docker-cn.com" to the registry-mirrors array in /etc/docker/daemon.json to pull from the China registry mirror by default.
-
-```json
-{
-  "registry-mirrors": ["https://registry.docker-cn.com"]
-}
-```
-
-Save the file and reload Docker for the change to take effect.
-
-Learn more from: 
-
-* [Use case: the China registry mirror](https://docs.docker.com/registry/recipes/mirror/#use-case-the-china-registry-mirror)
-* [Docker 中国官方镜像加速](https://www.docker-cn.com/registry-mirror)
+To be written...
 
 ## Build
 
