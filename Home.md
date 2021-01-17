@@ -1,6 +1,6 @@
 ### Welcome to the Wechaty Wiki!
 
-[![Wechaty](https://wechaty.github.io/wechaty/images/wechaty-logo-en.png)](https://github.com/chatie/wechaty)
+[![Wechaty](https://wechaty.github.io/wechaty/images/wechaty-logo-en.png)](https://wechaty.js.org)
 
 ### Connecting ChatBots!
 
