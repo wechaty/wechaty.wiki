@@ -1,5 +1,7 @@
 Welcome to the [[Wechaty Developer Program]].
 
-The `Support Developers` application page for applying the `wechaty-puppet-padplus` token was moved to <https://github.com/juzibot/Welcome/wiki/Support-Developers>
+Moved to <https://wechaty.js.org/docs/contributor-program/>
 
 > This Page is DEPRECATED
+
+This wiki page can be safely deleted after Mar 18, 2023
