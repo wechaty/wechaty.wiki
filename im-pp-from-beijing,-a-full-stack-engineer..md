@@ -1,1 +1,0 @@
-i plan to make wehcat user to join group easy.because i want to verification the identity of join-user，so，i know who is he。Different users join different groups。
